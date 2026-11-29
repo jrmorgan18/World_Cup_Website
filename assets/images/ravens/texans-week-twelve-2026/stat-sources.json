@@ -1,0 +1,168 @@
+{
+  "source_document": "Week 12_ Ravens-Texans Preview.docx",
+  "through_week": 11,
+  "rankings": "_data/nfl_dashboard.json",
+  "rating_week": 11,
+  "document_tables": [
+    [
+      [
+        "Ravens",
+        "Weeks 1–5",
+        "Weeks 6–11"
+      ],
+      [
+        "Record",
+        "4-1",
+        "0-6"
+      ],
+      [
+        "Points per game",
+        "29.2",
+        "16.0"
+      ],
+      [
+        "Points allowed per game",
+        "23.8",
+        "29.2"
+      ],
+      [
+        "Average scoring margin",
+        "+5.4",
+        "-13.2"
+      ]
+    ],
+    [
+      [
+        "Metric",
+        "Houston"
+      ],
+      [
+        "Rushing yards allowed per game",
+        "96.1"
+      ],
+      [
+        "Yards allowed per carry",
+        "3.9"
+      ],
+      [
+        "Rushing defense DVOA rank",
+        "9th"
+      ],
+      [
+        "Explosive rushing play rate allowed",
+        "7.3% (4th)"
+      ]
+    ],
+    [
+      [
+        "Brissett’s first two Ravens starts",
+        ""
+      ],
+      [
+        "Completions/attempts",
+        "57/86"
+      ],
+      [
+        "Completion percentage",
+        "66.3%"
+      ],
+      [
+        "Passing yards",
+        "616"
+      ],
+      [
+        "Yards per attempt",
+        "7.16"
+      ],
+      [
+        "Touchdowns",
+        "1"
+      ],
+      [
+        "Interceptions",
+        "2"
+      ],
+      [
+        "Sacks",
+        "4"
+      ]
+    ],
+    [
+      [
+        "Houston offensive efficiency",
+        "Passing",
+        "Rushing"
+      ],
+      [
+        "EPA per play",
+        "+0.164",
+        "-0.109"
+      ],
+      [
+        "EPA rank",
+        "6th",
+        "25th"
+      ],
+      [
+        "DVOA rank",
+        "3rd",
+        "29th"
+      ]
+    ],
+    [
+      [
+        "Player",
+        "Chargers",
+        "Panthers"
+      ],
+      [
+        "Nate Wiggins",
+        "93%",
+        "94%"
+      ],
+      [
+        "Marlon Humphrey",
+        "74%",
+        "0%"
+      ],
+      [
+        "T.J. Tampa",
+        "5%",
+        "56%"
+      ],
+      [
+        "Chidobe Awuzie",
+        "28%",
+        "44%"
+      ],
+      [
+        "Keyon Martin",
+        "32%",
+        "30%"
+      ]
+    ],
+    [
+      [
+        "Turnovers through Week 11",
+        "Ravens",
+        "Texans"
+      ],
+      [
+        "Giveaways",
+        "17",
+        "6"
+      ],
+      [
+        "Takeaways",
+        "10",
+        "10"
+      ],
+      [
+        "Turnover differential",
+        "-7",
+        "+4"
+      ]
+    ]
+  ],
+  "note": "Article-supplied statistics and attributions preserved; ranking graphic uses the complete Week 11 site snapshot."
+}

@@ -9,7 +9,7 @@ author: "Randy Morgan"
 series: "Rotation analysis"
 excerpt: "Freddy Peralta gives the Orioles a durable, proven starter. Replacing Trevor Rogers still leaves a rotation that needs another meaningful addition."
 read_time: 24
-home_feature: true
+home_feature: false
 orioles_feature: true
 feature_kicker: "Rotation analysis"
 feature_snapshot_label: "A start, not a solution"

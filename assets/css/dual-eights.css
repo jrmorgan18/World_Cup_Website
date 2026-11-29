@@ -1265,6 +1265,16 @@ a.soccer-euro-totw-promo:hover img { opacity:.92; }
 .article-body .ravens-article-figure--uncropped img { display:block; aspect-ratio:auto; object-fit:contain; }
 .ravens-article-figure figcaption { padding:11px 6px 2px; color:#5d5367; font-size:.78rem; line-height:1.5; text-align:right; }
 .ravens-article-figure figcaption a { color:#5d397e; }
+.article-body .ravens-preview-table-wrap { width:100%; margin:24px 0; }
+.article-body .ravens-preview-table { table-layout:fixed; margin:0; color:#f2eef7; background:#15121a; border:1px solid #49315f; }
+.article-body .ravens-preview-table th,.article-body .ravens-preview-table td { padding:12px; color:#f2eef7; border-bottom:1px solid #49315f; vertical-align:top; overflow-wrap:anywhere; }
+.article-body .ravens-preview-table thead th { color:#e5bb59; background:#241b30; }
+.article-body .ravens-preview-table tbody th { background:#1b1523; text-transform:none; letter-spacing:0; font-family:var(--font-body); font-size:.95rem; }
+.article-body .ravens-preview-table th:first-child { width:44%; }
+.article-body .ravens-preview-table tbody tr:nth-child(even) td { background:#1b1523; }
+.ravens-preview-data { margin:18px 0 32px; padding:12px 16px; border:1px solid #49315f; background:#15121a; color:#f2eef7; }
+.ravens-preview-data summary { cursor:pointer; font-weight:600; color:#c5a5ed; }
+@media(max-width:480px) { .article-body .ravens-preview-table th,.article-body .ravens-preview-table td { font-size:.8rem; padding:9px 7px; } }
 .ravens-article-figure--graphic { padding:0; overflow:hidden; background:#15121a; }
 .article-body .ravens-article-figure--graphic img { display:block; aspect-ratio:auto; object-fit:contain; }
 .ravens-article-figure--graphic figcaption { padding:11px 16px 13px; background:#f4f1f7; }
