@@ -2,7 +2,7 @@
   "season": 2026,
   "through_week": 12,
   "model_version": "2.1",
-  "as_of": "2026-11-28",
+  "as_of": "2026-11-29",
   "label": "Through available Week 12 games · v2.1",
   "sample_note": "Completed games only · 45% offense / 45% defense / 10% special teams",
   "article_url": "/ravens/dual-eights-efficiency-index-week-four-2026/",
@@ -123,7 +123,7 @@
       "full_name": "Minnesota Vikings",
       "record": "7-3",
       "value": 53.2,
-      "unrounded_value": 53.24774979346527,
+      "unrounded_value": 53.24774979346526,
       "offense_rank": 29,
       "defense_rank": 2,
       "special_teams_rank": 6
@@ -159,7 +159,7 @@
       "full_name": "Houston Texans",
       "record": "4-6",
       "value": 50.7,
-      "unrounded_value": 50.71393998056049,
+      "unrounded_value": 50.71393998056048,
       "offense_rank": 16,
       "defense_rank": 10,
       "special_teams_rank": 8
@@ -267,7 +267,7 @@
       "full_name": "Green Bay Packers",
       "record": "6-5",
       "value": 42.0,
-      "unrounded_value": 42.005985375967,
+      "unrounded_value": 42.00598537596699,
       "offense_rank": 17,
       "defense_rank": 13,
       "special_teams_rank": 31
@@ -279,7 +279,7 @@
       "full_name": "Cleveland Browns",
       "record": "6-4",
       "value": 40.6,
-      "unrounded_value": 40.59028313597312,
+      "unrounded_value": 40.59028313597311,
       "offense_rank": 25,
       "defense_rank": 16,
       "special_teams_rank": 24

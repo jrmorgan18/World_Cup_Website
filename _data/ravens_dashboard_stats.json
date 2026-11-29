@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-28T18:54:49Z",
-  "as_of": "2026-11-28",
+  "generated_at": "2026-11-29T19:14:11Z",
+  "as_of": "2026-11-29",
   "season": 2026,
   "benchmark_season": 2025,
   "efficiency_model": {
@@ -1237,7 +1237,7 @@
     }
   },
   "league_efficiency_rankings": {
-    "label": "Games through November 28",
+    "label": "Games through November 29",
     "sample_note": "Completed regular-season games; early-season sample",
     "teams": [
       {
@@ -1355,7 +1355,7 @@
         "full_name": "Minnesota Vikings",
         "record": "7-3",
         "value": 53.2,
-        "unrounded_value": 53.24774979346527,
+        "unrounded_value": 53.24774979346526,
         "offense_rank": 29,
         "defense_rank": 2,
         "special_teams_rank": 6
@@ -1391,7 +1391,7 @@
         "full_name": "Houston Texans",
         "record": "4-6",
         "value": 50.7,
-        "unrounded_value": 50.71393998056049,
+        "unrounded_value": 50.71393998056048,
         "offense_rank": 16,
         "defense_rank": 10,
         "special_teams_rank": 8
@@ -1499,7 +1499,7 @@
         "full_name": "Green Bay Packers",
         "record": "6-5",
         "value": 42.0,
-        "unrounded_value": 42.005985375967,
+        "unrounded_value": 42.00598537596699,
         "offense_rank": 17,
         "defense_rank": 13,
         "special_teams_rank": 31
@@ -1511,7 +1511,7 @@
         "full_name": "Cleveland Browns",
         "record": "6-4",
         "value": 40.6,
-        "unrounded_value": 40.59028313597312,
+        "unrounded_value": 40.59028313597311,
         "offense_rank": 25,
         "defense_rank": 16,
         "special_teams_rank": 24
@@ -1767,13 +1767,13 @@
       {
         "source_label": "SumerSports",
         "source_url": "https://sumersports.com/players/wide-receiver/",
-        "period_label": "Updated Nov. 28, 2026",
+        "period_label": "Updated Nov. 29, 2026",
         "label": "Flowers YPRR",
         "value": "2.65",
         "rank": 9,
         "rank_group": "WR",
         "season": 2026,
-        "source_updated_at": "2026-11-28T17:17:30.469000+00:00",
+        "source_updated_at": "2026-11-29T17:20:33.163000+00:00",
         "routes": 296,
         "receiving_yards": 785,
         "qualified_receivers": 116,
@@ -2256,6 +2256,6 @@
       "url": "https://nflreadr.nflverse.com/articles/nflverse_data_schedule.html"
     },
     "license": "CC BY 4.0",
-    "retrieved_at": "2026-11-28T18:54:49Z"
+    "retrieved_at": "2026-11-29T19:14:11Z"
   }
 }
