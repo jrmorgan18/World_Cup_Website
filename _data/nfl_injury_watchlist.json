@@ -1,14 +1,14 @@
 {
   "season": 2026,
-  "week": 12,
-  "as_of": "2026-11-29T19:35:48.787279+00:00",
+  "week": 13,
+  "as_of": "2026-11-30T18:45:46.106602+00:00",
   "source": {
     "file": "injuries.parquet",
     "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.parquet",
-    "fetched_at": "2026-11-29T19:35:31.331596+00:00",
-    "http_last_modified": "Sun, 29 Nov 2026 07:01:04 GMT",
-    "source_sha256": "734f335f67c50499186b0f0a451899f6fcaf68b61683a89c13911232d341f121",
-    "cache_sha256": "734f335f67c50499186b0f0a451899f6fcaf68b61683a89c13911232d341f121"
+    "fetched_at": "2026-11-30T18:45:22.595873+00:00",
+    "http_last_modified": "Mon, 30 Nov 2026 07:01:15 GMT",
+    "source_sha256": "8cc304b0cc74f28c10e53d25e7e3f9eddb3da79d32a4995a60e0a4dda03e8903",
+    "cache_sha256": "8cc304b0cc74f28c10e53d25e7e3f9eddb3da79d32a4995a60e0a4dda03e8903"
   },
   "source_max_week": 12,
   "policy": "Only confirmed OUT/IR or two consecutive injury-related DNP daily reports in the game week qualify. Later LP/FP clears the DNP trigger. At least two meaningful players in a group are required. No automatic adjustments; returns remain manual scenarios.",
@@ -81,504 +81,263 @@
     {
       "team": "ARI",
       "name": "Arizona Cardinals",
-      "coverage": "Latest report present; daily history / IR may be incomplete",
-      "report_players": 11,
-      "unresolved_participation_ids": 1,
+      "coverage": "No current-week report",
+      "report_players": 0,
+      "unresolved_participation_ids": 0,
       "cards": 0
     },
     {
       "team": "ATL",
       "name": "Atlanta Falcons",
-      "coverage": "Latest report present; daily history / IR may be incomplete",
-      "report_players": 11,
+      "coverage": "No current-week report",
+      "report_players": 0,
       "unresolved_participation_ids": 0,
-      "cards": 1
+      "cards": 0
     },
     {
       "team": "BAL",
       "name": "Baltimore Ravens",
-      "coverage": "Latest report present; daily history / IR may be incomplete",
-      "report_players": 12,
+      "coverage": "Bye",
+      "report_players": 0,
       "unresolved_participation_ids": 0,
       "cards": 0
     },
     {
       "team": "BUF",
       "name": "Buffalo Bills",
-      "coverage": "Latest report present; daily history / IR may be incomplete",
-      "report_players": 14,
+      "coverage": "No current-week report",
+      "report_players": 0,
       "unresolved_participation_ids": 0,
       "cards": 0
     },
     {
       "team": "CAR",
       "name": "Carolina Panthers",
-      "coverage": "Latest report present; daily history / IR may be incomplete",
-      "report_players": 12,
+      "coverage": "No current-week report",
+      "report_players": 0,
       "unresolved_participation_ids": 0,
       "cards": 0
     },
     {
       "team": "CHI",
       "name": "Chicago Bears",
-      "coverage": "Latest report present; daily history / IR may be incomplete",
-      "report_players": 6,
+      "coverage": "No current-week report",
+      "report_players": 0,
       "unresolved_participation_ids": 0,
       "cards": 0
     },
     {
       "team": "CIN",
       "name": "Cincinnati Bengals",
-      "coverage": "Latest report present; daily history / IR may be incomplete",
-      "report_players": 8,
+      "coverage": "No current-week report",
+      "report_players": 0,
       "unresolved_participation_ids": 0,
       "cards": 0
     },
     {
       "team": "CLE",
       "name": "Cleveland Browns",
-      "coverage": "Latest report present; daily history / IR may be incomplete",
-      "report_players": 10,
+      "coverage": "No current-week report",
+      "report_players": 0,
       "unresolved_participation_ids": 0,
       "cards": 0
     },
     {
       "team": "DAL",
       "name": "Dallas Cowboys",
-      "coverage": "Latest report present; daily history / IR may be incomplete",
-      "report_players": 13,
-      "unresolved_participation_ids": 1,
+      "coverage": "No current-week report",
+      "report_players": 0,
+      "unresolved_participation_ids": 0,
       "cards": 0
     },
     {
       "team": "DEN",
       "name": "Denver Broncos",
-      "coverage": "Latest report present; daily history / IR may be incomplete",
-      "report_players": 8,
-      "unresolved_participation_ids": 1,
+      "coverage": "No current-week report",
+      "report_players": 0,
+      "unresolved_participation_ids": 0,
       "cards": 0
     },
     {
       "team": "DET",
       "name": "Detroit Lions",
-      "coverage": "Latest report present; daily history / IR may be incomplete",
-      "report_players": 7,
+      "coverage": "No current-week report",
+      "report_players": 0,
       "unresolved_participation_ids": 0,
       "cards": 0
     },
     {
       "team": "GB",
       "name": "Green Bay Packers",
-      "coverage": "Latest report present; daily history / IR may be incomplete",
-      "report_players": 11,
-      "unresolved_participation_ids": 1,
+      "coverage": "No current-week report",
+      "report_players": 0,
+      "unresolved_participation_ids": 0,
       "cards": 0
     },
     {
       "team": "HOU",
       "name": "Houston Texans",
-      "coverage": "Latest report present; daily history / IR may be incomplete",
-      "report_players": 16,
+      "coverage": "No current-week report",
+      "report_players": 0,
       "unresolved_participation_ids": 0,
       "cards": 0
     },
     {
       "team": "IND",
       "name": "Indianapolis Colts",
-      "coverage": "Latest report present; daily history / IR may be incomplete",
-      "report_players": 11,
+      "coverage": "Bye",
+      "report_players": 0,
       "unresolved_participation_ids": 0,
       "cards": 0
     },
     {
       "team": "JAX",
       "name": "Jacksonville Jaguars",
-      "coverage": "Latest report present; daily history / IR may be incomplete",
-      "report_players": 14,
-      "unresolved_participation_ids": 1,
+      "coverage": "No current-week report",
+      "report_players": 0,
+      "unresolved_participation_ids": 0,
       "cards": 0
     },
     {
       "team": "KC",
       "name": "Kansas City Chiefs",
-      "coverage": "Latest report present; daily history / IR may be incomplete",
-      "report_players": 10,
-      "unresolved_participation_ids": 2,
+      "coverage": "No current-week report",
+      "report_players": 0,
+      "unresolved_participation_ids": 0,
       "cards": 0
     },
     {
       "team": "LA",
       "name": "Los Angeles Rams",
-      "coverage": "Latest report present; daily history / IR may be incomplete",
-      "report_players": 17,
-      "unresolved_participation_ids": 1,
-      "cards": 1
+      "coverage": "No current-week report",
+      "report_players": 0,
+      "unresolved_participation_ids": 0,
+      "cards": 0
     },
     {
       "team": "LAC",
       "name": "Los Angeles Chargers",
-      "coverage": "Latest report present; daily history / IR may be incomplete",
-      "report_players": 13,
+      "coverage": "No current-week report",
+      "report_players": 0,
       "unresolved_participation_ids": 0,
       "cards": 0
     },
     {
       "team": "LV",
       "name": "Las Vegas Raiders",
-      "coverage": "Latest report present; daily history / IR may be incomplete",
-      "report_players": 11,
+      "coverage": "Bye",
+      "report_players": 0,
       "unresolved_participation_ids": 0,
-      "cards": 1
+      "cards": 0
     },
     {
       "team": "MIA",
       "name": "Miami Dolphins",
-      "coverage": "Latest report present; daily history / IR may be incomplete",
-      "report_players": 11,
+      "coverage": "No current-week report",
+      "report_players": 0,
       "unresolved_participation_ids": 0,
       "cards": 0
     },
     {
       "team": "MIN",
       "name": "Minnesota Vikings",
-      "coverage": "Latest report present; daily history / IR may be incomplete",
-      "report_players": 8,
+      "coverage": "No current-week report",
+      "report_players": 0,
       "unresolved_participation_ids": 0,
       "cards": 0
     },
     {
       "team": "NE",
       "name": "New England Patriots",
-      "coverage": "Latest report present; daily history / IR may be incomplete",
-      "report_players": 9,
+      "coverage": "No current-week report",
+      "report_players": 0,
       "unresolved_participation_ids": 0,
-      "cards": 1
+      "cards": 0
     },
     {
       "team": "NO",
       "name": "New Orleans Saints",
-      "coverage": "Latest report present; daily history / IR may be incomplete",
-      "report_players": 8,
+      "coverage": "No current-week report",
+      "report_players": 0,
       "unresolved_participation_ids": 0,
       "cards": 0
     },
     {
       "team": "NYG",
       "name": "New York Giants",
-      "coverage": "Latest report present; daily history / IR may be incomplete",
-      "report_players": 8,
+      "coverage": "No current-week report",
+      "report_players": 0,
       "unresolved_participation_ids": 0,
       "cards": 0
     },
     {
       "team": "NYJ",
       "name": "New York Jets",
-      "coverage": "Latest report present; daily history / IR may be incomplete",
-      "report_players": 7,
+      "coverage": "Bye",
+      "report_players": 0,
       "unresolved_participation_ids": 0,
       "cards": 0
     },
     {
       "team": "PHI",
       "name": "Philadelphia Eagles",
-      "coverage": "Latest report present; daily history / IR may be incomplete",
-      "report_players": 14,
+      "coverage": "No current-week report",
+      "report_players": 0,
       "unresolved_participation_ids": 0,
       "cards": 0
     },
     {
       "team": "PIT",
       "name": "Pittsburgh Steelers",
-      "coverage": "Latest report present; daily history / IR may be incomplete",
-      "report_players": 9,
-      "unresolved_participation_ids": 1,
+      "coverage": "No current-week report",
+      "report_players": 0,
+      "unresolved_participation_ids": 0,
       "cards": 0
     },
     {
       "team": "SEA",
       "name": "Seattle Seahawks",
-      "coverage": "Latest report present; daily history / IR may be incomplete",
-      "report_players": 15,
-      "unresolved_participation_ids": 1,
+      "coverage": "No current-week report",
+      "report_players": 0,
+      "unresolved_participation_ids": 0,
       "cards": 0
     },
     {
       "team": "SF",
       "name": "San Francisco 49ers",
-      "coverage": "Latest report present; daily history / IR may be incomplete",
-      "report_players": 15,
-      "unresolved_participation_ids": 1,
+      "coverage": "No current-week report",
+      "report_players": 0,
+      "unresolved_participation_ids": 0,
       "cards": 0
     },
     {
       "team": "TB",
       "name": "Tampa Bay Buccaneers",
-      "coverage": "Latest report present; daily history / IR may be incomplete",
-      "report_players": 12,
-      "unresolved_participation_ids": 1,
-      "cards": 1
+      "coverage": "No current-week report",
+      "report_players": 0,
+      "unresolved_participation_ids": 0,
+      "cards": 0
     },
     {
       "team": "TEN",
       "name": "Tennessee Titans",
-      "coverage": "Latest report present; daily history / IR may be incomplete",
-      "report_players": 11,
+      "coverage": "No current-week report",
+      "report_players": 0,
       "unresolved_participation_ids": 0,
       "cards": 0
     },
     {
       "team": "WAS",
       "name": "Washington Commanders",
-      "coverage": "Latest report present; daily history / IR may be incomplete",
-      "report_players": 11,
+      "coverage": "No current-week report",
+      "report_players": 0,
       "unresolved_participation_ids": 0,
       "cards": 0
     }
   ],
-  "cards": [
-    {
-      "id": "2026-12-ATL-DB",
-      "team": "ATL",
-      "group": "DB",
-      "state": "Availability risk",
-      "players": [
-        {
-          "id": "00-0038628",
-          "name": "DeMarcco Hellams",
-          "position": "S",
-          "healthy_share": 0.18,
-          "status": "Confirmed OUT",
-          "return_candidate": false,
-          "report_status": "Out",
-          "practice_status": "Did Not Participate In Practice",
-          "observed_at": "2026-11-29T19:35:31.331596+00:00",
-          "practice_dates": [],
-          "source_urls": [
-            "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.parquet"
-          ]
-        },
-        {
-          "id": "00-0040156",
-          "name": "Billy Bowman Jr.",
-          "position": "CB",
-          "healthy_share": 0.65,
-          "status": "Confirmed OUT",
-          "return_candidate": false,
-          "report_status": "Out",
-          "practice_status": "Did Not Participate In Practice",
-          "observed_at": "2026-11-29T19:35:31.331596+00:00",
-          "practice_dates": [],
-          "source_urls": [
-            "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.parquet"
-          ]
-        }
-      ],
-      "confidence": "Feed screening only; replacements and game status need review",
-      "summary": "Multiple meaningful roles flagged. No automatic point adjustment.",
-      "sources": [
-        {
-          "title": "Availability evidence",
-          "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.parquet"
-        }
-      ],
-      "observed_at": "2026-11-29T19:35:31.331596+00:00",
-      "reviewed": false
-    },
-    {
-      "id": "2026-12-LA-OL",
-      "team": "LA",
-      "group": "OL",
-      "state": "Availability risk",
-      "players": [
-        {
-          "id": "00-0034114",
-          "name": "Coleman Shelton",
-          "position": "OL",
-          "healthy_share": 1.0,
-          "status": "Confirmed OUT",
-          "return_candidate": false,
-          "report_status": "Out",
-          "practice_status": "Did Not Participate In Practice",
-          "observed_at": "2026-11-29T19:35:31.331596+00:00",
-          "practice_dates": [],
-          "source_urls": [
-            "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.parquet"
-          ]
-        },
-        {
-          "id": "00-0039058",
-          "name": "Steve Avila",
-          "position": "OL",
-          "healthy_share": 1.0,
-          "status": "Confirmed OUT",
-          "return_candidate": false,
-          "report_status": "Out",
-          "practice_status": "Did Not Participate In Practice",
-          "observed_at": "2026-11-29T19:35:31.331596+00:00",
-          "practice_dates": [],
-          "source_urls": [
-            "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.parquet"
-          ]
-        }
-      ],
-      "confidence": "Feed screening only; replacements and game status need review",
-      "summary": "Multiple meaningful roles flagged. No automatic point adjustment.",
-      "sources": [
-        {
-          "title": "Availability evidence",
-          "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.parquet"
-        }
-      ],
-      "observed_at": "2026-11-29T19:35:31.331596+00:00",
-      "reviewed": false
-    },
-    {
-      "id": "2026-12-LV-FRONT",
-      "team": "LV",
-      "group": "FRONT",
-      "state": "Availability risk",
-      "players": [
-        {
-          "id": "00-0033381",
-          "name": "Adam Butler",
-          "position": "DT",
-          "healthy_share": 0.63,
-          "status": "Confirmed OUT",
-          "return_candidate": false,
-          "report_status": "Out",
-          "practice_status": "Did Not Participate In Practice",
-          "observed_at": "2026-11-29T19:35:31.331596+00:00",
-          "practice_dates": [],
-          "source_urls": [
-            "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.parquet"
-          ]
-        },
-        {
-          "id": "00-0040169",
-          "name": "Tonka Hemingway",
-          "position": "DT",
-          "healthy_share": 0.65,
-          "status": "Confirmed OUT",
-          "return_candidate": false,
-          "report_status": "Out",
-          "practice_status": "Did Not Participate In Practice",
-          "observed_at": "2026-11-29T19:35:31.331596+00:00",
-          "practice_dates": [],
-          "source_urls": [
-            "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.parquet"
-          ]
-        }
-      ],
-      "confidence": "Feed screening only; replacements and game status need review",
-      "summary": "Multiple meaningful roles flagged. No automatic point adjustment.",
-      "sources": [
-        {
-          "title": "Availability evidence",
-          "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.parquet"
-        }
-      ],
-      "observed_at": "2026-11-29T19:35:31.331596+00:00",
-      "reviewed": false
-    },
-    {
-      "id": "2026-12-NE-REC",
-      "team": "NE",
-      "group": "REC",
-      "state": "Availability risk",
-      "players": [
-        {
-          "id": "00-0035676",
-          "name": "A.J. Brown",
-          "position": "WR",
-          "healthy_share": 0.76,
-          "status": "Confirmed OUT",
-          "return_candidate": false,
-          "report_status": "Out",
-          "practice_status": "Did Not Participate In Practice",
-          "observed_at": "2026-11-29T19:35:31.331596+00:00",
-          "practice_dates": [],
-          "source_urls": [
-            "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.parquet"
-          ]
-        },
-        {
-          "id": "00-0037816",
-          "name": "Romeo Doubs",
-          "position": "WR",
-          "healthy_share": 0.73,
-          "status": "Confirmed OUT",
-          "return_candidate": false,
-          "report_status": "Out",
-          "practice_status": "Limited Participation in Practice",
-          "observed_at": "2026-11-29T19:35:31.331596+00:00",
-          "practice_dates": [],
-          "source_urls": [
-            "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.parquet"
-          ]
-        }
-      ],
-      "confidence": "Feed screening only; replacements and game status need review",
-      "summary": "Multiple meaningful roles flagged. No automatic point adjustment.",
-      "sources": [
-        {
-          "title": "Availability evidence",
-          "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.parquet"
-        }
-      ],
-      "observed_at": "2026-11-29T19:35:31.331596+00:00",
-      "reviewed": false
-    },
-    {
-      "id": "2026-12-TB-DB",
-      "team": "TB",
-      "group": "DB",
-      "state": "Availability risk",
-      "players": [
-        {
-          "id": "00-0036411",
-          "name": "Antoine Winfield Jr.",
-          "position": "S",
-          "healthy_share": 1.0,
-          "status": "Confirmed OUT",
-          "return_candidate": false,
-          "report_status": "Out",
-          "practice_status": "Did Not Participate In Practice",
-          "observed_at": "2026-11-29T19:35:31.331596+00:00",
-          "practice_dates": [],
-          "source_urls": [
-            "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.parquet"
-          ]
-        },
-        {
-          "id": "00-0040747",
-          "name": "Benjamin Morrison",
-          "position": "CB",
-          "healthy_share": 0.67,
-          "status": "Confirmed OUT",
-          "return_candidate": false,
-          "report_status": "Out",
-          "practice_status": "Did Not Participate In Practice",
-          "observed_at": "2026-11-29T19:35:31.331596+00:00",
-          "practice_dates": [],
-          "source_urls": [
-            "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.parquet"
-          ]
-        }
-      ],
-      "confidence": "Feed screening only; replacements and game status need review",
-      "summary": "Multiple meaningful roles flagged. No automatic point adjustment.",
-      "sources": [
-        {
-          "title": "Availability evidence",
-          "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.parquet"
-        }
-      ],
-      "observed_at": "2026-11-29T19:35:31.331596+00:00",
-      "reviewed": false
-    }
-  ],
+  "cards": [],
   "mapping_coverage": {
-    "snap_rows": 15217,
-    "unmapped_snap_rows": 30
+    "snap_rows": 16615,
+    "unmapped_snap_rows": 21
   }
 }
