@@ -1,4 +1,318 @@
 reports:
+  - id: "2026-11-29"
+    group: "prospects"
+    group_label: "Prospects"
+    published: "November 30, 2026"
+    window: "November 23-29, 2026"
+    week_ending: "November 29, 2026"
+    source_note: "Window: November 23-29 in America/New_York, ending Sunday night. Official club, league and federation records lead, followed by original local and local-language reporting. Secondary completed match records fill individual-statistic gaps and are labelled in each entry. All current prospects and every configured research alias were searched and reconciled; Hall and Zakrzewski are the same player. Recaps and context contain verified facts; development reads and arrows are scouting interpretation. Minutes exclude stoppage time and follow the player's club where clocks differ: CITY lists Downs entering at 69 (21 minutes), versus ESPN at 70; both Philadelphia and New England list Westfield leaving at 87, versus ESPN at 88; Parma lists Cremaschi leaving at 71, versus Frosinone at 70. Chicago's official four-save total for Brady takes precedence over ESPN's five; its 2-1 result also overrides a secondary 1-0 listing. No exact statistic is inferred from an unavailable record. Academy/reserve checks did not establish additional prospect appearances. Prior injury reports are dated and not treated as fresh clearance; speculative diagnoses and aggregator return dates are excluded. No officially confirmed club change was found."
+    summary:
+      biggest_risers: "Niko Tsakiris supplied two primary assists in San Jose's Game 2 comeback; Neil Pierre combined a clean-sheet playoff start with a crucial clearance and headed chances. Damion Downs scored his first CITY goal, Zavier Gozo returned to Premier League minutes, and Chris Brady made important saves despite Chicago's elimination. The latter three are modest individual rises, not claims of complete breakthroughs."
+      issues_to_monitor: "Wiley returned to the bench but went unused twice; Kochen conceded four on his Lyngby return; Campbell lost his starting place. Pukstas and Paredes remain in rehabilitation, while Aaronson and Hopkins have no newly confirmed clearance. No competitive action was verified for Wiley, Hall, Ellis, Mehmeti, Pukstas, Aaronson, Albert, Paredes, Sanchez, Hopkins or Ferree. Offseason players are not downgraded for having no fixture. Ellis was retained amid Orlando's coaching change, and Atlanta exercised Sanchez's 2027 option."
+      best_story: "The playoff evidence is more specific than the results: Tsakiris' two primary assists, Pierre's defensive intervention, Brady's key stops and Downs' first goal all deserve separation from team outcomes. Next week: Wednesday's deciding games for Philadelphia-New England, San Jose-Houston and St. Louis-LAFC; Gozo's follow-up involvement; Wiley's and Campbell's playing routes; and Paredes' progress from training participation toward match fitness."
+    players:
+      - profile: "caleb-wiley"
+        name: "Caleb Wiley"
+        club: "Preston North End"
+        trend: "↓"
+        direction: "falling"
+        direction_label: "Back on the bench, but still without minutes"
+        context: "0 appearances, 0 minutes; left-sided defender, Championship"
+        recap: "Wiley returned to Preston's bench after his ankle setback but was unused in both Tuesday's 4-0 win at Cardiff and Saturday's 1-1 home draw with Norwich. Alexander used other options in both matches, including a defensive change against Norwich."
+        development_read: "Returning to the matchday squad is an availability positive, but two fixtures without getting on the pitch leave the playing-time concern unresolved. The downward marker is about his current role, not an assessment of an unseen performance."
+        sources:
+          - { label: "Cardiff result and substitutions (official Preston)", url: "https://www.pnefc.net/news/2026/november/24/match-report---cardiff-city-x-x-preston-north-end-/" }
+          - { label: "Norwich teamsheet and substitutions (official Preston)", url: "https://www.pnefc.net/news/2026/november/28/match-report---preston-north-end-x---x-norwich-city/" }
+          - { label: "Completed Cardiff individual record (secondary ESPN)", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/summary?event=401880147" }
+      - profile: "damion-downs"
+        name: "Damion Downs"
+        club: "St. Louis CITY SC"
+        trend: "↑"
+        direction: "rising"
+        direction_label: "First CITY goal provides a playoff foothold"
+        context: "1 substitute appearance, 0 starts, 21 minutes; striker, MLS playoffs; 1 goal, 0 assists"
+        recap: "Unused in Monday's 3-2 home win over LAFC, Downs entered Saturday's return match at 69 minutes with CITY already 3-0 down. He finished Becher's pass with his right foot at 80 minutes for his first CITY goal and first MLS playoff goal. LAFC won 4-1; the series returns to St. Louis for Game 3."
+        development_read: "A modest rise: an actual scoring contribution is a useful response to the shortage of minutes. It was a consolation against an opponent protecting a big lead, so earning a larger role matters more than treating this as a complete breakthrough."
+        sources:
+          - { label: "Goal, entry time and Game 3 (official CITY)", url: "https://www.stlcitysc.com/news/match-report-st-louis-city-sc-falls-in-game-2-of-round-1-against-lafc-at-bmo-stadium" }
+          - { label: "Goal's significance and Damet reaction (local St. Louis American)", url: "https://www.stlamerican.com/sports/city-sc-routed-by-lafc-series-returns-to-st-louis-for-winner-take-all-game-3/" }
+          - { label: "Unused in Game 1 (secondary ESPN)", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/usa.1/summary?event=401933728" }
+      - profile: "zavier-gozo"
+        name: "Zavier Gozo"
+        club: "Crystal Palace"
+        trend: "↑"
+        direction: "rising"
+        direction_label: "Back in Premier League action"
+        context: "1 substitute appearance, 0 starts, 8 minutes; winger, Premier League; 0 goals, 0 assists; 1 shot on target"
+        recap: "Gozo replaced Guessand at 82 minutes in Sunday's 3-2 home defeat to Hull, with Palace trailing 3-0. He put his one shot on target before Palace's two late goals. He did not feature in Thursday's Europa League win over Real Sociedad and was not in Sunday's U21 side."
+        development_read: "The return to senior league minutes is a small but tangible positive after recent omissions. A short appearance in a stretched, losing game does not establish a regular role; the next step is involvement earlier and more consistently."
+        sources:
+          - { label: "Hull match report and substitution (official Palace)", url: "https://www.cpfc.co.uk/news/match-reports/match-reports-crystal-palace-hull-city-november-2026/" }
+          - { label: "Senior individual statistics (secondary ESPN)", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879230" }
+          - { label: "Europa League completed squad (secondary ESPN)", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/summary?event=401915504" }
+          - { label: "U21 report and lineup (official Palace)", url: "https://www.cpfc.co.uk/news/match-reports/u21s-report-young-eagles-well-beaten-at-manchester-united/" }
+      - profile: "julian-hall"
+        name: "Julian Hall"
+        club: "New York Red Bulls"
+        trend: "→"
+        direction: "steady"
+        direction_label: "Offseason after the international breakthrough"
+        context: "0 appearances, 0 minutes; striker, MLS offseason"
+        recap: "New York had no competitive fixture this week, and the November international window was already over. The club's November 25 roster announcement lists Hall among its returning forwards. His Haiti goal on November 17 belongs to the previous report."
+        development_read: "No new match performance changes the outlook. The next development signal is how New York builds its attack around its young forwards; offseason inactivity is not a selection setback."
+        sources:
+          - { label: "November 25 returning roster and attacking departures (official Red Bulls)", url: "https://www.newyorkredbulls.com/news/red-bull-new-york-announces-2026-end-of-year-roster-decisions" }
+          - { label: "Last U.S. match; November 17, outside this window (official U.S. Soccer)", url: "https://www.ussoccer.com/stories/2026/11/usmnt-vs-haiti-match-recap-highlights-concacaf-nations-league-cincinnati-ohio" }
+      - profile: "justin-ellis"
+        name: "Justin Ellis"
+        club: "Orlando City"
+        trend: "→"
+        direction: "steady"
+        direction_label: "Retained as Orlando resets its coaching staff"
+        context: "0 appearances, 0 minutes; attacker, MLS offseason"
+        recap: "Orlando had no match after its Wild Card elimination. The club confirmed November 24 that Ellis remains under contract through June 2027, with options for 2027-28 and 2028-29. A day earlier, Orlando parted ways with interim head coach Martin Perelman and assistant Bernardo Setti."
+        development_read: "Last week's impactful playoff cameo remains a positive, but there is no new performance to grade. The coaching change makes his next role less settled; turning that cameo into a sustained first-team opportunity is the key offseason question."
+        sources:
+          - { label: "Ellis contract and option years (official Orlando)", url: "https://www.orlandocitysc.com/news/orlando-city-sc-announces-end-of-season-roster-statuses" }
+          - { label: "November 23 coaching change (official Orlando)", url: "https://www.orlandocitysc.com/news/orlando-city-sc-parts-ways-with-interim-head-coach-martin-perelman" }
+      - profile: "adri-mehmeti"
+        name: "Adri Mehmeti"
+        club: "New York Red Bulls"
+        trend: "→"
+        direction: "steady"
+        direction_label: "Returning midfielder; no new match"
+        context: "0 appearances, 0 minutes; central midfielder, MLS offseason"
+        recap: "New York had no competitive match during the window. Its November 25 year-end roster announcement lists Mehmeti among the returning midfielders. The club declined Forsberg's option while continuing talks with him, making the midfield's eventual composition an offseason storyline."
+        development_read: "No new playing evidence warrants an arrow change. The roster reset may alter responsibilities, but it is too early to assume a larger attacking role or judge development from an empty schedule."
+        sources:
+          - { label: "Returning midfielders and Forsberg contract situation (official Red Bulls)", url: "https://www.newyorkredbulls.com/news/red-bull-new-york-announces-2026-end-of-year-roster-decisions" }
+      - profile: "neil-pierre"
+        name: "Neil Pierre"
+        club: "Philadelphia Union"
+        trend: "↑"
+        direction: "rising"
+        direction_label: "Clean-sheet start and a crucial clearance"
+        context: "1 start, 90 minutes; center back, MLS playoffs; team clean sheet; 0 goals, 0 assists"
+        recap: "Pierre completed Philadelphia's 1-0 win over New England on Saturday. He threatened with headers, including a close-range effort Turner saved at 72 minutes. Four minutes later, he cleared the danger near the goal line after Rick denied Feingold, helping keep the match scoreless before Iloski's late penalty."
+        development_read: "A strong upward week: meaningful defensive intervention and set-piece threat in a must-win playoff start. The team clean sheet is not his alone, but these are identifiable individual contributions beyond simply being selected."
+        sources:
+          - { label: "Complete lineup and minutes (official Union)", url: "https://www.philadelphiaunion.com/news/box-score-philadelphia-union-1-new-england-revolution-0-x1457" }
+          - { label: "Headed chances and defensive clearance (official Union)", url: "https://www.philadelphiaunion.com/news/recap-union-force-game-3-with-thrilling-win-over-new-england" }
+          - { label: "Turner's saves and match context (official Revolution)", url: "https://www.revolutionsoccer.net/news/recap-revolution-head-home-for-match-3-after-defeat-at-philadelphia" }
+      - profile: "chris-brady"
+        name: "Chris Brady"
+        club: "Chicago Fire"
+        trend: "↑"
+        direction: "rising"
+        direction_label: "Important saves despite playoff elimination"
+        context: "1 start, 90 minutes; goalkeeper, MLS playoffs; 4 saves, 2 goals conceded, no clean sheet"
+        recap: "Brady completed Chicago's 2-1 loss at Charlotte, which ended the Fire's season. Local MenInRed97 highlighted his diving stop from Toklomati before halftime and another sharp save from Saint-Maximin at 63 minutes. Chicago's official report credits four saves; the winner came in stoppage time after Charlotte regained possession in the Fire's half."
+        development_read: "The saves were meaningful interventions that kept Chicago in the game, rather than an empty volume statistic. A modest upward individual read despite elimination; the result alone is not evidence of a goalkeeping mistake."
+        sources:
+          - { label: "Final score, official save count and winner (official Chicago)", url: "https://www.chicagofirefc.com/news/match-recap-chicago-fire-fc-eliminated-from-mls-cup-playoffs-with-2-1-loss-at-charlotte-fc" }
+          - { label: "Specific saves and individual performance (local MenInRed97)", url: "https://www.meninred97.com/game-over-charlotte-fc-2-chicago-fire-1/" }
+      - profile: "rokas-pukstas"
+        name: "Rokas Pukstas"
+        club: "Middlesbrough"
+        trend: "✚"
+        direction: "insufficient"
+        direction_label: "Hamstring rehabilitation continues"
+        context: "0 appearances, 0 minutes; central/attacking midfielder, Championship"
+        recap: "Pukstas missed Boro's 2-1 win over Swansea and 2-0 loss at Southampton. November 26 local reporting again listed him out following hamstring surgery. Hellberg's November 19 estimate was an additional 10-12 weeks from that update, not a fresh recovery clock starting this week."
+        development_read: "No performance evaluation. The priority remains a sound rehabilitation and eventual return to training; the extended interruption delays his chance to establish a sustained role in England."
+        sources:
+          - { label: "Current absence and recovery context (local Northern Echo, republished by Yahoo)", url: "https://uk.sports.yahoo.com/news/kim-hellbergs-boro-team-selection-173000272.html" }
+          - { label: "Original November 19 coach update (firsthand Hayters reporting, republished by Yahoo)", url: "https://sports.yahoo.com/articles/lankshear-set-middlesbrough-return-hellberg-165600587.html" }
+      - profile: "cavan-sullivan"
+        name: "Cavan Sullivan"
+        club: "Philadelphia Union"
+        trend: "→"
+        direction: "steady"
+        direction_label: "Continued attacking threat in a must-win game"
+        context: "1 start, 90 minutes; attacking midfielder, MLS playoffs; 0 goals, 0 assists; 3 shots, 2 on target"
+        recap: "Sullivan completed Saturday's 1-0 win over New England and forced Turner to tip a tight-angle shot over the bar at 51 minutes. Philadelphia's recap also records another opportunity around the hour. The deciding goal was Iloski's late penalty after a Sands handball; Sullivan did not receive a goal or assist."
+        development_read: "A positive attacking presence without a decisive contribution keeps this week steady. Consistently finding shots against playoff opposition supports his case, but converting that threat into goals or created finishes is the next step."
+        sources:
+          - { label: "Sullivan's saved effort and other chances (official Union)", url: "https://www.philadelphiaunion.com/news/recap-union-force-game-3-with-thrilling-win-over-new-england" }
+          - { label: "Opposition account and full-match selection (official Revolution)", url: "https://www.revolutionsoccer.net/news/recap-revolution-head-home-for-match-3-after-defeat-at-philadelphia" }
+          - { label: "Individual shot and goal-contribution record (secondary ESPN)", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/usa.1/summary?event=401933723" }
+      - profile: "niko-tsakiris"
+        name: "Niko Tsakiris"
+        club: "San Jose Earthquakes"
+        trend: "↑"
+        direction: "rising"
+        direction_label: "Two primary assists drive the playoff comeback"
+        context: "2 starts, 180 minutes; attacking/wide midfielder, MLS playoffs; 0 goals, 2 primary assists"
+        recap: "Tsakiris completed Tuesday's 2-1 home win over Houston and Saturday's 3-2 away loss. In Game 2, his pass into Leroux began Bouda's first comeback goal after play continued through a foul, then his left-sided delivery found Marie for the equalizer. San Jose's official report credits him with two primary assists."
+        development_read: "The clearest creative rise this week: two different ways of advancing the ball into scoring actions under playoff pressure. Houston's late winner hurts San Jose, but does not erase his individual influence. Game 3 is the next test of repeatability."
+        sources:
+          - { label: "Game 1 result and scoring (official Earthquakes)", url: "https://www.sjearthquakes.com/news/match-recap-san-jose-earth" }
+          - { label: "Game 2 sequences and two-primary-assist confirmation (official Earthquakes)", url: "https://www.sjearthquakes.com/news/match-recap-san-jose-earthquakes-2-houston-dynamo-fc-3" }
+          - { label: "Game 1 completed individual record (secondary ESPN)", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/usa.1/summary?event=401933738" }
+          - { label: "Game 2 completed individual record (secondary ESPN)", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/usa.1/summary?event=401933724" }
+      - profile: "paxten-aaronson"
+        name: "Paxten Aaronson"
+        club: "Colorado Rapids"
+        trend: "✚"
+        direction: "insufficient"
+        direction_label: "Offseason following the finale injury"
+        context: "0 appearances, 0 minutes; attacking midfielder, MLS offseason"
+        recap: "Colorado had no match this week. Aaronson's last outing ended with a left-leg injury in the November 7 finale against Dallas. No new club medical announcement or confirmed return to unrestricted training was found during this window."
+        development_read: "No performance evaluation. Do not turn speculation about the injury into a diagnosis or a precise return date; a reliable recovery update is the next meaningful evidence."
+        sources:
+          - { label: "Season-ending Dallas match and injury sequence (official Rapids)", url: "https://www.coloradorapids.com/news/recap-rapids-fall-to-fc-dallas-in-1-3-decision-day-result" }
+          - { label: "November 7 forced-off report; diagnosis not confirmed (secondary RotoWire)", url: "https://www.rotowire.com/soccer/headlines/paxten-aaronson-injury-forced-off-in-defeat-545490" }
+      - profile: "mathis-albert"
+        name: "Mathis Albert"
+        club: "Borussia Dortmund"
+        trend: "→"
+        direction: "steady"
+        direction_label: "Senior bench retained; no new appearance"
+        context: "0 senior appearances, 0 minutes; attacking midfielder/winger, Bundesliga and Champions League"
+        recap: "Albert was an unused substitute in Tuesday's 1-1 draw at Arsenal and Sunday's 2-1 home defeat to Leverkusen. He retained his place in both senior matchday squads but did not receive another competitive cameo. Dortmund's U23 report also does not list him among Saturday's participants."
+        development_read: "Remaining in the senior group matters, but bench places are not new performance evidence. Neutral this week: the next meaningful step is a repeatable playing role rather than treating every unused appearance as either a breakthrough or a demotion."
+        sources:
+          - { label: "Arsenal complete teamsheet (official Dortmund)", url: "https://www.bvb.de/de/de/aktuelles/news/news.html/2026/11/24/BVB-erkaempft-sich-einen-Punkt-beim-FC-Arsenal.html" }
+          - { label: "Leverkusen complete teamsheet (official Dortmund)", url: "https://www.bvb.de/de/de/aktuelles/news/news.html/2026/11/29/BVB-verliert-gegen-Bayer-bleibt-aber-vorn.html" }
+          - { label: "U23 participants against Bochum (official Dortmund)", url: "https://www.bvb.de/de/de/aktuelles/news/news.html/2026/11/28/U23-startet-mit-Last-Minute-Sieg-in-die-Rueckrunde.html" }
+      - profile: "diego-kochen"
+        name: "Diego Kochen"
+        club: "FC Barcelona / Lyngby"
+        trend: "↓"
+        direction: "falling"
+        direction_label: "Difficult club return against Viborg"
+        context: "1 start, 90 minutes; goalkeeper, Danish Superliga; 4 goals conceded, no clean sheet"
+        recap: "Kochen returned to Lyngby's starting XI in Sunday's 4-2 home defeat to Viborg. Lyngby scored first but conceded an immediate equalizer; Viborg then scored three times between 58 and 74 minutes before Lyngby's late consolation. ESPN's completed record credits Kochen with no saves."
+        development_read: "Returning to the club lineup is useful, but four concessions without a recorded save make this a disappointing week after the international clean sheets. That is not a claim that all four goals were his fault; stronger shot-stopping and defensive outcomes are needed."
+        sources:
+          - { label: "Match report and starting goalkeeper (official Lyngby)", url: "https://lyngby-boldklub.dk/2026/11/29/nederlag-til-viborg/" }
+          - { label: "Opposition scoring account (official Viborg)", url: "https://www.vff.dk/nyhedsarkiv/8-sport/16078-tre-point-i-lyngby" }
+          - { label: "Completed goalkeeper statistics (secondary ESPN)", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/den.1/summary?event=401874500" }
+      - profile: "benjamin-cremaschi"
+        name: "Benjamin Cremaschi"
+        club: "Parma"
+        trend: "→"
+        direction: "steady"
+        direction_label: "A wingback start without an attacking breakthrough"
+        context: "1 start, 71 minutes; right wingback, Serie A; 0 goals, 0 assists"
+        recap: "Cremaschi started on the right of Parma's five-man midfield in Saturday's 3-0 loss at Frosinone and was replaced by Frigan at 71 minutes. Secondary individual statistics credit three successful tackles and six clearances, but no shot or goal contribution. Parma conceded twice before he left and once afterward."
+        development_read: "The start and defensive work are useful role evidence, while the limited attacking output prevents a stronger upward read. Neutral overall: evaluate the unusual wingback assignment separately from the team's three-goal defeat."
+        sources:
+          - { label: "Official lineup, substitution and scoring times (official Parma)", url: "https://www.parmacalcio1913.com/en/main-news/serie-a-enilive-frosinone-3-0-parma/" }
+          - { label: "Pre-match wingback role and selection context (local ParmaLive)", url: "https://www.parmalive.com/primo-piano/verso-frosinone-parma-gila-pensa-cremaschi-turno-carboni-257073" }
+          - { label: "Individual tackles and clearances (secondary RotoWire)", url: "https://www.rotowire.com/soccer/player/benjamin-cremaschi-38357" }
+      - profile: "kevin-paredes"
+        name: "Kevin Paredes"
+        club: "FC Utrecht"
+        trend: "✚"
+        direction: "insufficient"
+        direction_label: "Training participation, but not match fit"
+        context: "0 appearances, 0 minutes; winger, Eredivisie; rehabilitation"
+        recap: "Paredes did not feature in Utrecht's 4-3 win at ADO on Sunday. Local November 25 training coverage, attributed to AD reporter Marco Gerling, said he was participating under interim coach Mark Otten but was not yet match fit. Training involvement has not yet become a matchday return."
+        development_read: "No performance evaluation. Rejoining training is a rehabilitation positive, not proof of unrestricted fitness. The next milestone is availability for selection, followed by a manageable first run of minutes."
+        sources:
+          - { label: "Training participation and match-fitness status (local FCUtrecht.net, citing AD's Marco Gerling)", url: "https://www.fcutrecht.net/nieuws/geen-verassingen-bij-tweede-training-onder-otten~11244" }
+          - { label: "ADO completed squad and result (secondary ESPN)", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/summary?event=401875538" }
+      - profile: "peyton-miller"
+        name: "Peyton Miller"
+        club: "New England Revolution"
+        trend: "→"
+        direction: "steady"
+        direction_label: "Full-match winger role, quieter attacking output"
+        context: "1 start, 90 minutes; winger, later central attacker, MLS playoffs; 0 goals, 0 assists; 0 shots"
+        recap: "Miller completed New England's 1-0 defeat in Philadelphia. He started on the wing, then carried more of the central attacking responsibility after Turgeman was replaced. The Blazing Musket reports that Mitrovic wanted to exploit space with Miller's speed, but the Revolution struggled to generate chances."
+        development_read: "The continued advanced role and full match are positives, but this was quieter than his decisive opener. Neutral rather than a reversal of that progress; watch whether the central movement creates better opportunities in Game 3."
+        sources:
+          - { label: "Starting role and complete substitutions (official Revolution)", url: "https://www.revolutionsoccer.net/news/recap-revolution-head-home-for-match-3-after-defeat-at-philadelphia" }
+          - { label: "Miller's late central role and Mitrovic explanation (local The Blazing Musket)", url: "https://www.theblazingmusket.com/new-england-revolution-struggled-to-break-deadlock-in-philly/" }
+          - { label: "Completed individual shot record (secondary ESPN)", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/usa.1/summary?event=401933723" }
+      - profile: "cooper-sanchez"
+        name: "Cooper Sanchez"
+        club: "Atlanta United"
+        trend: "→"
+        direction: "steady"
+        direction_label: "Club exercises his option for 2027"
+        context: "0 appearances, 0 minutes; central midfielder, MLS offseason"
+        recap: "Atlanta had no competitive fixture this week. On November 25, the club exercised Sanchez's contract option through the 2027 calendar year as part of its year-end roster decisions. His U23 start against Ukraine was November 17 and is not a new appearance in this window."
+        development_read: "The option provides continuity, not a new performance grade. A neutral week with a positive contractual development; translating youth-international responsibility into regular club midfield minutes remains the target."
+        sources:
+          - { label: "Sanchez option exercised through 2027 (official Atlanta)", url: "https://www.atlutd.com/news/atlanta-united-announces-year-end-roster-moves-november-2026" }
+      - profile: "beau-leroux"
+        name: "Beau Leroux"
+        club: "San Jose Earthquakes"
+        trend: "→"
+        direction: "steady"
+        direction_label: "Useful halftime response in the second playoff game"
+        context: "2 appearances, 1 start, 135 minutes; central midfielder, MLS playoffs; 0 goals, 0 assists; 5 shots, 2 on target"
+        recap: "Leroux completed Tuesday's 2-1 win over Houston, then entered at halftime of Saturday's 3-2 loss with San Jose already 2-0 down. His reception of Tsakiris' pass and the foul against him led into Bouda's first comeback goal as the referee played advantage. He did not receive an official assist."
+        development_read: "A useful contribution to the fightback, balanced against moving out of the starting XI for Game 2. Neutral overall: the opening two concessions came before he entered, and his involvement should not be confused with a credited assist."
+        sources:
+          - { label: "Game 1 result and scoring (official Earthquakes)", url: "https://www.sjearthquakes.com/news/match-recap-san-jose-earth" }
+          - { label: "Halftime substitution and comeback sequence (official Earthquakes)", url: "https://www.sjearthquakes.com/news/match-recap-san-jose-earthquakes-2-houston-dynamo-fc-3" }
+          - { label: "Game 1 individual statistics (secondary ESPN)", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/usa.1/summary?event=401933738" }
+          - { label: "Game 2 individual statistics (secondary ESPN)", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/usa.1/summary?event=401933724" }
+      - profile: "francis-westfield"
+        name: "Francis Westfield"
+        club: "Philadelphia Union"
+        trend: "→"
+        direction: "steady"
+        direction_label: "Long playoff start in a clean-sheet response"
+        context: "1 start, 87 minutes; right back, MLS playoffs; 0 goals, 0 assists; 3 shots"
+        recap: "Westfield started Saturday's 1-0 home win over New England and was replaced by Bender at 87 minutes. Philadelphia kept the series alive with a late penalty and a clean sheet. ESPN records three Westfield attempts, none on target."
+        development_read: "Holding the right-back role and contributing to a better team defensive outcome are encouraging, but the shot volume did not produce a goal contribution. A steady week without claiming an individually flawless defensive performance."
+        sources:
+          - { label: "Starting role and substitution time (official Union)", url: "https://www.philadelphiaunion.com/news/box-score-philadelphia-union-1-new-england-revolution-0-x1457" }
+          - { label: "Opposition report and lineup (official Revolution)", url: "https://www.revolutionsoccer.net/news/recap-revolution-head-home-for-match-3-after-defeat-at-philadelphia" }
+          - { label: "Completed individual shots (secondary ESPN)", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/usa.1/summary?event=401933723" }
+      - profile: "cole-campbell"
+        name: "Cole Campbell"
+        club: "SV Elversberg"
+        trend: "→"
+        direction: "steady"
+        direction_label: "Bench role in a game already slipping away"
+        context: "1 substitute appearance, 0 starts, 30 minutes; winger, Bundesliga; 0 goals, 0 assists; 2 shots, 1 on target"
+        recap: "Campbell lost his starting place to Krattenmacher and replaced him at 60 minutes in Saturday's 5-0 defeat at Cologne. Elversberg were already 3-0 down. He managed two shots, one on target, but local SR reporting found that the changes did not turn the match around."
+        development_read: "A limited opportunity in a poor game state, not evidence that he caused the five-goal defeat. Neutral on the individual performance; losing the start and the team's repeated defeats make reclaiming a meaningful role the next concern."
+        sources:
+          - { label: "Starting change and match account (official Bundesliga)", url: "https://www.bundesliga.com/de/bundesliga/news/1-fc-koeln-sv-elversberg-spieltag-11-spielbericht-highlights-40180" }
+          - { label: "Team problems and substitutes' impact (local Saarländischer Rundfunk, via Tagesschau)", url: "https://www.tagesschau.de/inland/regional/saarland/sr-sve-wird-ueberrollt-elversberg-verliert-mit-05-gegen-1-fc-koeln-100.html" }
+          - { label: "Substitution and individual shots (secondary ESPN)", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/summary?event=401884721" }
+      - profile: "luca-bombino"
+        name: "Luca Bombino"
+        club: "Stoke City"
+        trend: "→"
+        direction: "steady"
+        direction_label: "Full-match return after the suspension"
+        context: "1 start, 90 minutes; left wingback, Championship; 0 goals, 0 assists; 1 shot on target"
+        recap: "Bombino served his one-match suspension during Wednesday's 2-1 win over Millwall, then returned for the full 1-0 defeat at West Ham on Saturday. He put a shot on target and was not booked. The midweek absence followed the previous week's second-yellow dismissal, not an injury."
+        development_read: "Reclaiming the starting role immediately is a positive response to the disciplinary interruption. Neutral overall: a full match and some attacking involvement without a decisive contribution, rather than another down week simply because Stoke lost."
+        sources:
+          - { label: "Served suspension and return availability (official West Ham preview)", url: "https://cdn.whufc.com/en/news/west-ham-united-v-stoke-city-or-all-you-need-to-know" }
+          - { label: "Completed West Ham individual record (secondary ESPN)", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/summary?event=401880126" }
+          - { label: "Midweek matchday squad (secondary ESPN)", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/summary?event=401880138" }
+      - profile: "jackson-hopkins"
+        name: "Jackson Hopkins"
+        club: "D.C. United"
+        trend: "✚"
+        direction: "insufficient"
+        direction_label: "Offseason after the lower-leg absence"
+        context: "0 appearances, 0 minutes; midfielder, MLS offseason"
+        recap: "D.C. had no match in the window. Hopkins' last official matchday status was out with a lower-leg injury before the November 7 finale, and local season-end coverage discussed that absence. No new club medical update or confirmed clearance was found this week."
+        development_read: "No performance evaluation. Keep the last confirmed absence separate from a claim about his exact current recovery stage. Fitness confirmation and his role under the new coaching staff are the next useful signals."
+        sources:
+          - { label: "Last official matchday status; November 7 (official MLS)", url: "https://www.mlssoccer.com/news/mls-player-status-report-matchday-35-saturday-november-7" }
+          - { label: "Run-in absence; November 9 background (local The District Press)", url: "https://thedistrictpress.com/2026/11/09/erkut-sogut-lucas-bartlett-reflect-on-difficult-dc-united-season/" }
+      - profile: "duran-ferree"
+        name: "Duran Ferree"
+        club: "San Diego FC"
+        trend: "→"
+        direction: "steady"
+        direction_label: "Offseason; next step is a regular playing route"
+        context: "0 appearances, 0 minutes; goalkeeper, MLS offseason"
+        recap: "San Diego had no match this week. Its already-published year-end roster lists Ferree under contract alongside Dos Santos and Sisniega. The club declined options on Alstrup and Jackson; those departures do not by themselves establish a new goalkeeper pecking order."
+        development_read: "No new performance changes his outlook. The remaining senior competition means that a sustained route to starts, whether at San Diego or through an officially confirmed alternative, remains more important than reading too much into offseason roster movement."
+        sources:
+          - { label: "November 20 roster decisions and retained goalkeepers; background (official San Diego)", url: "https://www.sandiegofc.com/news/san-diego-fc-announces-roster-decisions-to-conclude-2026-season" }
   - id: "2026-11-22"
     group: "prospects"
     group_label: "Prospects"
