@@ -19,10 +19,10 @@ home_image_position: "50% 33%"
 hero_alt: "Jacoby Brissett prepares to throw at Ravens practice ahead of the Texans game"
 hero_credit: "Shawn Hubbard / Baltimore Ravens Photos"
 hero_credit_url: "https://www.baltimoreravens.com/photos/top-shots-from-ravens-wednesday-practice-before-texans-game"
-home_feature: true
+home_feature: false
 home_recent: false
 home_recent_label: "Week 12 preview"
-ravens_feature: true
+ravens_feature: false
 ravens_feature_image: true
 feature_label: "Week 12 preview"
 ravens_feature_mark: "12"

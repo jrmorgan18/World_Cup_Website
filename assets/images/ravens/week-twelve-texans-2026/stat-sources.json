@@ -1,0 +1,22 @@
+{
+  "source_document": "First and Five_ Week 12.docx",
+  "game_center": "https://www.baltimoreravens.com/game-day/2026/reg-week12/ravens-at-texans/",
+  "date": "2026-11-29",
+  "figures": {
+    "final_score": {
+      "BAL": 23,
+      "HOU": 26,
+      "overtime": true
+    },
+    "ravens_sacks": 8,
+    "ravens_qb_hits": 16,
+    "ravens_pressure_rate": 46.2,
+    "stroud_passing_yards": 346,
+    "texans_third_and_long": {
+      "conversions": 5,
+      "attempts": 9,
+      "minimum_yards_to_go": 8
+    }
+  },
+  "note": "Statistics retain the article’s wording and attribution."
+}
