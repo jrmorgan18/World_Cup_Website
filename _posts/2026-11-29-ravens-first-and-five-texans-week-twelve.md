@@ -18,7 +18,7 @@ home_image_position: "55% 55%"
 hero_alt: "Travis Jones, Mike Green and Trey Hendrickson bring down C.J. Stroud against the Texans"
 hero_credit: "Shawn Hubbard / Baltimore Ravens Photos"
 hero_credit_url: "https://www.baltimoreravens.com/photos/game-action-gallery-ravens-at-texans-week-12"
-home_feature: true
+home_feature: false
 home_recent: false
 home_recent_label: "First and Five"
 ravens_feature: true

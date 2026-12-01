@@ -11,7 +11,7 @@ read_time: 25
 section_theme: "project"
 series: "USMNT Weekly"
 reporting_window: "November 21–22, 2026"
-usmnt_weekly_feature: true
+usmnt_weekly_feature: false
 home_feature: false
 home_recent: true
 feature_label: "USMNT Weekly"
