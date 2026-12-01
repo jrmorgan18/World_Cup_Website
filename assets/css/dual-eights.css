@@ -1487,6 +1487,17 @@ a.soccer-euro-totw-promo:hover img { opacity:.92; }
 .de-footer .footer-copy { display:flex; justify-content:space-between; }
 .de-footer .site-logo { display:flex; }
 .nl-fab-icon { font-family:var(--font-display); font-size:.75rem; letter-spacing:-2px; }
+.us-soccer-page .nl-fab { left:auto; right:20px; }
+@media (max-width:1100px) {
+  .us-soccer-page .site-main { padding-right:24px; }
+  .us-soccer-page .nl-fab { right:0; bottom:max(20px,env(safe-area-inset-bottom)); width:36px; padding:12px 7px; flex-direction:column; gap:10px; border-radius:10px 0 0 10px; }
+  .us-soccer-page .nl-fab-label { writing-mode:vertical-rl; transform:rotate(180deg); }
+}
+@media (max-width:400px) {
+  .us-soccer-page .post-cta .newsletter-form { flex-direction:column; min-width:0; width:100%; }
+  .us-soccer-page .post-cta .newsletter-form input,
+  .us-soccer-page .post-cta .newsletter-form button { flex:none; min-width:0; width:100%; }
+}
 
 /* Responsive */
 @media (max-width: 1180px) and (min-width: 769px) {

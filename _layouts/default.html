@@ -4,7 +4,9 @@
   {% include head.html %}
 </head>
 {% assign section_theme = page.section_theme | default: "soccer" %}
-<body{% if site.site_mode != "legacy" %} class="theme-{{ section_theme }}{% if page.layout == 'longform' %} longform-page{% endif %}"{% elsif page.layout == 'longform' %} class="longform-page"{% endif %}>
+{% assign us_soccer_page = false %}
+{% if section_theme == 'project' or section_theme == 'usmnt' or page.url contains '/soccer/project-2030/' or page.category_filter == 'usmnt' or page.categories contains 'usmnt' %}{% assign us_soccer_page = true %}{% endif %}
+<body{% if site.site_mode != "legacy" %} class="theme-{{ section_theme }}{% if us_soccer_page %} us-soccer-page{% endif %}{% if page.layout == 'longform' %} longform-page{% endif %}"{% elsif page.layout == 'longform' %} class="longform-page"{% endif %}>
   {% if site.site_mode == "legacy" %}{% include nav-legacy.html %}{% else %}{% include nav.html %}{% endif %}
   <main class="site-main">
     {{ content }}
