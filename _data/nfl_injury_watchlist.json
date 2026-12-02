@@ -1,14 +1,14 @@
 {
   "season": 2026,
   "week": 13,
-  "as_of": "2026-11-30T18:45:46.106602+00:00",
+  "as_of": "2026-12-02T04:34:47.065650+00:00",
   "source": {
     "file": "injuries.parquet",
     "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.parquet",
-    "fetched_at": "2026-11-30T18:45:22.595873+00:00",
-    "http_last_modified": "Mon, 30 Nov 2026 07:01:15 GMT",
-    "source_sha256": "8cc304b0cc74f28c10e53d25e7e3f9eddb3da79d32a4995a60e0a4dda03e8903",
-    "cache_sha256": "8cc304b0cc74f28c10e53d25e7e3f9eddb3da79d32a4995a60e0a4dda03e8903"
+    "fetched_at": "2026-12-02T04:33:33.854712+00:00",
+    "http_last_modified": "Tue, 01 Dec 2026 07:01:15 GMT",
+    "source_sha256": "f0d0274e03597862a402a649cdbf2ea612cca1e7544f52f5aa2e3d482ba9cd67",
+    "cache_sha256": "f0d0274e03597862a402a649cdbf2ea612cca1e7544f52f5aa2e3d482ba9cd67"
   },
   "source_max_week": 12,
   "policy": "Only confirmed OUT/IR or two consecutive injury-related DNP daily reports in the game week qualify. Later LP/FP clears the DNP trigger. At least two meaningful players in a group are required. No automatic adjustments; returns remain manual scenarios.",
@@ -337,7 +337,7 @@
   ],
   "cards": [],
   "mapping_coverage": {
-    "snap_rows": 16615,
+    "snap_rows": 16709,
     "unmapped_snap_rows": 21
   }
 }
