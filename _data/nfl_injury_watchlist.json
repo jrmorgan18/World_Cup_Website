@@ -1,16 +1,16 @@
 {
   "season": 2026,
   "week": 13,
-  "as_of": "2026-12-02T04:34:47.065650+00:00",
+  "as_of": "2026-12-02T09:30:37.452108+00:00",
   "source": {
     "file": "injuries.parquet",
     "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.parquet",
-    "fetched_at": "2026-12-02T04:33:33.854712+00:00",
-    "http_last_modified": "Tue, 01 Dec 2026 07:01:15 GMT",
-    "source_sha256": "f0d0274e03597862a402a649cdbf2ea612cca1e7544f52f5aa2e3d482ba9cd67",
-    "cache_sha256": "f0d0274e03597862a402a649cdbf2ea612cca1e7544f52f5aa2e3d482ba9cd67"
+    "fetched_at": "2026-12-02T09:30:18.177613+00:00",
+    "http_last_modified": "Wed, 02 Dec 2026 07:01:02 GMT",
+    "source_sha256": "ffcf930e13bb0d62bbb7de78ee143c6a6a60c792ae95f9989cb46a863211fc26",
+    "cache_sha256": "ffcf930e13bb0d62bbb7de78ee143c6a6a60c792ae95f9989cb46a863211fc26"
   },
-  "source_max_week": 12,
+  "source_max_week": 13,
   "policy": "Only confirmed OUT/IR or two consecutive injury-related DNP daily reports in the game week qualify. Later LP/FP clears the DNP trigger. At least two meaningful players in a group are required. No automatic adjustments; returns remain manual scenarios.",
   "practice_history": {
     "team_daily_reports": 0,
@@ -201,16 +201,16 @@
     {
       "team": "KC",
       "name": "Kansas City Chiefs",
-      "coverage": "No current-week report",
-      "report_players": 0,
-      "unresolved_participation_ids": 0,
+      "coverage": "Latest report present; daily history / IR may be incomplete",
+      "report_players": 13,
+      "unresolved_participation_ids": 1,
       "cards": 0
     },
     {
       "team": "LA",
       "name": "Los Angeles Rams",
-      "coverage": "No current-week report",
-      "report_players": 0,
+      "coverage": "Latest report present; daily history / IR may be incomplete",
+      "report_players": 10,
       "unresolved_participation_ids": 0,
       "cards": 0
     },

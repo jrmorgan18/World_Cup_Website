@@ -5910,6 +5910,24 @@
       "rating_games": 179,
       "model_id": "depi-refit-2026-week6",
       "projection_id": "late-season-v1"
+    },
+    {
+      "game_id": "2026_13_GB_NO",
+      "season": 2026,
+      "week": 13,
+      "generated_at": "2026-12-02T09:30:37.452108+00:00",
+      "rating_week": 12,
+      "home_margin": -3.8309855328646654,
+      "home_qb": "Spencer Rattler",
+      "away_qb": "Jordan Love",
+      "home_qb_id": "00-0039376",
+      "away_qb_id": "00-0036264",
+      "provenance": "Saved research forecast",
+      "published_before_kickoff": false,
+      "rating_week_complete": true,
+      "rating_games": 179,
+      "model_id": "depi-refit-2026-week6",
+      "projection_id": "late-season-v1"
     }
   ]
 }
