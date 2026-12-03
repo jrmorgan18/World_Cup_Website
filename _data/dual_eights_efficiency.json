@@ -2,7 +2,7 @@
   "season": 2026,
   "through_week": 12,
   "model_version": "2.1",
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-03",
   "label": "Through available Week 12 games · v2.1",
   "sample_note": "Completed games only · 45% offense / 45% defense / 10% special teams",
   "article_url": "/ravens/dual-eights-efficiency-index-week-four-2026/",
@@ -111,7 +111,7 @@
       "full_name": "Cincinnati Bengals",
       "record": "8-3",
       "value": 58.2,
-      "unrounded_value": 58.21053357125577,
+      "unrounded_value": 58.21053357125578,
       "offense_rank": 6,
       "defense_rank": 19,
       "special_teams_rank": 8
@@ -243,7 +243,7 @@
       "full_name": "Green Bay Packers",
       "record": "6-5",
       "value": 42.3,
-      "unrounded_value": 42.31676091856937,
+      "unrounded_value": 42.316760918569365,
       "offense_rank": 19,
       "defense_rank": 14,
       "special_teams_rank": 31
