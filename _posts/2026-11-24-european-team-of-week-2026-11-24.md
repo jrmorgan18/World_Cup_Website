@@ -19,10 +19,10 @@ hero_alt: "Francesco Pio Esposito celebrates his hat trick for Inter away to Ata
 hero_credit: "Inter Milan"
 hero_credit_url: "https://www.inter.it/it/notizie/atalanta-inter-serie-a-2026-2027"
 home_feature: false
-home_recent: true
+home_recent: false
 home_recent_label: "European Team of the Week"
 home_recent_theme: "soccer"
-euro_team_of_week_feature: true
+euro_team_of_week_feature: false
 soccer_promo_image: "/assets/images/euro-team-of-week-2026-11-24.png"
 soccer_promo_alt: "European Weekend Team of the Week Best XI, with Francesco Pio Esposito of Inter Milan as Player of the Week"
 soccer_promo_label: "European Team of the Week"
