@@ -5928,6 +5928,63 @@
       "rating_games": 179,
       "model_id": "depi-refit-2026-week6",
       "projection_id": "late-season-v1"
+    },
+    {
+      "game_id": "2026_13_GB_NO",
+      "season": 2026,
+      "week": 13,
+      "generated_at": "2026-12-03T13:54:48.941121+00:00",
+      "rating_week": 12,
+      "home_margin": -3.182653731740465,
+      "home_qb": "Tyler Shough",
+      "away_qb": "Jordan Love",
+      "home_qb_id": "00-0040743",
+      "away_qb_id": "00-0036264",
+      "provenance": "Saved research forecast",
+      "published_before_kickoff": false,
+      "rating_week_complete": true,
+      "rating_games": 179,
+      "model_id": "depi-refit-2026-week6",
+      "projection_id": "late-season-v1"
+    },
+    {
+      "game_id": "2026_13_PHI_ARI",
+      "season": 2026,
+      "week": 13,
+      "generated_at": "2026-12-03T13:54:48.941121+00:00",
+      "rating_week": 12,
+      "home_margin": 1.0092736250453898,
+      "home_qb": "Carson Beck",
+      "away_qb": "Joe Milton III",
+      "home_qb_id": "00-0041561",
+      "away_qb_id": "00-0039398",
+      "provenance": "Saved research forecast",
+      "published_before_kickoff": false,
+      "rating_week_complete": true,
+      "rating_games": 179,
+      "model_id": "depi-refit-2026-week6",
+      "projection_id": "late-season-v1"
+    },
+    {
+      "game_id": "2026_13_BUF_NE",
+      "season": 2026,
+      "week": 13,
+      "generated_at": "2026-12-03T13:54:48.941121+00:00",
+      "rating_week": 12,
+      "home_margin": -5.001847170967722,
+      "home_qb": "Tommy DeVito",
+      "away_qb": "Josh Allen",
+      "home_qb_id": "00-0038476",
+      "away_qb_id": "00-0034857",
+      "provenance": "Saved research forecast",
+      "published_before_kickoff": false,
+      "rating_week_complete": true,
+      "rating_games": 179,
+      "model_id": "depi-refit-2026-week6",
+      "projection_id": "late-season-v1",
+      "rating_review_adjustments": {
+        "BUF": -0.2897168230596155
+      }
     }
   ]
 }
