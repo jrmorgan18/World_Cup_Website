@@ -1,11 +1,11 @@
 {
   "season": 2026,
   "week": 13,
-  "as_of": "2026-12-04T08:45:11.986214+00:00",
+  "as_of": "2026-12-04T19:57:03.443899+00:00",
   "source": {
     "file": "injuries.parquet",
     "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.parquet",
-    "fetched_at": "2026-12-04T08:44:46.908341+00:00",
+    "fetched_at": "2026-12-04T19:56:35.362743+00:00",
     "http_last_modified": "Fri, 04 Dec 2026 07:00:58 GMT",
     "source_sha256": "e97a0422fc6dd4ca90621e4875f411424ed2814a0e1a4ac269e5768d375b3093",
     "cache_sha256": "e97a0422fc6dd4ca90621e4875f411424ed2814a0e1a4ac269e5768d375b3093"
@@ -351,7 +351,7 @@
           "return_candidate": false,
           "report_status": "Out",
           "practice_status": "Limited Participation in Practice",
-          "observed_at": "2026-12-04T08:44:46.908341+00:00",
+          "observed_at": "2026-12-04T19:56:35.362743+00:00",
           "practice_dates": [],
           "source_urls": [
             "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.parquet"
@@ -366,7 +366,7 @@
           "return_candidate": false,
           "report_status": "Out",
           "practice_status": "Did Not Participate In Practice",
-          "observed_at": "2026-12-04T08:44:46.908341+00:00",
+          "observed_at": "2026-12-04T19:56:35.362743+00:00",
           "practice_dates": [],
           "source_urls": [
             "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.parquet"
@@ -381,7 +381,7 @@
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.parquet"
         }
       ],
-      "observed_at": "2026-12-04T08:44:46.908341+00:00",
+      "observed_at": "2026-12-04T19:56:35.362743+00:00",
       "reviewed": false
     }
   ],
