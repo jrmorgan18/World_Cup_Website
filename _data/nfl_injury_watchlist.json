@@ -1,14 +1,14 @@
 {
   "season": 2026,
   "week": 13,
-  "as_of": "2026-12-05T19:34:19.712697+00:00",
+  "as_of": "2026-12-06T19:34:13.155658+00:00",
   "source": {
     "file": "injuries.parquet",
     "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.parquet",
-    "fetched_at": "2026-12-05T19:34:00.174193+00:00",
-    "http_last_modified": "Sat, 05 Dec 2026 07:01:02 GMT",
-    "source_sha256": "7937799b7f355955e0c91dbefa915dffcd3294dfa49b590aae9299a1dc708c59",
-    "cache_sha256": "7937799b7f355955e0c91dbefa915dffcd3294dfa49b590aae9299a1dc708c59"
+    "fetched_at": "2026-12-06T19:33:45.342294+00:00",
+    "http_last_modified": "Sun, 06 Dec 2026 07:01:07 GMT",
+    "source_sha256": "cf231bd787de26990bd48b6194e2136ff233699fc405eb25f1ca8cc31e51bb99",
+    "cache_sha256": "cf231bd787de26990bd48b6194e2136ff233699fc405eb25f1ca8cc31e51bb99"
   },
   "source_max_week": 13,
   "policy": "Only confirmed OUT/IR or two consecutive injury-related DNP daily reports in the game week qualify. Later LP/FP clears the DNP trigger. At least two meaningful players in a group are required. No automatic adjustments; returns remain manual scenarios.",
@@ -148,7 +148,7 @@
       "coverage": "Latest report present; daily history / IR may be incomplete",
       "report_players": 12,
       "unresolved_participation_ids": 1,
-      "cards": 0
+      "cards": 1
     },
     {
       "team": "DEN",
@@ -196,7 +196,7 @@
       "coverage": "Latest report present; daily history / IR may be incomplete",
       "report_players": 12,
       "unresolved_participation_ids": 1,
-      "cards": 2
+      "cards": 1
     },
     {
       "team": "KC",
@@ -300,7 +300,7 @@
       "coverage": "Latest report present; daily history / IR may be incomplete",
       "report_players": 16,
       "unresolved_participation_ids": 0,
-      "cards": 0
+      "cards": 1
     },
     {
       "team": "SF",
@@ -351,7 +351,7 @@
           "return_candidate": false,
           "report_status": "Out",
           "practice_status": "Did Not Participate In Practice",
-          "observed_at": "2026-12-05T19:34:00.174193+00:00",
+          "observed_at": "2026-12-06T19:33:45.342294+00:00",
           "practice_dates": [],
           "source_urls": [
             "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.parquet"
@@ -366,7 +366,7 @@
           "return_candidate": false,
           "report_status": "Out",
           "practice_status": "Limited Participation in Practice",
-          "observed_at": "2026-12-05T19:34:00.174193+00:00",
+          "observed_at": "2026-12-06T19:33:45.342294+00:00",
           "practice_dates": [],
           "source_urls": [
             "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.parquet"
@@ -381,7 +381,55 @@
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.parquet"
         }
       ],
-      "observed_at": "2026-12-05T19:34:00.174193+00:00",
+      "observed_at": "2026-12-06T19:33:45.342294+00:00",
+      "reviewed": false
+    },
+    {
+      "id": "2026-13-DAL-REC",
+      "team": "DAL",
+      "group": "REC",
+      "state": "Availability risk",
+      "players": [
+        {
+          "id": "00-0037801",
+          "name": "KaVontae Turpin",
+          "position": "WR",
+          "healthy_share": 0.17,
+          "status": "Confirmed OUT",
+          "return_candidate": false,
+          "report_status": "Out",
+          "practice_status": "Did Not Participate In Practice",
+          "observed_at": "2026-12-06T19:33:45.342294+00:00",
+          "practice_dates": [],
+          "source_urls": [
+            "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.parquet"
+          ]
+        },
+        {
+          "id": "00-0038041",
+          "name": "Jake Ferguson",
+          "position": "TE",
+          "healthy_share": 0.76,
+          "status": "Confirmed OUT",
+          "return_candidate": false,
+          "report_status": "Out",
+          "practice_status": "Did Not Participate In Practice",
+          "observed_at": "2026-12-06T19:33:45.342294+00:00",
+          "practice_dates": [],
+          "source_urls": [
+            "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.parquet"
+          ]
+        }
+      ],
+      "confidence": "Feed screening only; replacements and game status need review",
+      "summary": "Multiple meaningful roles flagged. No automatic point adjustment.",
+      "sources": [
+        {
+          "title": "Availability evidence",
+          "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.parquet"
+        }
+      ],
+      "observed_at": "2026-12-06T19:33:45.342294+00:00",
       "reviewed": false
     },
     {
@@ -399,7 +447,7 @@
           "return_candidate": false,
           "report_status": "Out",
           "practice_status": "Did Not Participate In Practice",
-          "observed_at": "2026-12-05T19:34:00.174193+00:00",
+          "observed_at": "2026-12-06T19:33:45.342294+00:00",
           "practice_dates": [],
           "source_urls": [
             "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.parquet"
@@ -414,7 +462,7 @@
           "return_candidate": false,
           "report_status": "Out",
           "practice_status": "Did Not Participate In Practice",
-          "observed_at": "2026-12-05T19:34:00.174193+00:00",
+          "observed_at": "2026-12-06T19:33:45.342294+00:00",
           "practice_dates": [],
           "source_urls": [
             "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.parquet"
@@ -429,55 +477,7 @@
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.parquet"
         }
       ],
-      "observed_at": "2026-12-05T19:34:00.174193+00:00",
-      "reviewed": false
-    },
-    {
-      "id": "2026-13-JAX-OL",
-      "team": "JAX",
-      "group": "OL",
-      "state": "Availability risk",
-      "players": [
-        {
-          "id": "00-0036975",
-          "name": "Walker Little",
-          "position": "OL",
-          "healthy_share": 1.0,
-          "status": "Confirmed OUT",
-          "return_candidate": false,
-          "report_status": "Out",
-          "practice_status": "Did Not Participate In Practice",
-          "observed_at": "2026-12-05T19:34:00.174193+00:00",
-          "practice_dates": [],
-          "source_urls": [
-            "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.parquet"
-          ]
-        },
-        {
-          "id": "00-0040146",
-          "name": "Wyatt Milum",
-          "position": "OL",
-          "healthy_share": 0.39,
-          "status": "Confirmed OUT",
-          "return_candidate": false,
-          "report_status": "Out",
-          "practice_status": "Did Not Participate In Practice",
-          "observed_at": "2026-12-05T19:34:00.174193+00:00",
-          "practice_dates": [],
-          "source_urls": [
-            "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.parquet"
-          ]
-        }
-      ],
-      "confidence": "Feed screening only; replacements and game status need review",
-      "summary": "Multiple meaningful roles flagged. No automatic point adjustment.",
-      "sources": [
-        {
-          "title": "Availability evidence",
-          "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.parquet"
-        }
-      ],
-      "observed_at": "2026-12-05T19:34:00.174193+00:00",
+      "observed_at": "2026-12-06T19:33:45.342294+00:00",
       "reviewed": false
     },
     {
@@ -495,7 +495,7 @@
           "return_candidate": false,
           "report_status": "Out",
           "practice_status": "Did Not Participate In Practice",
-          "observed_at": "2026-12-05T19:34:00.174193+00:00",
+          "observed_at": "2026-12-06T19:33:45.342294+00:00",
           "practice_dates": [],
           "source_urls": [
             "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.parquet"
@@ -510,7 +510,7 @@
           "return_candidate": false,
           "report_status": "Out",
           "practice_status": "Did Not Participate In Practice",
-          "observed_at": "2026-12-05T19:34:00.174193+00:00",
+          "observed_at": "2026-12-06T19:33:45.342294+00:00",
           "practice_dates": [],
           "source_urls": [
             "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.parquet"
@@ -525,7 +525,7 @@
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.parquet"
         }
       ],
-      "observed_at": "2026-12-05T19:34:00.174193+00:00",
+      "observed_at": "2026-12-06T19:33:45.342294+00:00",
       "reviewed": false
     },
     {
@@ -543,7 +543,7 @@
           "return_candidate": false,
           "report_status": "Out",
           "practice_status": "Limited Participation in Practice",
-          "observed_at": "2026-12-05T19:34:00.174193+00:00",
+          "observed_at": "2026-12-06T19:33:45.342294+00:00",
           "practice_dates": [],
           "source_urls": [
             "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.parquet"
@@ -558,7 +558,7 @@
           "return_candidate": false,
           "report_status": "Out",
           "practice_status": "Did Not Participate In Practice",
-          "observed_at": "2026-12-05T19:34:00.174193+00:00",
+          "observed_at": "2026-12-06T19:33:45.342294+00:00",
           "practice_dates": [],
           "source_urls": [
             "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.parquet"
@@ -573,7 +573,7 @@
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.parquet"
         }
       ],
-      "observed_at": "2026-12-05T19:34:00.174193+00:00",
+      "observed_at": "2026-12-06T19:33:45.342294+00:00",
       "reviewed": false
     },
     {
@@ -591,7 +591,7 @@
           "return_candidate": false,
           "report_status": "Out",
           "practice_status": "Did Not Participate In Practice",
-          "observed_at": "2026-12-05T19:34:00.174193+00:00",
+          "observed_at": "2026-12-06T19:33:45.342294+00:00",
           "practice_dates": [],
           "source_urls": [
             "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.parquet"
@@ -606,7 +606,7 @@
           "return_candidate": false,
           "report_status": "Out",
           "practice_status": "Did Not Participate In Practice",
-          "observed_at": "2026-12-05T19:34:00.174193+00:00",
+          "observed_at": "2026-12-06T19:33:45.342294+00:00",
           "practice_dates": [],
           "source_urls": [
             "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.parquet"
@@ -621,7 +621,55 @@
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.parquet"
         }
       ],
-      "observed_at": "2026-12-05T19:34:00.174193+00:00",
+      "observed_at": "2026-12-06T19:33:45.342294+00:00",
+      "reviewed": false
+    },
+    {
+      "id": "2026-13-SEA-OL",
+      "team": "SEA",
+      "group": "OL",
+      "state": "Availability risk",
+      "players": [
+        {
+          "id": "00-0037812",
+          "name": "Abraham Lucas",
+          "position": "T",
+          "healthy_share": 1.0,
+          "status": "Confirmed OUT",
+          "return_candidate": false,
+          "report_status": "Out",
+          "practice_status": "Did Not Participate In Practice",
+          "observed_at": "2026-12-06T19:33:45.342294+00:00",
+          "practice_dates": [],
+          "source_urls": [
+            "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.parquet"
+          ]
+        },
+        {
+          "id": "00-0039020",
+          "name": "Anthony Bradford",
+          "position": "G",
+          "healthy_share": 1.0,
+          "status": "Confirmed OUT",
+          "return_candidate": false,
+          "report_status": "Out",
+          "practice_status": "Did Not Participate In Practice",
+          "observed_at": "2026-12-06T19:33:45.342294+00:00",
+          "practice_dates": [],
+          "source_urls": [
+            "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.parquet"
+          ]
+        }
+      ],
+      "confidence": "Feed screening only; replacements and game status need review",
+      "summary": "Multiple meaningful roles flagged. No automatic point adjustment.",
+      "sources": [
+        {
+          "title": "Availability evidence",
+          "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.parquet"
+        }
+      ],
+      "observed_at": "2026-12-06T19:33:45.342294+00:00",
       "reviewed": false
     },
     {
@@ -639,7 +687,7 @@
           "return_candidate": false,
           "report_status": "Out",
           "practice_status": "Did Not Participate In Practice",
-          "observed_at": "2026-12-05T19:34:00.174193+00:00",
+          "observed_at": "2026-12-06T19:33:45.342294+00:00",
           "practice_dates": [],
           "source_urls": [
             "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.parquet"
@@ -654,7 +702,7 @@
           "return_candidate": false,
           "report_status": "Out",
           "practice_status": "Did Not Participate In Practice",
-          "observed_at": "2026-12-05T19:34:00.174193+00:00",
+          "observed_at": "2026-12-06T19:33:45.342294+00:00",
           "practice_dates": [],
           "source_urls": [
             "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.parquet"
@@ -669,7 +717,7 @@
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.parquet"
         }
       ],
-      "observed_at": "2026-12-05T19:34:00.174193+00:00",
+      "observed_at": "2026-12-06T19:33:45.342294+00:00",
       "reviewed": false
     },
     {
@@ -687,7 +735,7 @@
           "return_candidate": false,
           "report_status": "Out",
           "practice_status": "Did Not Participate In Practice",
-          "observed_at": "2026-12-05T19:34:00.174193+00:00",
+          "observed_at": "2026-12-06T19:33:45.342294+00:00",
           "practice_dates": [],
           "source_urls": [
             "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.parquet"
@@ -702,7 +750,7 @@
           "return_candidate": false,
           "report_status": "Out",
           "practice_status": "Did Not Participate In Practice",
-          "observed_at": "2026-12-05T19:34:00.174193+00:00",
+          "observed_at": "2026-12-06T19:33:45.342294+00:00",
           "practice_dates": [],
           "source_urls": [
             "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.parquet"
@@ -717,7 +765,7 @@
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.parquet"
         }
       ],
-      "observed_at": "2026-12-05T19:34:00.174193+00:00",
+      "observed_at": "2026-12-06T19:33:45.342294+00:00",
       "reviewed": false
     }
   ],
