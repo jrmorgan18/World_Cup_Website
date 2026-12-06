@@ -1,0 +1,62 @@
+{
+  "john-r-miller-the-great-unknowing.webp": {
+    "url": "https://jrmillermusic.com/wp-content/uploads/2026/02/JRM_THE-GREAT-UNKNOWING_COVER-CMYK.webp",
+    "page": "https://jrmillermusic.com/",
+    "credit": "John R. Miller / Rounder Records",
+    "size": [
+      1500,
+      1500
+    ],
+    "format": "WEBP"
+  },
+  "john-r-miller-official-photo.webp": {
+    "url": "https://jrmillermusic.com/wp-content/uploads/2026/02/L1000032-crop23.webp",
+    "page": "https://jrmillermusic.com/",
+    "credit": "John R. Miller / official artist website",
+    "size": [
+      2500,
+      1820
+    ],
+    "format": "WEBP"
+  },
+  "goose-big-modern.jpg": {
+    "url": "https://f4.bcbits.com/img/a4008514666_10.jpg",
+    "page": "https://goosetheband.bandcamp.com/album/big-modern",
+    "credit": "Goose / No Coincidence Records",
+    "size": [
+      1200,
+      1200
+    ],
+    "format": "JPEG"
+  },
+  "thomas-dollbaum-birds-of-paradise.jpg": {
+    "url": "https://f4.bcbits.com/img/a0455522383_10.jpg",
+    "page": "https://thomasdollbaum.bandcamp.com/album/birds-of-paradise",
+    "credit": "Cover art by Cora Nimtz / Dear Life Records",
+    "size": [
+      1200,
+      1200
+    ],
+    "format": "JPEG"
+  },
+  "tedeschi-trucks-band-future-soul.jpg": {
+    "url": "https://tedeschitrucksband.com/assets/Layer-3-album-art.jpeg",
+    "page": "https://tedeschitrucksband.com/",
+    "credit": "Tedeschi Trucks Band / Fantasy Records",
+    "size": [
+      1625,
+      1614
+    ],
+    "format": "JPEG"
+  },
+  "johnny-blue-skies-mutiny-after-midnight.webp": {
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c0/81/77/c08177b2-b30e-7619-1f30-30c06caa0e9a/075679583062.jpg/1200x1200bb.webp",
+    "page": "https://music.apple.com/us/album/mutiny-after-midnight-itunes-exclusive/1888640227",
+    "credit": "Johnny Blue Skies & the Dark Clouds / High Top Mountain Records / Atlantic Outpost",
+    "size": [
+      1200,
+      1200
+    ],
+    "format": "WEBP"
+  }
+}

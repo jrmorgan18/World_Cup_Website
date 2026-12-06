@@ -1,0 +1,16 @@
+/* Album art stays whole, with the same purple palette as First and Five. */
+.article-body .album-cover-figure { max-width:510px; margin:22px auto 34px; padding:12px; border:1px solid #49315f; background:#15121a; }
+.album-cover-link { display:block; }
+.article-body .album-cover-figure img { display:block; width:100%; height:auto; max-height:none; margin:0; border-radius:0; object-fit:contain; }
+.album-cover-figure figcaption { padding:14px 4px 2px; font-family:var(--font-body); font-size:.9rem; line-height:1.45; color:#f2eef7; }
+.album-cover-figure figcaption strong,.album-cover-figure figcaption span,.album-cover-figure figcaption small { display:block; }
+.album-cover-figure figcaption strong { color:#e5bb59; }
+.album-cover-figure figcaption span { margin:3px 0 8px; }
+.album-cover-figure figcaption small { color:#c4b7cf; font-size:.75rem; }
+.album-cover-figure figcaption a { color:#c5a5ed; text-decoration:underline; text-underline-offset:3px; }
+.album-cover-link:focus-visible { outline:3px solid #e5bb59; outline-offset:5px; }
+.article-body .album-standouts { border-left:3px solid #a982e7; padding:10px 16px; background:#15121a; color:#f2eef7; font-size:1rem; }
+.article-body .album-song-list { margin:20px 0 32px; padding-left:24px; }
+.article-body .album-song-list li { margin:8px 0; padding-left:4px; }
+.article-body .album-honorable-list { line-height:2; }
+@media(max-width:520px) { .article-body .album-cover-figure { padding:8px; } .album-cover-figure figcaption { padding:12px 3px 2px; } }
