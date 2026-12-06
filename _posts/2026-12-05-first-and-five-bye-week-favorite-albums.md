@@ -33,7 +33,7 @@ tldr: ["This bye-week edition picks five personal favorites released in 2026, sh
 
 <p data-source-paragraph="5">Instead, I&#x27;m presenting my five favorite new albums of 2026. I limited the list to albums actually released in 2026, as opposed to albums that were simply new to me this year.</p>
 
-<p data-source-paragraph="6">My musical tastes are probably in the same general ballpark as Drew&#x27;s, though maybe not perfectly aligned (I’m a little higher on The Beatles). To give you an idea, if you held me down and made me name my four favorite artists, I’d give you Bob Dylan, The Allman Brothers, The Grateful Dead and Led Zeppelin. So if none of those are in your wheelhouse, this list may not be for you.</p>
+<p data-source-paragraph="6">To give you an idea of my musical tastes, if you held me down and made me name my four favorite artists, I’d give you Bob Dylan, The Allman Brothers, The Grateful Dead and Led Zeppelin. So if none of those are in your wheelhouse, this list may not be for you.</p>
 
 <p data-source-paragraph="7">I&#x27;m also not pretending these are objectively the five best albums released this year. There are undoubtedly hundreds of excellent albums I haven&#x27;t heard.</p>
 
@@ -191,11 +191,11 @@ tldr: ["This bye-week edition picks five personal favorites released in 2026, sh
 
 <h3 id="honorable-mentions" data-source-paragraph="74"><strong>Five other albums that didn’t quite make the list:</strong></h3>
 
-<p class="album-honorable-list" data-source-paragraph="75">Billy Strings - “So Much for Goodbyes”<br>
-Angine de Poitrine - “Vol. II”<br>
-Pony Bradshaw - “Ode to Humanity”<br>
-Jack White - “Frozen Charlotte”<br>
-Brandon Flowers - “THRASHER”</p>
+<p class="album-honorable-list" data-source-paragraph="75">Billy Strings - <em>So Much for Goodbyes</em><br>
+Angine de Poitrine - <em>Vol. II</em><br>
+Pony Bradshaw - <em>Ode to Humidity</em><br>
+Jack White - <em>Frozen Charlotte</em><br>
+Brandon Flowers - <em>THRASHER</em></p>
 
 <h3 id="favorite-songs" data-source-paragraph="77"><strong>Ten Favorite Songs of 2026:<br>
 </strong></h3>
