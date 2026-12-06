@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T15:58:31Z",
-  "as_of": "2026-12-05",
+  "generated_at": "2026-12-06T15:59:50Z",
+  "as_of": "2026-12-06",
   "season": 2026,
   "season_label": "2026-27",
   "team": {
@@ -16,7 +16,7 @@
       "table_label": "La Liga table",
       "slug": "esp.1",
       "teams_ranked": 20,
-      "current_snapshot": "laliga-md-15",
+      "current_snapshot": "laliga-md-16",
       "snapshots": [
         {
           "id": "laliga-md-01",
@@ -1412,6 +1412,99 @@
               "source": "ESPN match statistics"
             }
           }
+        },
+        {
+          "id": "laliga-md-16",
+          "matchday": 16,
+          "label": "Matchday 16",
+          "previous_snapshot": "laliga-md-15",
+          "date": "2026-12-05T20:00Z",
+          "sample_note": "16 La Liga matches played",
+          "record": "15-0-1",
+          "points": 45,
+          "teams_ranked": 20,
+          "metrics": {
+            "blaugrana_index": {
+              "value": 94.7,
+              "rank": 2,
+              "source": "Dual Eights index from ESPN match statistics"
+            },
+            "points_per_match": {
+              "value": 2.81,
+              "rank": 1,
+              "source": "ESPN competition results"
+            },
+            "goal_difference": {
+              "value": 44.0,
+              "rank": 1,
+              "source": "ESPN competition results"
+            },
+            "xg_difference_per_match": {
+              "value": 2.16,
+              "rank": 1,
+              "source": "ESPN match statistics"
+            },
+            "goals_per_match": {
+              "value": 3.88,
+              "rank": 1,
+              "source": "ESPN match statistics"
+            },
+            "xg_per_match": {
+              "value": 3.14,
+              "rank": 1,
+              "source": "ESPN match statistics"
+            },
+            "big_chances_per_match": {
+              "value": 4.8,
+              "rank": 1,
+              "source": "ESPN match statistics"
+            },
+            "shot_conversion": {
+              "value": 18.9,
+              "rank": 1,
+              "source": "ESPN match statistics"
+            },
+            "goals_conceded_per_match": {
+              "value": 1.12,
+              "rank": 4,
+              "source": "ESPN match statistics"
+            },
+            "xga_per_match": {
+              "value": 0.98,
+              "rank": 2,
+              "source": "ESPN match statistics"
+            },
+            "clean_sheet_rate": {
+              "value": 25.0,
+              "rank": 11,
+              "source": "ESPN match statistics"
+            },
+            "box_shots_conceded_per_match": {
+              "value": 4.7,
+              "rank": 1,
+              "source": "ESPN match statistics"
+            },
+            "possession_pct": {
+              "value": 68.7,
+              "rank": 1,
+              "source": "ESPN match statistics"
+            },
+            "pass_accuracy": {
+              "value": 90.8,
+              "rank": 1,
+              "source": "ESPN match statistics"
+            },
+            "ppda": {
+              "value": 8.7,
+              "rank": 1,
+              "source": "ESPN match statistics"
+            },
+            "final_third_entries_per_match": {
+              "value": 70.1,
+              "rank": 1,
+              "source": "ESPN match statistics"
+            }
+          }
         }
       ],
       "table": [
@@ -1422,14 +1515,14 @@
           "abbreviation": "BAR",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
           "rank": 1,
-          "played": 15,
-          "wins": 14,
+          "played": 16,
+          "wins": 15,
           "draws": 0,
           "losses": 1,
-          "goals_for": 58,
-          "goals_against": 17,
-          "goal_difference": 41,
-          "points": 42
+          "goals_for": 62,
+          "goals_against": 18,
+          "goal_difference": 44,
+          "points": 45
         },
         {
           "team_id": "86",
@@ -1502,14 +1595,30 @@
           "abbreviation": "RSO",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
           "rank": 6,
-          "played": 15,
+          "played": 16,
           "wins": 7,
           "draws": 1,
-          "losses": 7,
-          "goals_for": 25,
-          "goals_against": 31,
-          "goal_difference": -6,
+          "losses": 8,
+          "goals_for": 26,
+          "goals_against": 34,
+          "goal_difference": -8,
           "points": 22
+        },
+        {
+          "team_id": "102",
+          "name": "Villarreal",
+          "short_name": "Villarreal",
+          "abbreviation": "VIL",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
+          "rank": 7,
+          "played": 15,
+          "wins": 6,
+          "draws": 3,
+          "losses": 6,
+          "goals_for": 24,
+          "goals_against": 20,
+          "goal_difference": 4,
+          "points": 21
         },
         {
           "team_id": "96",
@@ -1517,7 +1626,7 @@
           "short_name": "Alavés",
           "abbreviation": "ALA",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
-          "rank": 7,
+          "rank": 8,
           "played": 15,
           "wins": 5,
           "draws": 5,
@@ -1533,7 +1642,7 @@
           "short_name": "Racing",
           "abbreviation": "RAC",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
-          "rank": 8,
+          "rank": 9,
           "played": 15,
           "wins": 6,
           "draws": 2,
@@ -1549,7 +1658,7 @@
           "short_name": "Athletic",
           "abbreviation": "ATH",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
-          "rank": 9,
+          "rank": 10,
           "played": 13,
           "wins": 5,
           "draws": 4,
@@ -1560,20 +1669,20 @@
           "points": 19
         },
         {
-          "team_id": "102",
-          "name": "Villarreal",
-          "short_name": "Villarreal",
-          "abbreviation": "VIL",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
-          "rank": 10,
-          "played": 14,
+          "team_id": "97",
+          "name": "Osasuna",
+          "short_name": "Osasuna",
+          "abbreviation": "OSA",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
+          "rank": 11,
+          "played": 15,
           "wins": 5,
-          "draws": 3,
+          "draws": 4,
           "losses": 6,
-          "goals_for": 21,
-          "goals_against": 19,
-          "goal_difference": 2,
-          "points": 18
+          "goals_for": 16,
+          "goals_against": 24,
+          "goal_difference": -8,
+          "points": 19
         },
         {
           "team_id": "90",
@@ -1581,7 +1690,7 @@
           "short_name": "Deportivo",
           "abbreviation": "DEP",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
-          "rank": 11,
+          "rank": 12,
           "played": 15,
           "wins": 4,
           "draws": 6,
@@ -1592,12 +1701,28 @@
           "points": 18
         },
         {
+          "team_id": "101",
+          "name": "Rayo Vallecano",
+          "short_name": "Rayo",
+          "abbreviation": "RAY",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
+          "rank": 13,
+          "played": 14,
+          "wins": 5,
+          "draws": 3,
+          "losses": 6,
+          "goals_for": 18,
+          "goals_against": 23,
+          "goal_difference": -5,
+          "points": 18
+        },
+        {
           "team_id": "88",
           "name": "Espanyol",
           "short_name": "Espanyol",
           "abbreviation": "ESP",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
-          "rank": 12,
+          "rank": 14,
           "played": 15,
           "wins": 4,
           "draws": 5,
@@ -1608,51 +1733,19 @@
           "points": 17
         },
         {
-          "team_id": "97",
-          "name": "Osasuna",
-          "short_name": "Osasuna",
-          "abbreviation": "OSA",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
-          "rank": 13,
-          "played": 14,
-          "wins": 4,
-          "draws": 4,
-          "losses": 6,
-          "goals_for": 14,
-          "goals_against": 24,
-          "goal_difference": -10,
-          "points": 16
-        },
-        {
-          "team_id": "101",
-          "name": "Rayo Vallecano",
-          "short_name": "Rayo",
-          "abbreviation": "RAY",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
-          "rank": 14,
-          "played": 13,
-          "wins": 4,
-          "draws": 3,
-          "losses": 6,
-          "goals_for": 16,
-          "goals_against": 22,
-          "goal_difference": -6,
-          "points": 15
-        },
-        {
           "team_id": "85",
           "name": "Celta Vigo",
           "short_name": "Celta Vigo",
           "abbreviation": "CEL",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
           "rank": 15,
-          "played": 14,
+          "played": 15,
           "wins": 2,
           "draws": 7,
-          "losses": 5,
-          "goals_for": 12,
-          "goals_against": 14,
-          "goal_difference": -2,
+          "losses": 6,
+          "goals_for": 13,
+          "goals_against": 18,
+          "goal_difference": -5,
           "points": 13
         },
         {
@@ -1694,13 +1787,13 @@
           "abbreviation": "LEV",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
           "rank": 18,
-          "played": 14,
+          "played": 15,
           "wins": 2,
           "draws": 6,
-          "losses": 6,
-          "goals_for": 18,
-          "goals_against": 25,
-          "goal_difference": -7,
+          "losses": 7,
+          "goals_for": 19,
+          "goals_against": 27,
+          "goal_difference": -8,
           "points": 12
         },
         {
@@ -1710,13 +1803,13 @@
           "abbreviation": "ELC",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
           "rank": 19,
-          "played": 14,
+          "played": 15,
           "wins": 2,
           "draws": 5,
-          "losses": 7,
+          "losses": 8,
           "goals_for": 17,
-          "goals_against": 24,
-          "goal_difference": -7,
+          "goals_against": 26,
+          "goal_difference": -9,
           "points": 11
         },
         {
@@ -1743,14 +1836,14 @@
         "abbreviation": "BAR",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
         "rank": 1,
-        "played": 15,
-        "wins": 14,
+        "played": 16,
+        "wins": 15,
         "draws": 0,
         "losses": 1,
-        "goals_for": 58,
-        "goals_against": 17,
-        "goal_difference": 41,
-        "points": 42
+        "goals_for": 62,
+        "goals_against": 18,
+        "goal_difference": 44,
+        "points": 45
       },
       "form": [
         "W",
@@ -1760,6 +1853,38 @@
         "W"
       ],
       "matches": [
+        {
+          "event_id": "401882783",
+          "competition": "laliga",
+          "date": "2026-12-05T20:00Z",
+          "completed": true,
+          "status_detail": "FT",
+          "location": "home",
+          "venue": "Spotify Camp Nou",
+          "opponent": "Celta Vigo",
+          "opponent_short": "Celta Vigo",
+          "opponent_abbr": "CEL",
+          "opponent_id": "85",
+          "opponent_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
+          "goals_for": 4,
+          "goals_against": 1,
+          "result": "W",
+          "detail": {
+            "xg": 3.33,
+            "xga": 1.03,
+            "possession": 63.9,
+            "shots": 21,
+            "shots_on_target": 6,
+            "big_chances": 5,
+            "ppda": 10.3,
+            "final_third_entries": 38,
+            "touches_in_box": 39,
+            "high_turnovers": 10,
+            "opponent_xg": 1.03,
+            "opponent_shots": 8,
+            "opponent_possession": 36.1
+          }
+        },
         {
           "event_id": "401882700",
           "competition": "laliga",
@@ -2242,43 +2367,11 @@
         }
       ],
       "last_match": {
-        "event_id": "401882700",
-        "competition": "laliga",
-        "date": "2026-12-02T20:30Z",
-        "completed": true,
-        "status_detail": "FT",
-        "location": "home",
-        "venue": "Spotify Camp Nou",
-        "opponent": "Atlético Madrid",
-        "opponent_short": "Atlético",
-        "opponent_abbr": "ATM",
-        "opponent_id": "1068",
-        "opponent_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
-        "goals_for": 2,
-        "goals_against": 1,
-        "result": "W",
-        "detail": {
-          "xg": 2.2,
-          "xga": 0.42,
-          "possession": 56.9,
-          "shots": 13,
-          "shots_on_target": 7,
-          "big_chances": 4,
-          "ppda": 12.0,
-          "final_third_entries": 65,
-          "touches_in_box": 21,
-          "high_turnovers": 7,
-          "opponent_xg": 0.42,
-          "opponent_shots": 10,
-          "opponent_possession": 43.1
-        }
-      },
-      "next_match": {
         "event_id": "401882783",
         "competition": "laliga",
         "date": "2026-12-05T20:00Z",
-        "completed": false,
-        "status_detail": "12/5 - 3:00 PM EST",
+        "completed": true,
+        "status_detail": "FT",
         "location": "home",
         "venue": "Spotify Camp Nou",
         "opponent": "Celta Vigo",
@@ -2286,28 +2379,43 @@
         "opponent_abbr": "CEL",
         "opponent_id": "85",
         "opponent_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
+        "goals_for": 4,
+        "goals_against": 1,
+        "result": "W",
+        "detail": {
+          "xg": 3.33,
+          "xga": 1.03,
+          "possession": 63.9,
+          "shots": 21,
+          "shots_on_target": 6,
+          "big_chances": 5,
+          "ppda": 10.3,
+          "final_third_entries": 38,
+          "touches_in_box": 39,
+          "high_turnovers": 10,
+          "opponent_xg": 1.03,
+          "opponent_shots": 8,
+          "opponent_possession": 36.1
+        }
+      },
+      "next_match": {
+        "event_id": "401882770",
+        "competition": "laliga",
+        "date": "2026-12-12T17:30Z",
+        "completed": false,
+        "status_detail": "12/12 - 12:30 PM EST",
+        "location": "away",
+        "venue": "La Rosaleda",
+        "opponent": "Málaga",
+        "opponent_short": "Málaga",
+        "opponent_abbr": "MCF",
+        "opponent_id": "99",
+        "opponent_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
         "goals_for": null,
         "goals_against": null,
         "result": null
       },
       "fixtures": [
-        {
-          "event_id": "401882783",
-          "competition": "laliga",
-          "date": "2026-12-05T20:00Z",
-          "completed": false,
-          "status_detail": "12/5 - 3:00 PM EST",
-          "location": "home",
-          "venue": "Spotify Camp Nou",
-          "opponent": "Celta Vigo",
-          "opponent_short": "Celta Vigo",
-          "opponent_abbr": "CEL",
-          "opponent_id": "85",
-          "opponent_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
-          "goals_for": null,
-          "goals_against": null,
-          "result": null
-        },
         {
           "event_id": "401882770",
           "competition": "laliga",
@@ -2389,6 +2497,23 @@
           "opponent_abbr": "ELC",
           "opponent_id": "3751",
           "opponent_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
+          "goals_for": null,
+          "goals_against": null,
+          "result": null
+        },
+        {
+          "event_id": "401882726",
+          "competition": "laliga",
+          "date": "2027-01-24T20:00Z",
+          "completed": false,
+          "status_detail": "TBD",
+          "location": "away",
+          "venue": "Mendizorrotza",
+          "opponent": "Alavés",
+          "opponent_short": "Alavés",
+          "opponent_abbr": "ALA",
+          "opponent_id": "96",
+          "opponent_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
           "goals_for": null,
           "goals_against": null,
           "result": null
@@ -3751,18 +3876,18 @@
       "headshot": null,
       "competitions": {
         "laliga": {
-          "appearances": 14,
+          "appearances": 15,
           "goals": 0,
           "assists": 0,
           "shots": 0,
           "shots_on_target": 0,
           "yellow_cards": 0,
           "red_cards": 0,
-          "saves": 31,
-          "goals_conceded": 15,
+          "saves": 35,
+          "goals_conceded": 16,
           "clean_sheets": null,
-          "minutes": 1215,
-          "starts": 14
+          "minutes": 1305,
+          "starts": 15
         },
         "ucl": {
           "appearances": 5,
@@ -3779,19 +3904,19 @@
           "starts": 5
         }
       },
-      "minutes_total": 1665,
-      "starts_total": 19,
-      "appearances_total": 19,
+      "minutes_total": 1755,
+      "starts_total": 20,
+      "appearances_total": 20,
       "totals": {
-        "appearances": 19,
+        "appearances": 20,
         "goals": 0,
         "assists": 0,
         "shots": 0,
         "yellow_cards": 0,
         "red_cards": 0,
-        "saves": 47,
-        "minutes": 1665,
-        "starts": 19,
+        "saves": 51,
+        "minutes": 1755,
+        "starts": 20,
         "goal_contributions": 0,
         "minutes_per_contribution": null
       }
@@ -3865,7 +3990,7 @@
       "headshot": null,
       "competitions": {
         "laliga": {
-          "appearances": 15,
+          "appearances": 16,
           "goals": 1,
           "assists": 4,
           "shots": 12,
@@ -3873,9 +3998,9 @@
           "yellow_cards": 1,
           "red_cards": 0,
           "saves": 0,
-          "goals_conceded": 13,
+          "goals_conceded": 14,
           "clean_sheets": null,
-          "minutes": 1113,
+          "minutes": 1148,
           "starts": 13
         },
         "ucl": {
@@ -3893,46 +4018,46 @@
           "starts": 5
         }
       },
-      "minutes_total": 1423,
+      "minutes_total": 1458,
       "starts_total": 18,
-      "appearances_total": 20,
+      "appearances_total": 21,
       "totals": {
-        "appearances": 20,
+        "appearances": 21,
         "goals": 1,
         "assists": 5,
         "shots": 16,
         "yellow_cards": 1,
         "red_cards": 0,
         "saves": 0,
-        "minutes": 1423,
+        "minutes": 1458,
         "starts": 18,
         "goal_contributions": 6,
-        "minutes_per_contribution": 237
+        "minutes_per_contribution": 243
       }
     },
     {
-      "player_id": "312015",
-      "name": "Gerard Martín",
-      "short_name": "G. Martín",
-      "jersey": "18",
+      "player_id": "368992",
+      "name": "Pau Cubarsí",
+      "short_name": "P. Cubarsí",
+      "jersey": "5",
       "position": "Defender",
       "position_abbr": "D",
       "citizenship": "Spain",
-      "age": 24,
+      "age": 19,
       "headshot": null,
       "competitions": {
         "laliga": {
-          "appearances": 14,
-          "goals": 1,
-          "assists": 0,
-          "shots": 4,
-          "shots_on_target": 2,
+          "appearances": 12,
+          "goals": 0,
+          "assists": 2,
+          "shots": 5,
+          "shots_on_target": 1,
           "yellow_cards": 2,
           "red_cards": 0,
           "saves": 0,
-          "goals_conceded": 11,
+          "goals_conceded": 14,
           "clean_sheets": null,
-          "minutes": 1029,
+          "minutes": 1052,
           "starts": 12
         },
         "ucl": {
@@ -3950,47 +4075,47 @@
           "starts": 4
         }
       },
-      "minutes_total": 1389,
+      "minutes_total": 1412,
       "starts_total": 16,
-      "appearances_total": 18,
+      "appearances_total": 16,
       "totals": {
-        "appearances": 18,
-        "goals": 1,
-        "assists": 0,
-        "shots": 4,
+        "appearances": 16,
+        "goals": 0,
+        "assists": 2,
+        "shots": 5,
         "yellow_cards": 2,
         "red_cards": 0,
         "saves": 0,
-        "minutes": 1389,
+        "minutes": 1412,
         "starts": 16,
-        "goal_contributions": 1,
-        "minutes_per_contribution": 1389
+        "goal_contributions": 2,
+        "minutes_per_contribution": 706
       }
     },
     {
-      "player_id": "368992",
-      "name": "Pau Cubarsí",
-      "short_name": "P. Cubarsí",
-      "jersey": "5",
+      "player_id": "312015",
+      "name": "Gerard Martín",
+      "short_name": "G. Martín",
+      "jersey": "18",
       "position": "Defender",
       "position_abbr": "D",
       "citizenship": "Spain",
-      "age": 19,
+      "age": 24,
       "headshot": null,
       "competitions": {
         "laliga": {
-          "appearances": 11,
-          "goals": 0,
-          "assists": 2,
-          "shots": 5,
-          "shots_on_target": 1,
+          "appearances": 15,
+          "goals": 1,
+          "assists": 0,
+          "shots": 4,
+          "shots_on_target": 2,
           "yellow_cards": 2,
           "red_cards": 0,
           "saves": 0,
-          "goals_conceded": 13,
+          "goals_conceded": 12,
           "clean_sheets": null,
-          "minutes": 962,
-          "starts": 11
+          "minutes": 1047,
+          "starts": 12
         },
         "ucl": {
           "appearances": 4,
@@ -4007,21 +4132,21 @@
           "starts": 4
         }
       },
-      "minutes_total": 1322,
-      "starts_total": 15,
-      "appearances_total": 15,
+      "minutes_total": 1407,
+      "starts_total": 16,
+      "appearances_total": 19,
       "totals": {
-        "appearances": 15,
-        "goals": 0,
-        "assists": 2,
-        "shots": 5,
+        "appearances": 19,
+        "goals": 1,
+        "assists": 0,
+        "shots": 4,
         "yellow_cards": 2,
         "red_cards": 0,
         "saves": 0,
-        "minutes": 1322,
-        "starts": 15,
-        "goal_contributions": 2,
-        "minutes_per_contribution": 661
+        "minutes": 1407,
+        "starts": 16,
+        "goal_contributions": 1,
+        "minutes_per_contribution": 1407
       }
     },
     {
@@ -4036,17 +4161,17 @@
       "headshot": null,
       "competitions": {
         "laliga": {
-          "appearances": 14,
-          "goals": 19,
+          "appearances": 15,
+          "goals": 21,
           "assists": 3,
-          "shots": 48,
-          "shots_on_target": 25,
+          "shots": 51,
+          "shots_on_target": 27,
           "yellow_cards": 1,
           "red_cards": 0,
           "saves": 0,
-          "goals_conceded": 13,
+          "goals_conceded": 14,
           "clean_sheets": null,
-          "minutes": 1079,
+          "minutes": 1114,
           "starts": 13
         },
         "ucl": {
@@ -4064,21 +4189,21 @@
           "starts": 3
         }
       },
-      "minutes_total": 1294,
+      "minutes_total": 1329,
       "starts_total": 16,
-      "appearances_total": 18,
+      "appearances_total": 19,
       "totals": {
-        "appearances": 18,
-        "goals": 23,
+        "appearances": 19,
+        "goals": 25,
         "assists": 3,
-        "shots": 55,
+        "shots": 58,
         "yellow_cards": 2,
         "red_cards": 0,
         "saves": 0,
-        "minutes": 1294,
+        "minutes": 1329,
         "starts": 16,
-        "goal_contributions": 26,
-        "minutes_per_contribution": 50
+        "goal_contributions": 28,
+        "minutes_per_contribution": 47
       }
     },
     {
@@ -4093,18 +4218,18 @@
       "headshot": null,
       "competitions": {
         "laliga": {
-          "appearances": 14,
-          "goals": 2,
+          "appearances": 15,
+          "goals": 3,
           "assists": 5,
-          "shots": 30,
-          "shots_on_target": 17,
+          "shots": 34,
+          "shots_on_target": 18,
           "yellow_cards": 1,
           "red_cards": 0,
           "saves": 0,
           "goals_conceded": 7,
           "clean_sheets": null,
-          "minutes": 874,
-          "starts": 10
+          "minutes": 946,
+          "starts": 11
         },
         "ucl": {
           "appearances": 5,
@@ -4121,21 +4246,21 @@
           "starts": 4
         }
       },
-      "minutes_total": 1214,
-      "starts_total": 14,
-      "appearances_total": 19,
+      "minutes_total": 1286,
+      "starts_total": 15,
+      "appearances_total": 20,
       "totals": {
-        "appearances": 19,
-        "goals": 5,
+        "appearances": 20,
+        "goals": 6,
         "assists": 5,
-        "shots": 44,
+        "shots": 48,
         "yellow_cards": 1,
         "red_cards": 0,
         "saves": 0,
-        "minutes": 1214,
-        "starts": 14,
-        "goal_contributions": 10,
-        "minutes_per_contribution": 121
+        "minutes": 1286,
+        "starts": 15,
+        "goal_contributions": 11,
+        "minutes_per_contribution": 117
       }
     },
     {
@@ -4150,18 +4275,18 @@
       "headshot": null,
       "competitions": {
         "laliga": {
-          "appearances": 12,
+          "appearances": 13,
           "goals": 8,
-          "assists": 5,
-          "shots": 26,
-          "shots_on_target": 15,
-          "yellow_cards": 3,
+          "assists": 6,
+          "shots": 30,
+          "shots_on_target": 16,
+          "yellow_cards": 4,
           "red_cards": 1,
           "saves": 0,
-          "goals_conceded": 10,
+          "goals_conceded": 11,
           "clean_sheets": null,
-          "minutes": 843,
-          "starts": 10
+          "minutes": 933,
+          "starts": 11
         },
         "ucl": {
           "appearances": 5,
@@ -4178,21 +4303,21 @@
           "starts": 3
         }
       },
-      "minutes_total": 1166,
-      "starts_total": 13,
-      "appearances_total": 17,
+      "minutes_total": 1256,
+      "starts_total": 14,
+      "appearances_total": 18,
       "totals": {
-        "appearances": 17,
+        "appearances": 18,
         "goals": 9,
-        "assists": 7,
-        "shots": 39,
-        "yellow_cards": 3,
+        "assists": 8,
+        "shots": 43,
+        "yellow_cards": 4,
         "red_cards": 1,
         "saves": 0,
-        "minutes": 1166,
-        "starts": 13,
-        "goal_contributions": 16,
-        "minutes_per_contribution": 73
+        "minutes": 1256,
+        "starts": 14,
+        "goal_contributions": 17,
+        "minutes_per_contribution": 74
       }
     },
     {
@@ -4207,18 +4332,18 @@
       "headshot": null,
       "competitions": {
         "laliga": {
-          "appearances": 12,
+          "appearances": 13,
           "goals": 1,
           "assists": 1,
-          "shots": 6,
+          "shots": 8,
           "shots_on_target": 2,
           "yellow_cards": 1,
           "red_cards": 0,
           "saves": 0,
           "goals_conceded": 9,
           "clean_sheets": null,
-          "minutes": 811,
-          "starts": 9
+          "minutes": 883,
+          "starts": 10
         },
         "ucl": {
           "appearances": 4,
@@ -4235,21 +4360,21 @@
           "starts": 3
         }
       },
-      "minutes_total": 1058,
-      "starts_total": 12,
-      "appearances_total": 16,
+      "minutes_total": 1130,
+      "starts_total": 13,
+      "appearances_total": 17,
       "totals": {
-        "appearances": 16,
+        "appearances": 17,
         "goals": 1,
         "assists": 1,
-        "shots": 7,
+        "shots": 9,
         "yellow_cards": 1,
         "red_cards": 0,
         "saves": 0,
-        "minutes": 1058,
-        "starts": 12,
+        "minutes": 1130,
+        "starts": 13,
         "goal_contributions": 2,
-        "minutes_per_contribution": 529
+        "minutes_per_contribution": 565
       }
     },
     {
@@ -4264,18 +4389,18 @@
       "headshot": null,
       "competitions": {
         "laliga": {
-          "appearances": 12,
+          "appearances": 13,
           "goals": 1,
-          "assists": 1,
-          "shots": 9,
+          "assists": 2,
+          "shots": 10,
           "shots_on_target": 3,
           "yellow_cards": 3,
           "red_cards": 0,
           "saves": 0,
-          "goals_conceded": 11,
+          "goals_conceded": 12,
           "clean_sheets": null,
-          "minutes": 568,
-          "starts": 7
+          "minutes": 658,
+          "starts": 8
         },
         "ucl": {
           "appearances": 5,
@@ -4292,21 +4417,21 @@
           "starts": 4
         }
       },
-      "minutes_total": 954,
-      "starts_total": 11,
-      "appearances_total": 17,
+      "minutes_total": 1044,
+      "starts_total": 12,
+      "appearances_total": 18,
       "totals": {
-        "appearances": 17,
+        "appearances": 18,
         "goals": 2,
-        "assists": 3,
-        "shots": 16,
+        "assists": 4,
+        "shots": 17,
         "yellow_cards": 4,
         "red_cards": 0,
         "saves": 0,
-        "minutes": 954,
-        "starts": 11,
-        "goal_contributions": 5,
-        "minutes_per_contribution": 191
+        "minutes": 1044,
+        "starts": 12,
+        "goal_contributions": 6,
+        "minutes_per_contribution": 174
       }
     },
     {
@@ -4321,7 +4446,7 @@
       "headshot": null,
       "competitions": {
         "laliga": {
-          "appearances": 12,
+          "appearances": 13,
           "goals": 1,
           "assists": 0,
           "shots": 11,
@@ -4331,8 +4456,8 @@
           "saves": 0,
           "goals_conceded": 10,
           "clean_sheets": null,
-          "minutes": 857,
-          "starts": 10
+          "minutes": 936,
+          "starts": 11
         },
         "ucl": {
           "appearances": 1,
@@ -4349,21 +4474,21 @@
           "starts": 1
         }
       },
-      "minutes_total": 930,
-      "starts_total": 11,
-      "appearances_total": 13,
+      "minutes_total": 1009,
+      "starts_total": 12,
+      "appearances_total": 14,
       "totals": {
-        "appearances": 13,
+        "appearances": 14,
         "goals": 1,
         "assists": 0,
         "shots": 11,
         "yellow_cards": 0,
         "red_cards": 0,
         "saves": 0,
-        "minutes": 930,
-        "starts": 11,
+        "minutes": 1009,
+        "starts": 12,
         "goal_contributions": 1,
-        "minutes_per_contribution": 930
+        "minutes_per_contribution": 1009
       }
     },
     {
@@ -4378,18 +4503,18 @@
       "headshot": null,
       "competitions": {
         "laliga": {
-          "appearances": 15,
+          "appearances": 16,
           "goals": 2,
-          "assists": 2,
-          "shots": 22,
+          "assists": 3,
+          "shots": 26,
           "shots_on_target": 9,
           "yellow_cards": 2,
           "red_cards": 0,
           "saves": 0,
-          "goals_conceded": 11,
+          "goals_conceded": 12,
           "clean_sheets": null,
-          "minutes": 526,
-          "starts": 5
+          "minutes": 616,
+          "starts": 6
         },
         "ucl": {
           "appearances": 4,
@@ -4406,21 +4531,135 @@
           "starts": 2
         }
       },
-      "minutes_total": 741,
-      "starts_total": 7,
-      "appearances_total": 19,
+      "minutes_total": 831,
+      "starts_total": 8,
+      "appearances_total": 20,
       "totals": {
-        "appearances": 19,
+        "appearances": 20,
         "goals": 5,
-        "assists": 2,
-        "shots": 34,
+        "assists": 3,
+        "shots": 38,
         "yellow_cards": 2,
         "red_cards": 0,
         "saves": 0,
-        "minutes": 741,
+        "minutes": 831,
+        "starts": 8,
+        "goal_contributions": 8,
+        "minutes_per_contribution": 104
+      }
+    },
+    {
+      "player_id": "231692",
+      "name": "Jules Koundé",
+      "short_name": "J. Koundé",
+      "jersey": "23",
+      "position": "Defender",
+      "position_abbr": "D",
+      "citizenship": "France",
+      "age": 28,
+      "headshot": null,
+      "competitions": {
+        "laliga": {
+          "appearances": 10,
+          "goals": 1,
+          "assists": 1,
+          "shots": 2,
+          "shots_on_target": 2,
+          "yellow_cards": 0,
+          "red_cards": 0,
+          "saves": 0,
+          "goals_conceded": 5,
+          "clean_sheets": null,
+          "minutes": 561,
+          "starts": 5
+        },
+        "ucl": {
+          "appearances": 3,
+          "goals": 0,
+          "assists": 0,
+          "shots": 4,
+          "shots_on_target": 1,
+          "yellow_cards": 0,
+          "red_cards": 0,
+          "saves": 0,
+          "goals_conceded": 2,
+          "clean_sheets": null,
+          "minutes": 197,
+          "starts": 2
+        }
+      },
+      "minutes_total": 758,
+      "starts_total": 7,
+      "appearances_total": 13,
+      "totals": {
+        "appearances": 13,
+        "goals": 1,
+        "assists": 1,
+        "shots": 6,
+        "yellow_cards": 0,
+        "red_cards": 0,
+        "saves": 0,
+        "minutes": 758,
         "starts": 7,
+        "goal_contributions": 2,
+        "minutes_per_contribution": 379
+      }
+    },
+    {
+      "player_id": "227765",
+      "name": "Dani Olmo",
+      "short_name": "D. Olmo",
+      "jersey": "20",
+      "position": "Midfielder",
+      "position_abbr": "M",
+      "citizenship": "Spain",
+      "age": 28,
+      "headshot": null,
+      "competitions": {
+        "laliga": {
+          "appearances": 13,
+          "goals": 2,
+          "assists": 4,
+          "shots": 21,
+          "shots_on_target": 8,
+          "yellow_cards": 1,
+          "red_cards": 0,
+          "saves": 0,
+          "goals_conceded": 8,
+          "clean_sheets": null,
+          "minutes": 526,
+          "starts": 5
+        },
+        "ucl": {
+          "appearances": 4,
+          "goals": 0,
+          "assists": 1,
+          "shots": 8,
+          "shots_on_target": 3,
+          "yellow_cards": 1,
+          "red_cards": 0,
+          "saves": 0,
+          "goals_conceded": 3,
+          "clean_sheets": null,
+          "minutes": 211,
+          "starts": 3
+        }
+      },
+      "minutes_total": 737,
+      "starts_total": 8,
+      "appearances_total": 17,
+      "totals": {
+        "appearances": 17,
+        "goals": 2,
+        "assists": 5,
+        "shots": 29,
+        "yellow_cards": 2,
+        "red_cards": 0,
+        "saves": 0,
+        "minutes": 737,
+        "starts": 8,
         "goal_contributions": 7,
-        "minutes_per_contribution": 106
+        "minutes_per_contribution": 105
       }
     },
     {
@@ -4478,120 +4717,6 @@
         "starts": 9,
         "goal_contributions": 4,
         "minutes_per_contribution": 181
-      }
-    },
-    {
-      "player_id": "227765",
-      "name": "Dani Olmo",
-      "short_name": "D. Olmo",
-      "jersey": "20",
-      "position": "Midfielder",
-      "position_abbr": "M",
-      "citizenship": "Spain",
-      "age": 28,
-      "headshot": null,
-      "competitions": {
-        "laliga": {
-          "appearances": 12,
-          "goals": 2,
-          "assists": 4,
-          "shots": 21,
-          "shots_on_target": 8,
-          "yellow_cards": 1,
-          "red_cards": 0,
-          "saves": 0,
-          "goals_conceded": 7,
-          "clean_sheets": null,
-          "minutes": 508,
-          "starts": 5
-        },
-        "ucl": {
-          "appearances": 4,
-          "goals": 0,
-          "assists": 1,
-          "shots": 8,
-          "shots_on_target": 3,
-          "yellow_cards": 1,
-          "red_cards": 0,
-          "saves": 0,
-          "goals_conceded": 3,
-          "clean_sheets": null,
-          "minutes": 211,
-          "starts": 3
-        }
-      },
-      "minutes_total": 719,
-      "starts_total": 8,
-      "appearances_total": 16,
-      "totals": {
-        "appearances": 16,
-        "goals": 2,
-        "assists": 5,
-        "shots": 29,
-        "yellow_cards": 2,
-        "red_cards": 0,
-        "saves": 0,
-        "minutes": 719,
-        "starts": 8,
-        "goal_contributions": 7,
-        "minutes_per_contribution": 103
-      }
-    },
-    {
-      "player_id": "231692",
-      "name": "Jules Koundé",
-      "short_name": "J. Koundé",
-      "jersey": "23",
-      "position": "Defender",
-      "position_abbr": "D",
-      "citizenship": "France",
-      "age": 28,
-      "headshot": null,
-      "competitions": {
-        "laliga": {
-          "appearances": 9,
-          "goals": 1,
-          "assists": 1,
-          "shots": 2,
-          "shots_on_target": 2,
-          "yellow_cards": 0,
-          "red_cards": 0,
-          "saves": 0,
-          "goals_conceded": 4,
-          "clean_sheets": null,
-          "minutes": 471,
-          "starts": 4
-        },
-        "ucl": {
-          "appearances": 3,
-          "goals": 0,
-          "assists": 0,
-          "shots": 4,
-          "shots_on_target": 1,
-          "yellow_cards": 0,
-          "red_cards": 0,
-          "saves": 0,
-          "goals_conceded": 2,
-          "clean_sheets": null,
-          "minutes": 197,
-          "starts": 2
-        }
-      },
-      "minutes_total": 668,
-      "starts_total": 6,
-      "appearances_total": 12,
-      "totals": {
-        "appearances": 12,
-        "goals": 1,
-        "assists": 1,
-        "shots": 6,
-        "yellow_cards": 0,
-        "red_cards": 0,
-        "saves": 0,
-        "minutes": 668,
-        "starts": 6,
-        "goal_contributions": 2,
-        "minutes_per_contribution": 334
       }
     },
     {
@@ -4720,18 +4845,18 @@
       "headshot": null,
       "competitions": {
         "laliga": {
-          "appearances": 8,
+          "appearances": 9,
           "goals": 3,
           "assists": 1,
-          "shots": 8,
+          "shots": 9,
           "shots_on_target": 3,
           "yellow_cards": 0,
           "red_cards": 0,
           "saves": 0,
           "goals_conceded": 5,
           "clean_sheets": null,
-          "minutes": 234,
-          "starts": 2
+          "minutes": 289,
+          "starts": 3
         },
         "ucl": {
           "appearances": 4,
@@ -4748,21 +4873,78 @@
           "starts": 1
         }
       },
-      "minutes_total": 385,
-      "starts_total": 3,
-      "appearances_total": 12,
+      "minutes_total": 440,
+      "starts_total": 4,
+      "appearances_total": 13,
       "totals": {
-        "appearances": 12,
+        "appearances": 13,
         "goals": 5,
         "assists": 1,
-        "shots": 18,
+        "shots": 19,
         "yellow_cards": 0,
         "red_cards": 0,
         "saves": 0,
-        "minutes": 385,
-        "starts": 3,
+        "minutes": 440,
+        "starts": 4,
         "goal_contributions": 6,
-        "minutes_per_contribution": 64
+        "minutes_per_contribution": 73
+      }
+    },
+    {
+      "player_id": "323702",
+      "name": "Gavi",
+      "short_name": "Gavi",
+      "jersey": "6",
+      "position": "Midfielder",
+      "position_abbr": "M",
+      "citizenship": "Spain",
+      "age": 22,
+      "headshot": null,
+      "competitions": {
+        "laliga": {
+          "appearances": 9,
+          "goals": 1,
+          "assists": 0,
+          "shots": 4,
+          "shots_on_target": 3,
+          "yellow_cards": 0,
+          "red_cards": 0,
+          "saves": 0,
+          "goals_conceded": 2,
+          "clean_sheets": null,
+          "minutes": 262,
+          "starts": 3
+        },
+        "ucl": {
+          "appearances": 5,
+          "goals": 0,
+          "assists": 0,
+          "shots": 1,
+          "shots_on_target": 1,
+          "yellow_cards": 0,
+          "red_cards": 0,
+          "saves": 0,
+          "goals_conceded": 4,
+          "clean_sheets": null,
+          "minutes": 154,
+          "starts": 1
+        }
+      },
+      "minutes_total": 416,
+      "starts_total": 4,
+      "appearances_total": 14,
+      "totals": {
+        "appearances": 14,
+        "goals": 1,
+        "assists": 0,
+        "shots": 5,
+        "yellow_cards": 0,
+        "red_cards": 0,
+        "saves": 0,
+        "minutes": 416,
+        "starts": 4,
+        "goal_contributions": 1,
+        "minutes_per_contribution": 416
       }
     },
     {
@@ -4823,63 +5005,6 @@
       }
     },
     {
-      "player_id": "323702",
-      "name": "Gavi",
-      "short_name": "Gavi",
-      "jersey": "6",
-      "position": "Midfielder",
-      "position_abbr": "M",
-      "citizenship": "Spain",
-      "age": 22,
-      "headshot": null,
-      "competitions": {
-        "laliga": {
-          "appearances": 8,
-          "goals": 0,
-          "assists": 0,
-          "shots": 2,
-          "shots_on_target": 1,
-          "yellow_cards": 0,
-          "red_cards": 0,
-          "saves": 0,
-          "goals_conceded": 2,
-          "clean_sheets": null,
-          "minutes": 207,
-          "starts": 2
-        },
-        "ucl": {
-          "appearances": 5,
-          "goals": 0,
-          "assists": 0,
-          "shots": 1,
-          "shots_on_target": 1,
-          "yellow_cards": 0,
-          "red_cards": 0,
-          "saves": 0,
-          "goals_conceded": 4,
-          "clean_sheets": null,
-          "minutes": 154,
-          "starts": 1
-        }
-      },
-      "minutes_total": 361,
-      "starts_total": 3,
-      "appearances_total": 13,
-      "totals": {
-        "appearances": 13,
-        "goals": 0,
-        "assists": 0,
-        "shots": 3,
-        "yellow_cards": 0,
-        "red_cards": 0,
-        "saves": 0,
-        "minutes": 361,
-        "starts": 3,
-        "goal_contributions": 0,
-        "minutes_per_contribution": null
-      }
-    },
-    {
       "player_id": "403575",
       "name": "Brian Fariñas",
       "short_name": "B. Fariñas",
@@ -4891,7 +5016,7 @@
       "headshot": null,
       "competitions": {
         "laliga": {
-          "appearances": 2,
+          "appearances": 3,
           "goals": 0,
           "assists": 0,
           "shots": 0,
@@ -4899,9 +5024,9 @@
           "yellow_cards": 0,
           "red_cards": 0,
           "saves": 0,
-          "goals_conceded": 2,
+          "goals_conceded": 3,
           "clean_sheets": null,
-          "minutes": 135,
+          "minutes": 146,
           "starts": 2
         },
         "ucl": {
@@ -4919,18 +5044,18 @@
           "starts": 1
         }
       },
-      "minutes_total": 221,
+      "minutes_total": 232,
       "starts_total": 3,
-      "appearances_total": 4,
+      "appearances_total": 5,
       "totals": {
-        "appearances": 4,
+        "appearances": 5,
         "goals": 0,
         "assists": 0,
         "shots": 0,
         "yellow_cards": 0,
         "red_cards": 0,
         "saves": 0,
-        "minutes": 221,
+        "minutes": 232,
         "starts": 3,
         "goal_contributions": 0,
         "minutes_per_contribution": null
@@ -5681,7 +5806,7 @@
       "player_id": "403585",
       "name": "Òscar Gistau",
       "short_name": "Ò. Gistau",
-      "jersey": null,
+      "jersey": "42",
       "position": "Forward",
       "position_abbr": "F",
       "citizenship": "Spain",
@@ -5745,55 +5870,109 @@
   "injuries": [],
   "rotation": {
     "window_days": 21,
-    "window_start": "2026-11-14",
-    "window_end": "2026-12-05",
-    "matches_in_window": 4,
-    "available_minutes": 360,
+    "window_start": "2026-11-15",
+    "window_end": "2026-12-06",
+    "matches_in_window": 5,
+    "available_minutes": 450,
     "players": [
       {
         "player_id": "297362",
         "name": "Joan García",
         "position_abbr": "G",
-        "minutes": 360,
-        "starts": 4,
-        "matches": 4,
+        "minutes": 450,
+        "starts": 5,
+        "matches": 5,
         "share": 100.0
       },
       {
         "player_id": "312015",
         "name": "Gerard Martín",
         "position_abbr": "D",
-        "minutes": 360,
+        "minutes": 378,
         "starts": 4,
-        "matches": 4,
-        "share": 100.0
+        "matches": 5,
+        "share": 84.0
       },
       {
         "player_id": "250465",
         "name": "Pedri",
         "position_abbr": "M",
-        "minutes": 315,
+        "minutes": 350,
         "starts": 4,
-        "matches": 4,
-        "share": 87.5
-      },
-      {
-        "player_id": "231050",
-        "name": "Raphinha",
-        "position_abbr": "F",
-        "minutes": 285,
-        "starts": 3,
-        "matches": 4,
-        "share": 79.2
+        "matches": 5,
+        "share": 77.8
       },
       {
         "player_id": "268782",
         "name": "Anthony Gordon",
         "position_abbr": "F",
-        "minutes": 268,
+        "minutes": 340,
+        "starts": 4,
+        "matches": 5,
+        "share": 75.6
+      },
+      {
+        "player_id": "231050",
+        "name": "Raphinha",
+        "position_abbr": "F",
+        "minutes": 320,
         "starts": 3,
+        "matches": 5,
+        "share": 71.1
+      },
+      {
+        "player_id": "128714",
+        "name": "Eric García",
+        "position_abbr": "D",
+        "minutes": 317,
+        "starts": 4,
         "matches": 4,
-        "share": 74.4
+        "share": 70.4
+      },
+      {
+        "player_id": "231692",
+        "name": "Jules Koundé",
+        "position_abbr": "D",
+        "minutes": 298,
+        "starts": 3,
+        "matches": 5,
+        "share": 66.2
+      },
+      {
+        "player_id": "274913",
+        "name": "Karim Adeyemi",
+        "position_abbr": "F",
+        "minutes": 281,
+        "starts": 3,
+        "matches": 5,
+        "share": 62.4
+      },
+      {
+        "player_id": "368992",
+        "name": "Pau Cubarsí",
+        "position_abbr": "D",
+        "minutes": 270,
+        "starts": 3,
+        "matches": 3,
+        "share": 60.0
+      },
+      {
+        "player_id": "176399",
+        "name": "João Cancelo",
+        "position_abbr": "D",
+        "minutes": 266,
+        "starts": 3,
+        "matches": 5,
+        "share": 59.1
+      },
+      {
+        "player_id": "354334",
+        "name": "Fermín López",
+        "position_abbr": "M",
+        "minutes": 247,
+        "starts": 3,
+        "matches": 3,
+        "share": 54.9
       },
       {
         "player_id": "362150",
@@ -5802,16 +5981,16 @@
         "minutes": 242,
         "starts": 3,
         "matches": 3,
-        "share": 67.2
+        "share": 53.8
       },
       {
-        "player_id": "128714",
-        "name": "Eric García",
-        "position_abbr": "D",
-        "minutes": 238,
-        "starts": 3,
-        "matches": 3,
-        "share": 66.1
+        "player_id": "227765",
+        "name": "Dani Olmo",
+        "position_abbr": "M",
+        "minutes": 222,
+        "starts": 2,
+        "matches": 5,
+        "share": 49.3
       },
       {
         "player_id": "219022",
@@ -5820,88 +5999,34 @@
         "minutes": 219,
         "starts": 3,
         "matches": 3,
-        "share": 60.8
-      },
-      {
-        "player_id": "231692",
-        "name": "Jules Koundé",
-        "position_abbr": "D",
-        "minutes": 208,
-        "starts": 2,
-        "matches": 4,
-        "share": 57.8
-      },
-      {
-        "player_id": "227765",
-        "name": "Dani Olmo",
-        "position_abbr": "M",
-        "minutes": 204,
-        "starts": 2,
-        "matches": 4,
-        "share": 56.7
-      },
-      {
-        "player_id": "274913",
-        "name": "Karim Adeyemi",
-        "position_abbr": "F",
-        "minutes": 191,
-        "starts": 2,
-        "matches": 4,
-        "share": 53.1
-      },
-      {
-        "player_id": "368992",
-        "name": "Pau Cubarsí",
-        "position_abbr": "D",
-        "minutes": 180,
-        "starts": 2,
-        "matches": 2,
-        "share": 50.0
-      },
-      {
-        "player_id": "176399",
-        "name": "João Cancelo",
-        "position_abbr": "D",
-        "minutes": 176,
-        "starts": 2,
-        "matches": 4,
-        "share": 48.9
-      },
-      {
-        "player_id": "354334",
-        "name": "Fermín López",
-        "position_abbr": "M",
-        "minutes": 157,
-        "starts": 2,
-        "matches": 2,
-        "share": 43.6
+        "share": 48.7
       },
       {
         "player_id": "323702",
         "name": "Gavi",
         "position_abbr": "M",
-        "minutes": 131,
-        "starts": 1,
-        "matches": 4,
-        "share": 36.4
+        "minutes": 186,
+        "starts": 2,
+        "matches": 5,
+        "share": 41.3
       },
       {
         "player_id": "231828",
         "name": "Rodri",
         "position_abbr": "M",
-        "minutes": 112,
-        "starts": 1,
-        "matches": 2,
-        "share": 31.1
+        "minutes": 184,
+        "starts": 2,
+        "matches": 3,
+        "share": 40.9
       },
       {
         "player_id": "217289",
         "name": "Gabriel Jesus",
         "position_abbr": "F",
-        "minutes": 94,
-        "starts": 1,
-        "matches": 2,
-        "share": 26.1
+        "minutes": 149,
+        "starts": 2,
+        "matches": 3,
+        "share": 33.1
       },
       {
         "player_id": "376423",
@@ -5910,7 +6035,7 @@
         "minutes": 90,
         "starts": 1,
         "matches": 1,
-        "share": 25.0
+        "share": 20.0
       },
       {
         "player_id": "323703",
@@ -5919,7 +6044,7 @@
         "minutes": 64,
         "starts": 1,
         "matches": 1,
-        "share": 17.8
+        "share": 14.2
       },
       {
         "player_id": "186430",
@@ -5928,7 +6053,7 @@
         "minutes": 36,
         "starts": 0,
         "matches": 2,
-        "share": 10.0
+        "share": 8.0
       },
       {
         "player_id": "94947",
@@ -5937,29 +6062,29 @@
         "minutes": 26,
         "starts": 0,
         "matches": 1,
-        "share": 7.2
+        "share": 5.8
       },
       {
         "player_id": "403575",
         "name": "Brian Fariñas",
         "position_abbr": "M",
-        "minutes": 4,
+        "minutes": 15,
         "starts": 0,
-        "matches": 1,
-        "share": 1.1
+        "matches": 2,
+        "share": 3.3
       }
     ]
   },
   "congestion": {
     "window_days": 21,
-    "matches_last_window": 4,
-    "matches_per_week": 1.33,
-    "load_level": "Light",
+    "matches_last_window": 5,
+    "matches_per_week": 1.67,
+    "load_level": "Moderate",
     "shortest_rest_recent": 3,
-    "average_rest_recent": 3.3,
-    "matches_next_14_days": 4,
-    "matches_next_30_days": 5,
-    "shortest_rest_upcoming": 3,
+    "average_rest_recent": 3.2,
+    "matches_next_14_days": 3,
+    "matches_next_30_days": 4,
+    "shortest_rest_upcoming": 4,
     "recent": [
       {
         "date": "2026-11-22T13:00Z",
@@ -5980,15 +6105,14 @@
         "date": "2026-12-02T20:30Z",
         "competition": "laliga",
         "opponent": "Atlético"
-      }
-    ],
-    "upcoming": [
+      },
       {
         "date": "2026-12-05T20:00Z",
         "competition": "laliga",
-        "opponent": "Celta Vigo",
-        "location": "home"
-      },
+        "opponent": "Celta Vigo"
+      }
+    ],
+    "upcoming": [
       {
         "date": "2026-12-08T20:00Z",
         "competition": "ucl",
@@ -6016,13 +6140,13 @@
     ]
   },
   "all_competitions": {
-    "record": "18-0-2",
-    "wins": 18,
+    "record": "19-0-2",
+    "wins": 19,
     "draws": 0,
     "losses": 2,
-    "goals_for": 76,
-    "goals_against": 24,
-    "matches_played": 20,
+    "goals_for": 80,
+    "goals_against": 25,
+    "matches_played": 21,
     "form": [
       "W",
       "W",
@@ -6032,43 +6156,11 @@
       "W"
     ],
     "last_match": {
-      "event_id": "401882700",
-      "competition": "laliga",
-      "date": "2026-12-02T20:30Z",
-      "completed": true,
-      "status_detail": "FT",
-      "location": "home",
-      "venue": "Spotify Camp Nou",
-      "opponent": "Atlético Madrid",
-      "opponent_short": "Atlético",
-      "opponent_abbr": "ATM",
-      "opponent_id": "1068",
-      "opponent_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
-      "goals_for": 2,
-      "goals_against": 1,
-      "result": "W",
-      "detail": {
-        "xg": 2.2,
-        "xga": 0.42,
-        "possession": 56.9,
-        "shots": 13,
-        "shots_on_target": 7,
-        "big_chances": 4,
-        "ppda": 12.0,
-        "final_third_entries": 65,
-        "touches_in_box": 21,
-        "high_turnovers": 7,
-        "opponent_xg": 0.42,
-        "opponent_shots": 10,
-        "opponent_possession": 43.1
-      }
-    },
-    "next_match": {
       "event_id": "401882783",
       "competition": "laliga",
       "date": "2026-12-05T20:00Z",
-      "completed": false,
-      "status_detail": "12/5 - 3:00 PM EST",
+      "completed": true,
+      "status_detail": "FT",
       "location": "home",
       "venue": "Spotify Camp Nou",
       "opponent": "Celta Vigo",
@@ -6076,28 +6168,43 @@
       "opponent_abbr": "CEL",
       "opponent_id": "85",
       "opponent_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
+      "goals_for": 4,
+      "goals_against": 1,
+      "result": "W",
+      "detail": {
+        "xg": 3.33,
+        "xga": 1.03,
+        "possession": 63.9,
+        "shots": 21,
+        "shots_on_target": 6,
+        "big_chances": 5,
+        "ppda": 10.3,
+        "final_third_entries": 38,
+        "touches_in_box": 39,
+        "high_turnovers": 10,
+        "opponent_xg": 1.03,
+        "opponent_shots": 8,
+        "opponent_possession": 36.1
+      }
+    },
+    "next_match": {
+      "event_id": "401915285",
+      "competition": "ucl",
+      "date": "2026-12-08T20:00Z",
+      "completed": false,
+      "status_detail": "12/8 - 3:00 PM EST",
+      "location": "home",
+      "venue": "Spotify Camp Nou",
+      "opponent": "Manchester City",
+      "opponent_short": "Man City",
+      "opponent_abbr": "MNC",
+      "opponent_id": "382",
+      "opponent_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
       "goals_for": null,
       "goals_against": null,
       "result": null
     },
     "fixtures": [
-      {
-        "event_id": "401882783",
-        "competition": "laliga",
-        "date": "2026-12-05T20:00Z",
-        "completed": false,
-        "status_detail": "12/5 - 3:00 PM EST",
-        "location": "home",
-        "venue": "Spotify Camp Nou",
-        "opponent": "Celta Vigo",
-        "opponent_short": "Celta Vigo",
-        "opponent_abbr": "CEL",
-        "opponent_id": "85",
-        "opponent_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
-        "goals_for": null,
-        "goals_against": null,
-        "result": null
-      },
       {
         "event_id": "401915285",
         "competition": "ucl",
@@ -6216,9 +6323,58 @@
         "goals_for": null,
         "goals_against": null,
         "result": null
+      },
+      {
+        "event_id": "401882726",
+        "competition": "laliga",
+        "date": "2027-01-24T20:00Z",
+        "completed": false,
+        "status_detail": "TBD",
+        "location": "away",
+        "venue": "Mendizorrotza",
+        "opponent": "Alavés",
+        "opponent_short": "Alavés",
+        "opponent_abbr": "ALA",
+        "opponent_id": "96",
+        "opponent_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
+        "goals_for": null,
+        "goals_against": null,
+        "result": null
       }
     ],
     "results": [
+      {
+        "event_id": "401882783",
+        "competition": "laliga",
+        "date": "2026-12-05T20:00Z",
+        "completed": true,
+        "status_detail": "FT",
+        "location": "home",
+        "venue": "Spotify Camp Nou",
+        "opponent": "Celta Vigo",
+        "opponent_short": "Celta Vigo",
+        "opponent_abbr": "CEL",
+        "opponent_id": "85",
+        "opponent_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
+        "goals_for": 4,
+        "goals_against": 1,
+        "result": "W",
+        "detail": {
+          "xg": 3.33,
+          "xga": 1.03,
+          "possession": 63.9,
+          "shots": 21,
+          "shots_on_target": 6,
+          "big_chances": 5,
+          "ppda": 10.3,
+          "final_third_entries": 38,
+          "touches_in_box": 39,
+          "high_turnovers": 10,
+          "opponent_xg": 1.03,
+          "opponent_shots": 8,
+          "opponent_possession": 36.1
+        }
+      },
       {
         "event_id": "401882700",
         "competition": "laliga",
@@ -6505,38 +6661,6 @@
           "opponent_xg": 3.73,
           "opponent_shots": 22,
           "opponent_possession": 47.1
-        }
-      },
-      {
-        "event_id": "401882846",
-        "competition": "laliga",
-        "date": "2026-10-17T16:30Z",
-        "completed": true,
-        "status_detail": "FT",
-        "location": "away",
-        "venue": "Estadio La Cartuja",
-        "opponent": "Real Betis",
-        "opponent_short": "Betis",
-        "opponent_abbr": "BET",
-        "opponent_id": "244",
-        "opponent_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
-        "goals_for": 5,
-        "goals_against": 2,
-        "result": "W",
-        "detail": {
-          "xg": 3.04,
-          "xga": 0.98,
-          "possession": 69.3,
-          "shots": 18,
-          "shots_on_target": 10,
-          "big_chances": 4,
-          "ppda": 8.4,
-          "final_third_entries": 73,
-          "touches_in_box": 31,
-          "high_turnovers": 7,
-          "opponent_xg": 0.98,
-          "opponent_shots": 6,
-          "opponent_possession": 30.7
         }
       }
     ]
