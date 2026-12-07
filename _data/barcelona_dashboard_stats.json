@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06T15:59:50Z",
-  "as_of": "2026-12-06",
+  "generated_at": "2026-12-07T20:17:21Z",
+  "as_of": "2026-12-07",
   "season": 2026,
   "season_label": "2026-27",
   "team": {
@@ -1425,7 +1425,7 @@
           "teams_ranked": 20,
           "metrics": {
             "blaugrana_index": {
-              "value": 94.7,
+              "value": 96.1,
               "rank": 2,
               "source": "Dual Eights index from ESPN match statistics"
             },
@@ -1466,7 +1466,7 @@
             },
             "goals_conceded_per_match": {
               "value": 1.12,
-              "rank": 4,
+              "rank": 3,
               "source": "ESPN match statistics"
             },
             "xga_per_match": {
@@ -1531,14 +1531,14 @@
           "abbreviation": "RMA",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
           "rank": 2,
-          "played": 15,
+          "played": 16,
           "wins": 12,
-          "draws": 0,
+          "draws": 1,
           "losses": 3,
-          "goals_for": 38,
-          "goals_against": 13,
+          "goals_for": 39,
+          "goals_against": 14,
           "goal_difference": 25,
-          "points": 36
+          "points": 37
         },
         {
           "team_id": "1068",
@@ -1547,13 +1547,13 @@
           "abbreviation": "ATM",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
           "rank": 3,
-          "played": 15,
+          "played": 16,
           "wins": 11,
           "draws": 1,
-          "losses": 3,
-          "goals_for": 30,
-          "goals_against": 14,
-          "goal_difference": 16,
+          "losses": 4,
+          "goals_for": 35,
+          "goals_against": 20,
+          "goal_difference": 15,
           "points": 34
         },
         {
@@ -1563,14 +1563,14 @@
           "abbreviation": "BET",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
           "rank": 4,
-          "played": 14,
-          "wins": 8,
+          "played": 15,
+          "wins": 9,
           "draws": 3,
           "losses": 3,
-          "goals_for": 21,
-          "goals_against": 17,
-          "goal_difference": 4,
-          "points": 27
+          "goals_for": 27,
+          "goals_against": 22,
+          "goal_difference": 5,
+          "points": 30
         },
         {
           "team_id": "243",
@@ -1621,12 +1621,28 @@
           "points": 21
         },
         {
+          "team_id": "93",
+          "name": "Athletic Club",
+          "short_name": "Athletic",
+          "abbreviation": "ATH",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
+          "rank": 8,
+          "played": 14,
+          "wins": 5,
+          "draws": 5,
+          "losses": 4,
+          "goals_for": 20,
+          "goals_against": 16,
+          "goal_difference": 4,
+          "points": 20
+        },
+        {
           "team_id": "96",
           "name": "Alavés",
           "short_name": "Alavés",
           "abbreviation": "ALA",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
-          "rank": 8,
+          "rank": 9,
           "played": 15,
           "wins": 5,
           "draws": 5,
@@ -1642,7 +1658,7 @@
           "short_name": "Racing",
           "abbreviation": "RAC",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
-          "rank": 9,
+          "rank": 10,
           "played": 15,
           "wins": 6,
           "draws": 2,
@@ -1651,22 +1667,6 @@
           "goals_against": 35,
           "goal_difference": -11,
           "points": 20
-        },
-        {
-          "team_id": "93",
-          "name": "Athletic Club",
-          "short_name": "Athletic",
-          "abbreviation": "ATH",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
-          "rank": 10,
-          "played": 13,
-          "wins": 5,
-          "draws": 4,
-          "losses": 4,
-          "goals_for": 19,
-          "goals_against": 15,
-          "goal_difference": 4,
-          "points": 19
         },
         {
           "team_id": "97",
@@ -1733,12 +1733,28 @@
           "points": 17
         },
         {
+          "team_id": "94",
+          "name": "Valencia",
+          "short_name": "Valencia",
+          "abbreviation": "VAL",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
+          "rank": 15,
+          "played": 15,
+          "wins": 4,
+          "draws": 4,
+          "losses": 7,
+          "goals_for": 13,
+          "goals_against": 21,
+          "goal_difference": -8,
+          "points": 16
+        },
+        {
           "team_id": "85",
           "name": "Celta Vigo",
           "short_name": "Celta Vigo",
           "abbreviation": "CEL",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
-          "rank": 15,
+          "rank": 16,
           "played": 15,
           "wins": 2,
           "draws": 7,
@@ -1749,35 +1765,19 @@
           "points": 13
         },
         {
-          "team_id": "94",
-          "name": "Valencia",
-          "short_name": "Valencia",
-          "abbreviation": "VAL",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
-          "rank": 16,
-          "played": 14,
-          "wins": 3,
-          "draws": 4,
-          "losses": 7,
-          "goals_for": 10,
-          "goals_against": 21,
-          "goal_difference": -11,
-          "points": 13
-        },
-        {
           "team_id": "2922",
           "name": "Getafe",
           "short_name": "Getafe",
           "abbreviation": "GET",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
           "rank": 17,
-          "played": 14,
+          "played": 15,
           "wins": 3,
           "draws": 4,
-          "losses": 7,
+          "losses": 8,
           "goals_for": 8,
-          "goals_against": 21,
-          "goal_difference": -13,
+          "goals_against": 24,
+          "goal_difference": -16,
           "points": 13
         },
         {
@@ -5870,8 +5870,8 @@
   "injuries": [],
   "rotation": {
     "window_days": 21,
-    "window_start": "2026-11-15",
-    "window_end": "2026-12-06",
+    "window_start": "2026-11-16",
+    "window_end": "2026-12-07",
     "matches_in_window": 5,
     "available_minutes": 450,
     "players": [
