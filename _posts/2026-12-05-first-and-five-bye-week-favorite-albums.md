@@ -18,7 +18,7 @@ home_image_position: "35% 48%"
 hero_alt: "Black-and-white promotional photograph of John R. Miller from his official artist website"
 hero_credit: "John R. Miller / official artist website"
 hero_credit_url: "https://jrmillermusic.com/"
-home_feature: true
+home_feature: false
 home_recent: false
 home_recent_label: "Bye-week music"
 ravens_feature: false
