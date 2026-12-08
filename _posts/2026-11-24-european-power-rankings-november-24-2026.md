@@ -16,7 +16,7 @@ hero_wide: true
 hero_alt: "Paris Saint-Germain players celebrate during their victory away to Nice"
 hero_credit: "L. Valroff / Paris Saint-Germain"
 hero_credit_url: "https://www.psg.fr/en/content/gallery-a-fine-win-away-to-nice-2026-2027"
-power_rankings_feature: true
+power_rankings_feature: false
 power_rankings_edition: "2026-27-november-24"
 source_docx: "articles/European Power Rankings_ Injuries Shake Up the Top Tier.docx"
 home_feature: false
