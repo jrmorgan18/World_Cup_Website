@@ -21,10 +21,10 @@ hero_credit_url: "https://www.fcbarcelona.com/en/football/first-team/photos/4616
 home_image_position: "center 30%"
 feature_image_position: "center 30%"
 home_feature: false
-home_recent: true
+home_recent: false
 home_recent_label: "European Team of the Week"
 home_recent_theme: "soccer"
-euro_team_of_week_feature: true
+euro_team_of_week_feature: false
 soccer_promo_image: "/assets/images/euro-team-of-week-2026-12-03.png"
 soccer_promo_alt: "European Weekend Team of the Week Best XI for November 27–30, with Lamine Yamal of Barcelona as Player of the Week"
 soccer_promo_label: "European Team of the Week"
