@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T22:22:39Z",
-  "as_of": "2026-12-08",
+  "generated_at": "2026-12-09T01:26:08Z",
+  "as_of": "2026-12-09",
   "season": 2026,
   "benchmark_season": 2025,
   "efficiency_model": {
@@ -1303,7 +1303,7 @@
     }
   },
   "league_efficiency_rankings": {
-    "label": "Games through December 8",
+    "label": "Games through December 9",
     "sample_note": "Completed regular-season games; early-season sample",
     "teams": [
       {
@@ -1839,7 +1839,7 @@
         "rank": 6,
         "rank_group": "WR",
         "season": 2026,
-        "source_updated_at": "2026-12-08T17:32:56.838000+00:00",
+        "source_updated_at": "2026-12-08T23:33:22.583000+00:00",
         "routes": 322,
         "receiving_yards": 895,
         "qualified_receivers": 114,
@@ -2332,6 +2332,6 @@
       "url": "https://nflreadr.nflverse.com/articles/nflverse_data_schedule.html"
     },
     "license": "CC BY 4.0",
-    "retrieved_at": "2026-12-08T22:22:39Z"
+    "retrieved_at": "2026-12-09T01:26:08Z"
   }
 }
