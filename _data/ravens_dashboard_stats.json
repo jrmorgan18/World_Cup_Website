@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-09T01:26:08Z",
-  "as_of": "2026-12-09",
+  "generated_at": "2026-12-10T01:29:40Z",
+  "as_of": "2026-12-10",
   "season": 2026,
   "benchmark_season": 2025,
   "efficiency_model": {
@@ -1303,7 +1303,7 @@
     }
   },
   "league_efficiency_rankings": {
-    "label": "Games through December 9",
+    "label": "Games through December 10",
     "sample_note": "Completed regular-season games; early-season sample",
     "teams": [
       {
@@ -1825,7 +1825,7 @@
         "period_label": "Through available Week 13 games",
         "label": "Henry RYOE/att",
         "value": "+0.27",
-        "rank": 21,
+        "rank": 19,
         "rank_group": "RB"
       }
     ],
@@ -1833,13 +1833,13 @@
       {
         "source_label": "SumerSports",
         "source_url": "https://sumersports.com/players/wide-receiver/",
-        "period_label": "Updated Dec. 08, 2026",
+        "period_label": "Updated Dec. 09, 2026",
         "label": "Flowers YPRR",
         "value": "2.78",
         "rank": 6,
         "rank_group": "WR",
         "season": 2026,
-        "source_updated_at": "2026-12-08T23:33:22.583000+00:00",
+        "source_updated_at": "2026-12-09T17:09:48.053000+00:00",
         "routes": 322,
         "receiving_yards": 895,
         "qualified_receivers": 114,
@@ -1899,7 +1899,7 @@
         "period_label": "Through available Week 13 games",
         "label": "Andrews YACOE",
         "value": "-0.20",
-        "rank": 30,
+        "rank": 29,
         "rank_group": "TE"
       }
     ],
@@ -2332,6 +2332,6 @@
       "url": "https://nflreadr.nflverse.com/articles/nflverse_data_schedule.html"
     },
     "license": "CC BY 4.0",
-    "retrieved_at": "2026-12-09T01:26:08Z"
+    "retrieved_at": "2026-12-10T01:29:40Z"
   }
 }
