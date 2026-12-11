@@ -1,14 +1,14 @@
 {
   "season": 2026,
   "week": 14,
-  "as_of": "2026-12-11T04:49:35.204783+00:00",
+  "as_of": "2026-12-11T07:32:24.051617+00:00",
   "source": {
     "file": "injuries.parquet",
     "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.parquet",
-    "fetched_at": "2026-12-11T04:49:15.074805+00:00",
-    "http_last_modified": "Thu, 10 Dec 2026 07:00:56 GMT",
-    "source_sha256": "356c2afa381a786a78e730bbef2706073057f094d0aaf627ca3cf1fcd3e0eb37",
-    "cache_sha256": "356c2afa381a786a78e730bbef2706073057f094d0aaf627ca3cf1fcd3e0eb37"
+    "fetched_at": "2026-12-11T07:31:54.496480+00:00",
+    "http_last_modified": "Fri, 11 Dec 2026 07:01:06 GMT",
+    "source_sha256": "aa597b2ae4d75719b38cb03430c2ee9bd951f7e864dfc31028c994e159ae428a",
+    "cache_sha256": "aa597b2ae4d75719b38cb03430c2ee9bd951f7e864dfc31028c994e159ae428a"
   },
   "source_max_week": 14,
   "policy": "Only confirmed OUT/IR or two consecutive injury-related DNP daily reports in the game week qualify. Later LP/FP clears the DNP trigger. At least two meaningful players in a group are required. No automatic adjustments; returns remain manual scenarios.",
@@ -90,8 +90,8 @@
       "team": "ATL",
       "name": "Atlanta Falcons",
       "coverage": "Latest report present; daily history / IR may be incomplete",
-      "report_players": 12,
-      "unresolved_participation_ids": 0,
+      "report_players": 15,
+      "unresolved_participation_ids": 1,
       "cards": 0
     },
     {
@@ -114,7 +114,7 @@
       "team": "CAR",
       "name": "Carolina Panthers",
       "coverage": "Latest report present; daily history / IR may be incomplete",
-      "report_players": 9,
+      "report_players": 10,
       "unresolved_participation_ids": 1,
       "cards": 0
     },
@@ -130,7 +130,7 @@
       "team": "CIN",
       "name": "Cincinnati Bengals",
       "coverage": "Latest report present; daily history / IR may be incomplete",
-      "report_players": 4,
+      "report_players": 5,
       "unresolved_participation_ids": 0,
       "cards": 0
     },
@@ -153,8 +153,8 @@
     {
       "team": "DEN",
       "name": "Denver Broncos",
-      "coverage": "No current-week report",
-      "report_players": 0,
+      "coverage": "Latest report present; daily history / IR may be incomplete",
+      "report_players": 3,
       "unresolved_participation_ids": 0,
       "cards": 0
     },
@@ -162,7 +162,7 @@
       "team": "DET",
       "name": "Detroit Lions",
       "coverage": "Latest report present; daily history / IR may be incomplete",
-      "report_players": 6,
+      "report_players": 7,
       "unresolved_participation_ids": 1,
       "cards": 0
     },
@@ -178,7 +178,7 @@
       "team": "HOU",
       "name": "Houston Texans",
       "coverage": "Latest report present; daily history / IR may be incomplete",
-      "report_players": 2,
+      "report_players": 11,
       "unresolved_participation_ids": 0,
       "cards": 0
     },
@@ -186,15 +186,15 @@
       "team": "IND",
       "name": "Indianapolis Colts",
       "coverage": "Latest report present; daily history / IR may be incomplete",
-      "report_players": 8,
+      "report_players": 9,
       "unresolved_participation_ids": 0,
       "cards": 0
     },
     {
       "team": "JAX",
       "name": "Jacksonville Jaguars",
-      "coverage": "No current-week report",
-      "report_players": 0,
+      "coverage": "Latest report present; daily history / IR may be incomplete",
+      "report_players": 12,
       "unresolved_participation_ids": 0,
       "cards": 0
     },
@@ -217,16 +217,16 @@
     {
       "team": "LAC",
       "name": "Los Angeles Chargers",
-      "coverage": "No current-week report",
-      "report_players": 0,
+      "coverage": "Latest report present; daily history / IR may be incomplete",
+      "report_players": 13,
       "unresolved_participation_ids": 0,
       "cards": 0
     },
     {
       "team": "LV",
       "name": "Las Vegas Raiders",
-      "coverage": "No current-week report",
-      "report_players": 0,
+      "coverage": "Latest report present; daily history / IR may be incomplete",
+      "report_players": 10,
       "unresolved_participation_ids": 0,
       "cards": 0
     },
@@ -282,23 +282,23 @@
       "team": "PHI",
       "name": "Philadelphia Eagles",
       "coverage": "Latest report present; daily history / IR may be incomplete",
-      "report_players": 26,
+      "report_players": 27,
       "unresolved_participation_ids": 0,
       "cards": 0
     },
     {
       "team": "PIT",
       "name": "Pittsburgh Steelers",
-      "coverage": "No current-week report",
-      "report_players": 0,
-      "unresolved_participation_ids": 0,
+      "coverage": "Latest report present; daily history / IR may be incomplete",
+      "report_players": 7,
+      "unresolved_participation_ids": 1,
       "cards": 0
     },
     {
       "team": "SEA",
       "name": "Seattle Seahawks",
-      "coverage": "No current-week report",
-      "report_players": 0,
+      "coverage": "Latest report present; daily history / IR may be incomplete",
+      "report_players": 10,
       "unresolved_participation_ids": 0,
       "cards": 0
     },
@@ -306,7 +306,7 @@
       "team": "SF",
       "name": "San Francisco 49ers",
       "coverage": "Latest report present; daily history / IR may be incomplete",
-      "report_players": 6,
+      "report_players": 11,
       "unresolved_participation_ids": 0,
       "cards": 0
     },
@@ -314,7 +314,7 @@
       "team": "TB",
       "name": "Tampa Bay Buccaneers",
       "coverage": "Latest report present; daily history / IR may be incomplete",
-      "report_players": 8,
+      "report_players": 12,
       "unresolved_participation_ids": 0,
       "cards": 0
     },
@@ -322,7 +322,7 @@
       "team": "TEN",
       "name": "Tennessee Titans",
       "coverage": "Latest report present; daily history / IR may be incomplete",
-      "report_players": 8,
+      "report_players": 10,
       "unresolved_participation_ids": 0,
       "cards": 0
     },
@@ -330,7 +330,7 @@
       "team": "WAS",
       "name": "Washington Commanders",
       "coverage": "Latest report present; daily history / IR may be incomplete",
-      "report_players": 13,
+      "report_players": 14,
       "unresolved_participation_ids": 1,
       "cards": 0
     }
