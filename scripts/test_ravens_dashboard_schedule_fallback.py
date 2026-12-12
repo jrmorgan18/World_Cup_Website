@@ -49,19 +49,21 @@ class ScheduleOnlyPayloadTests(unittest.TestCase):
     def test_last_game_total_yards_includes_kneels_but_efficiency_excludes_them(self):
         rows = []
 
-        def play(posteam, defteam, yards, *, kneel=0, spike=0, deleted=0, two_point=0, aborted=0, epa=0.1, success=1):
+        def play(posteam, defteam, yards, *, play_type="run", fumbled_by=None, kneel=0, spike=0,
+                 deleted=0, two_point=0, aborted=0, epa=0.1, success=1):
             rows.append({
                 "game_id": "2026_08_BAL_BUF",
                 "season_type": "REG",
                 "week": 8,
                 "posteam": posteam,
                 "defteam": defteam,
-                "play_type": "run",
+                "play_type": play_type,
                 "epa": epa,
                 "success": success,
                 "yards_gained": yards,
                 "interception": 0,
-                "fumble_lost": 0,
+                "fumble_lost": int(fumbled_by is not None),
+                "fumbled_1_team": fumbled_by,
                 "qb_kneel": kneel,
                 "qb_spike": spike,
                 "two_point_attempt": two_point,
@@ -77,6 +79,7 @@ class ScheduleOnlyPayloadTests(unittest.TestCase):
         play("BAL", "BUF", 99, aborted=1, epa=99, success=1)
         play("BUF", "BAL", 9, epa=-0.2, success=0)
         play("BUF", "BAL", 0, spike=1, epa=99, success=1)
+        play("BUF", "BAL", 0, play_type="punt", fumbled_by="BAL")
 
         result = dashboard.last_game_payload(
             [{
@@ -96,10 +99,11 @@ class ScheduleOnlyPayloadTests(unittest.TestCase):
         self.assertEqual(stats["Scrimmage yards"], "5–9")
         self.assertEqual(stats["EPA / play"], "0.10 / -0.20")
         self.assertEqual(stats["Success rate"], "100.0% / 0.0%")
+        self.assertEqual(stats["Turnovers"], "1–0")
 
     def test_updates_postgame_fields_and_preserves_published_metrics(self):
         games = []
-        outcomes = ["W", "L", "W", "W", "L", "W", "L", "L"]
+        outcomes = ["W", "W", "W", "W", "L", "L", "L", "L", "L", "L"]
         for week, outcome in enumerate(outcomes, start=1):
             ravens_score, opponent_score = (24, 17) if outcome == "W" else (17, 24)
             games.append({
@@ -112,29 +116,17 @@ class ScheduleOnlyPayloadTests(unittest.TestCase):
                 "away_score": opponent_score,
             })
         current_games = pd.DataFrame(games)
-        recent_games = [
-            {
-                "game_id": games[-1]["game_id"],
-                "week": "Week 8",
-                "date": "2026-11-01",
-                "location": "away",
-                "opponent": "Buffalo Bills",
-                "result": "L",
-                "ravens_score": 10,
-                "opponent_score": 36,
-                "takeaway": "The Ravens lost to the Buffalo Bills 10–36.",
-            }
-        ]
+        ravens_games = dashboard.completed_ravens_games_payload(current_games)
         next_game = {
-            "week": 9,
+            "week": 11,
             "opponent": "Jacksonville Jaguars",
             "opponent_abbr": "JAX",
             "date": "2026-11-05",
             "display": "vs. Jacksonville Jaguars · Nov 5 · 8:15 PM ET",
-            "matchup": {"label": "2026 through Week 7 · Week 8 update pending", "items": []},
+            "matchup": {"label": "2026 through Week 7 · Week 10 update pending", "items": []},
         }
         last_game = {
-            **recent_games[0],
+            **ravens_games[0],
             "type_label": "Regular season",
             "source": "nflverse play-by-play",
             "key_stats": [{"label": "Scrimmage yards", "value": "144–426"}],
@@ -154,17 +146,17 @@ class ScheduleOnlyPayloadTests(unittest.TestCase):
         args = SimpleNamespace(season=2026, as_of=date(2026, 11, 1))
 
         updated = dashboard.schedule_only_payload(
-            existing, current_games, recent_games, next_game, last_game, args
+            existing, current_games, ravens_games, next_game, last_game, args
         )
 
-        self.assertEqual(updated["header"]["record"], "4-4")
+        self.assertEqual(updated["header"]["record"], "4-6")
         self.assertEqual(updated["header"]["division_standing"], "AFC North")
-        self.assertEqual(updated["header"]["streak"], "L1")
+        self.assertEqual(updated["header"]["streak"], "L6")
         self.assertEqual(updated["header"]["next_game"]["opponent_abbr"], "JAX")
         self.assertIn("2026 through Week 7", updated["header"]["next_game"]["matchup"]["label"])
         self.assertEqual(updated["last_game"]["key_stats"][0]["value"], "144–426")
-        self.assertEqual(updated["recent_games"][0]["game_id"], recent_games[0]["game_id"])
-        self.assertEqual(updated["schedule_update"]["period_label"], "Week 8 final · 2026-11-01")
+        self.assertEqual(updated["recent_games"], ravens_games[:5])
+        self.assertEqual(updated["schedule_update"]["period_label"], "Week 10 final · 2026-11-01")
         self.assertEqual(updated["schedule_update"]["metrics_period"], "Through available Week 7 games (7 regular-season games)")
         self.assertEqual(updated["snapshots"], existing["snapshots"])
         self.assertEqual(updated["league_efficiency_rankings"], existing["league_efficiency_rankings"])

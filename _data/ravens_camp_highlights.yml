@@ -1,48 +1,45 @@
-date: '2026-11-28'
-edition: November 28, 2026
-kicker: Week 12 · Texans preparation
+date: '2026-12-12'
+edition: December 12, 2026
+kicker: Week 14 · Buccaneers preparation
 heading: Ravens Daily
-intro: The Ravens prepare for Houston with Vega Ioane, Nnamdi Madubuike and Jaylinn Hawkins ruled out, Marlon Humphrey returning and several availability questions still unresolved.
+intro: The Ravens return from their bye to host Tampa Bay, with reinforcements on defense and several game-day decisions still pending.
 highlights:
-- title: Vega Ioane has been ruled out against Houston after suffering a hand injury during Thursday's practice.
-  text: Jesse Minter does not anticipate a lengthy absence, with Baltimore's bye coming next week. Emery Jones Jr. and Ryan Neuzil are candidates to replace Ioane, disrupting an offensive line that finally showed signs of improvement against Carolina.
+- title: Trey Hendrickson has been ruled out against Tampa Bay, leaving the Ravens without their most experienced edge rusher.
+  text: Hendrickson missed all three practices with an elbow injury suffered against Houston. Jesse Minter expects larger roles for rookies Zion Young and Ethan Burke alongside Mike Green, who has 10 sacks this season. The young defenders face a difficult assignment against the NFL's top-ranked rushing offense.
+  sources:
+  - BaltimoreRavens.com
+  - Jesse Minter
+  source_links:
+  - label: Jesse Minter press conference
+    url: https://www.baltimoreravens.com/news/transcript-press-conferences-12-11-26
+- title: Nnamdi Madubuike and Jaylinn Hawkins are both expected back Sunday, providing important reinforcements for the defense.
+  text: Madubuike practiced fully Friday after missing two games with a hamstring injury, while Hawkins is returning from a knee injury that sidelined him for six games. Madubuike's presence is particularly valuable against Bucky Irving and Tampa Bay's rushing attack, which averages 154.6 yards per game.
   sources:
   - BaltimoreRavens.com/Ryan Mink
-  - Jesse Minter
   source_links:
-  - label: Ravens injury report
-    url: https://www.baltimoreravens.com/news/injury-report-ravens-texans-vega-ioane-nnamdi-madubuike-2026
-- title: Marlon Humphrey will play Sunday following his disciplinary deactivation last week, Minter confirmed Friday.
-  text: His role remains uncertain after T.J. Tampa earned increased playing time with his performance against Carolina. ESPN's Jamison Hensley also observed Humphrey warming up alongside special-teams players Friday, something he hadn't done previously this season.
+  - label: Ravens game preview
+    url: https://www.baltimoreravens.com/news/ravens-buccaneers-game-preview-week-14-baker-mayfield-jacoby-brissett-return-after-bye-2026
+- title: Rashod Bateman is doubtful after missing the entire practice week with an illness.
+  text: Bateman ranks second among Ravens receivers with 403 yards, and his likely absence creates additional opportunities for Devontez Walker and rookie Ja'Kobi Lane. Lane has not been targeted in Baltimore's past two games, making his potential involvement worth watching as the Ravens evaluate their younger receivers.
   sources:
   - BaltimoreRavens.com
-  - ESPN/Jamison Hensley
+  - Ravens official injury report
   source_links:
-  - label: News & Notes
-    url: https://www.baltimoreravens.com/news/marlon-humphrey-ravens-texans-will-anderson-roger-rosengarten-week-12-2026
-- title: Nnamdi Madubuike and Jaylinn Hawkins have officially been ruled out against Houston.
-  text: Madubuike will miss his second consecutive game with a hamstring injury, while Hawkins will miss his sixth straight with a knee injury. Baltimore's defensive front remains particularly vulnerable without its premier interior disruptor.
+  - label: Week 14 injury report
+    url: https://www.buccaneers.com/team/injury-report/week/REG-14
+- title: Vega Ioane is questionable, while kicker remains unresolved.
+  text: Ioane missed Friday's practice because of his lingering hand injury after participating fully Thursday, leaving the right guard position uncertain. Tyler Loop practiced on a limited basis throughout the week, but the Ravens must activate him from injured reserve before he can replace Riley Patterson on Sunday. No activation had been confirmed as of Saturday morning.
   sources:
+  - BaltimoreRavens.com
   - Jesse Minter
+  source_links:
+  - label: Jesse Minter press conference
+    url: https://www.baltimoreravens.com/news/transcript-press-conferences-12-11-26
+- title: Tampa Bay will be without All-Pro safety Antoine Winfield Jr., creating a significant opportunity for Jacoby Brissett's passing attack.
+  text: Winfield was ruled out with an ankle injury, while starting guard Cody Mauch and receiver Chris Godwin are questionable despite returning to full practice Friday. With Brissett increasingly comfortable attacking intermediate coverage and Tampa Bay missing its top safety, Baltimore should have opportunities to get Mark Andrews and Zay Flowers involved.
+  sources:
+  - Buccaneers.com
   - BaltimoreRavens.com
   source_links:
-  - label: Ravens injury report
-    url: https://www.baltimoreravens.com/news/injury-report-ravens-texans-vega-ioane-nnamdi-madubuike-2026
-- title: Derrick Henry remains questionable as he works toward final concussion-protocol clearance, while cornerback Chidobe Awuzie is questionable with a back injury.
-  text: Henry's return to full practice Thursday and Minter's previously expressed optimism remain encouraging, but his availability is not yet guaranteed.
-  sources:
-  - ClutchPoints
-  - Week 12 injury report
-- title: Houston will regain running back Woody Marks and wide receiver Marvin Harrison Jr. on Sunday.
-  text: Marks has recovered from a concussion, while Harrison returns from a hamstring injury that sidelined him for two games. However, starting left guard Keylan Rutledge and receiver Kayshon Boutte have been ruled out, and standout edge rusher Danielle Hunter has not practiced all week.
-  sources:
-  - Houston Chronicle
-  - Aaron Wilson
-  source_links:
-  - label: Houston availability update
-    url: https://sports.yahoo.com/nfl/articles/houston-texans-welcome-back-woody-225310830.html
-- title: The Ravens have settled on a punt-return plan following LaJohntay Wester's release, but Minter declined to identify the replacement Friday.
-  text: Malaki Starks handled the assignment during the second half against Carolina, although Baltimore has not publicly committed to him moving forward.
-  sources:
-  - Jesse Minter
-  - BaltimoreRavens.com
+  - label: Buccaneers injury report
+    url: https://www.buccaneers.com/team/injury-report/week/REG-14

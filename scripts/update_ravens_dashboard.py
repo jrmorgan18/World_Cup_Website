@@ -226,6 +226,7 @@ PBP_COLUMNS = [
     "yards_gained",
     "interception",
     "fumble_lost",
+    "fumbled_1_team",
     "yardline_100",
     "fixed_drive",
     "touchdown",
@@ -658,6 +659,18 @@ def red_zone_rates(plays, team_column):
     return drives.groupby(team_column)["drive_td"].mean() * 100
 
 
+def team_turnovers(plays):
+    valid = plays[(plays["play_deleted"].fillna(0) != 1) & (plays["two_point_attempt"].fillna(0) != 1)]
+    interceptions = valid[valid["interception"] == 1]
+    fumbles = valid[valid["fumble_lost"] == 1]
+    # On return plays posteam may be the kicking team even when the returner fumbles.
+    fumble_lost_by = fumbles["fumbled_1_team"].fillna(fumbles["posteam"])
+    fumble_won_by = fumbles["defteam"].where(fumble_lost_by == fumbles["posteam"], fumbles["posteam"])
+    giveaways = interceptions["posteam"].value_counts().add(fumble_lost_by.value_counts(), fill_value=0)
+    takeaways = interceptions["defteam"].value_counts().add(fumble_won_by.value_counts(), fill_value=0)
+    return giveaways, takeaways
+
+
 def compute_league_metrics(schedule_games, pbp):
     records = team_records(schedule_games)
     if schedule_games.empty:
@@ -668,19 +681,9 @@ def compute_league_metrics(schedule_games, pbp):
     table = pd.DataFrame(index=teams)
     table["point_differential"] = records["point_differential"]
 
-    turnover_plays = pbp[
-        (pbp["season_type"] == "REG")
-        & pbp["game_id"].isin(set(schedule_games["game_id"]))
-        & pbp["posteam"].notna()
-        & (pbp["play_deleted"].fillna(0) != 1)
-        & (pbp["two_point_attempt"].fillna(0) != 1)
-    ].copy()
-    turnover_plays["giveaway"] = (
-        turnover_plays["interception"].fillna(0) + turnover_plays["fumble_lost"].fillna(0)
-    )
-    giveaways = turnover_plays.groupby("posteam")["giveaway"].sum()
-    takeaways = turnover_plays.groupby("defteam")["giveaway"].sum()
-    table["turnover_differential"] = takeaways.sub(giveaways, fill_value=0)
+    turnover_plays = pbp[(pbp["season_type"] == "REG") & pbp["game_id"].isin(schedule_games["game_id"])]
+    giveaways, takeaways = team_turnovers(turnover_plays)
+    table["turnover_differential"] = takeaways.sub(giveaways, fill_value=0).reindex(teams, fill_value=0)
 
     offense = plays.groupby("posteam")
     defense = plays.groupby("defteam")
@@ -809,9 +812,9 @@ def format_next_game(schedule, season, as_of):
     }
 
 
-def recent_games_payload(schedule_games):
+def completed_ravens_games_payload(schedule_games):
     games = schedule_games[(schedule_games["home_team"] == TEAM) | (schedule_games["away_team"] == TEAM)]
-    games = games.sort_values(["gameday", "week"], ascending=False).head(5)
+    games = games.sort_values(["gameday", "week"], ascending=False)
     payload = []
     for _, game in games.iterrows():
         is_home = game["home_team"] == TEAM
@@ -887,10 +890,7 @@ def last_game_payload(recent_games, pbp):
     def yardage_side_rows(team):
         return yardage_rows[yardage_rows["posteam"] == team]
 
-    def turnovers(team):
-        rows = game_rows[(game_rows["posteam"] == team) & (game_rows["play_deleted"].fillna(0) != 1)]
-        return int((rows["interception"].fillna(0) + rows["fumble_lost"].fillna(0)).sum())
-
+    giveaways, _ = team_turnovers(game_rows)
     ravens_plays = side_rows(TEAM)
     opponent_plays = side_rows(opponent_abbr)
     ravens_yardage = yardage_side_rows(TEAM)
@@ -901,7 +901,7 @@ def last_game_payload(recent_games, pbp):
         {"label": "Scrimmage yards", "value": f"{int(ravens_yardage['yards_gained'].fillna(0).sum())}–{int(opponent_yardage['yards_gained'].fillna(0).sum())}", "detail": "Ravens–opponent"},
         {"label": "EPA / play", "value": f"{ravens_plays['epa'].mean():.2f} / {opponent_plays['epa'].mean():.2f}", "detail": "Ravens / opponent"},
         {"label": "Success rate", "value": f"{ravens_plays['success'].mean() * 100:.1f}% / {opponent_plays['success'].mean() * 100:.1f}%", "detail": "Ravens / opponent"},
-        {"label": "Turnovers", "value": f"{turnovers(TEAM)}–{turnovers(opponent_abbr)}", "detail": "Ravens–opponent"},
+        {"label": "Turnovers", "value": f"{int(giveaways.get(TEAM, 0))}–{int(giveaways.get(opponent_abbr, 0))}", "detail": "Ravens–opponent"},
     ]
     game["source"] = "nflverse play-by-play"
     return game
@@ -947,12 +947,13 @@ def merge_snapshots(existing, current):
     return sorted(snapshots, key=lambda s: (s.get("week", -1), s.get("id", "")))
 
 
-def schedule_only_payload(existing, current_games, recent_games, next_game, last_game, args):
+def schedule_only_payload(existing, current_games, ravens_games, next_game, last_game, args):
     """Merge schedule-backed postgame fields while preserving all published stats."""
     if not existing:
         raise ValueError("Schedule-only refresh needs an existing validated dashboard")
-    if not recent_games:
+    if not ravens_games:
         raise ValueError("No completed Ravens game is available for schedule-only refresh")
+    recent_games = ravens_games[:5]
     sequence = [game["result"] for game in reversed(recent_games)]
     recent_margin = sum(game["ravens_score"] - game["opponent_score"] for game in recent_games)
     updated = json.loads(json.dumps(existing))
@@ -960,7 +961,7 @@ def schedule_only_payload(existing, current_games, recent_games, next_game, last
     updated["generated_at"] = datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
     updated["header"]["record"] = record_text(team_records(current_games), TEAM)
     updated["header"]["division_standing"] = "AFC North"
-    updated["header"]["streak"] = streak_text(recent_games)
+    updated["header"]["streak"] = streak_text(ravens_games)
     updated["header"]["next_game"] = next_game
     updated["recent_games"] = recent_games
     updated["recent_form"] = {
@@ -1019,7 +1020,7 @@ def schedule_only_postgame_refresh(args, error):
             f"Week {complete_week} matchup baseline contains {len(metrics_table.index)} teams, not 32"
         )
 
-    recent_games = recent_games_payload(current_games)
+    ravens_games = completed_ravens_games_payload(current_games)
     next_game = format_next_game(schedule, args.season, args.as_of)
     if next_game:
         latest_schedule_week = int(current_games["week"].max())
@@ -1031,14 +1032,14 @@ def schedule_only_postgame_refresh(args, error):
 
     # The last game's detailed play-by-play is optional here; the final score is
     # still useful when that team's rows have not landed in the release yet.
-    last_game = dict(recent_games[0])
+    last_game = dict(ravens_games[0])
     last_game.update({"type_label": "Regular season", "source": "nflverse schedules"})
     try:
-        last_game = last_game_payload(recent_games, current_pbp)
+        last_game = last_game_payload(ravens_games, current_pbp)
     except Exception as detail_error:
         print(f"Last-game play-by-play unavailable; showing the final score only: {detail_error}", file=sys.stderr)
 
-    updated = schedule_only_payload(existing, current_games, recent_games, next_game, last_game, args)
+    updated = schedule_only_payload(existing, current_games, ravens_games, next_game, last_game, args)
 
     if comparable_payload(existing) == comparable_payload(updated):
         print("No postgame football-data changes; keeping the published dashboard unchanged.")
@@ -1110,7 +1111,8 @@ def main():
         existing = read_existing(output)
         preserve_published_history(existing, read_existing(EFFICIENCY_OUTPUT))
         snapshots = merge_snapshots(existing, current)
-        recent_games = recent_games_payload(current_games)
+        ravens_games = completed_ravens_games_payload(current_games)
+        recent_games = ravens_games[:5]
         next_game = format_next_game(schedule, args.season, args.as_of)
         if next_game:
             if current["week"] > 0:
@@ -1182,7 +1184,7 @@ def main():
             "header": {
                 "record": current["record"],
                 "division_standing": "Standings begin after Week 1" if current["week"] == 0 else "AFC North",
-                "streak": streak_text(recent_games),
+                "streak": streak_text(ravens_games),
                 "next_game": next_game,
             },
             "last_game": last_game_payload(recent_games, current_pbp),

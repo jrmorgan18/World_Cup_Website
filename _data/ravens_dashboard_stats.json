@@ -397,7 +397,7 @@
         },
         "turnover_differential": {
           "value": 1,
-          "rank": 7,
+          "rank": 8,
           "source": "nflverse play-by-play"
         },
         "offensive_epa_per_play": {
@@ -529,7 +529,7 @@
         },
         "turnover_differential": {
           "value": 1,
-          "rank": 11,
+          "rank": 13,
           "source": "nflverse play-by-play"
         },
         "offensive_epa_per_play": {
@@ -595,7 +595,7 @@
         },
         "turnover_differential": {
           "value": 3,
-          "rank": 5,
+          "rank": 4,
           "source": "nflverse play-by-play"
         },
         "offensive_epa_per_play": {
@@ -662,7 +662,7 @@
         },
         "turnover_differential": {
           "value": 3,
-          "rank": 9,
+          "rank": 6,
           "source": "nflverse play-by-play"
         },
         "offensive_epa_per_play": {
@@ -728,7 +728,7 @@
         },
         "turnover_differential": {
           "value": 2,
-          "rank": 13,
+          "rank": 12,
           "source": "nflverse play-by-play"
         },
         "offensive_epa_per_play": {
@@ -860,7 +860,7 @@
         },
         "turnover_differential": {
           "value": 0,
-          "rank": 15,
+          "rank": 14,
           "source": "nflverse play-by-play"
         },
         "offensive_epa_per_play": {
@@ -926,7 +926,7 @@
         },
         "turnover_differential": {
           "value": -2,
-          "rank": 21,
+          "rank": 22,
           "source": "nflverse play-by-play"
         },
         "offensive_epa_per_play": {
@@ -992,7 +992,7 @@
         },
         "turnover_differential": {
           "value": -4,
-          "rank": 24,
+          "rank": 25,
           "source": "nflverse play-by-play"
         },
         "offensive_epa_per_play": {
@@ -1057,8 +1057,8 @@
           "source": "nflverse schedules"
         },
         "turnover_differential": {
-          "value": -5,
-          "rank": 24,
+          "value": -7,
+          "rank": 28,
           "source": "nflverse play-by-play"
         },
         "offensive_epa_per_play": {
@@ -1123,8 +1123,8 @@
           "source": "nflverse schedules"
         },
         "turnover_differential": {
-          "value": -5,
-          "rank": 23,
+          "value": -7,
+          "rank": 27,
           "source": "nflverse play-by-play"
         },
         "offensive_epa_per_play": {
@@ -1189,8 +1189,8 @@
           "source": "nflverse schedules"
         },
         "turnover_differential": {
-          "value": -5,
-          "rank": 23,
+          "value": -7,
+          "rank": 26,
           "source": "nflverse play-by-play"
         },
         "offensive_epa_per_play": {
@@ -1255,8 +1255,8 @@
           "source": "nflverse schedules"
         },
         "turnover_differential": {
-          "value": -5,
-          "rank": 23,
+          "value": -7,
+          "rank": 27,
           "source": "nflverse play-by-play"
         },
         "offensive_epa_per_play": {
@@ -1761,7 +1761,7 @@
   "header": {
     "record": "4-8",
     "division_standing": "AFC North",
-    "streak": "L5",
+    "streak": "L7",
     "next_game": {
       "week": 14,
       "opponent": "Tampa Bay Buccaneers",

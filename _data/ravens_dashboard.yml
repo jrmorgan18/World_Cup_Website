@@ -6,11 +6,11 @@
 meta:
   season: 2026
   season_label: 2026 Season
-  last_updated: '2026-11-21'
-  update_context: Chargers results · Panthers matchup and Nov. 20 game designations
-  data_status: week-11-in-progress
-  data_notice: Team stats include ten Ravens games and the league’s available Week 11 results. Outside analytics retain
-    their source reporting periods. Editorial unit grades include all 11 games through the Panthers.
+  last_updated: '2026-12-12'
+  update_context: Texans results · Week 13 bye · Buccaneers availability
+  data_status: week-14-in-progress
+  data_notice: Team stats cover 12 Ravens games and available Week 14 league results. Outside analytics retain
+    their source reporting periods. Editorial unit grades cover the first 11 games.
 
 metric_definitions:
   - id: "overall_efficiency"
@@ -134,96 +134,93 @@ scorecard_groups:
 
 editorial:
   state:
-    summary: The Ravens are 4-6 after a 23-20 loss to the Chargers, their fifth straight defeat. Jacoby Brissett threw
-      for 340 yards in his debut, but the Ravens ran for just 16. They visit Carolina on Sunday without Nnamdi Madubuike,
-      Jaylinn Hawkins or Marlon Humphrey. Vega Ioane and John Simpson are cleared.
-    biggest_strength: Zay Flowers ranks ninth among qualifying receivers at 2.66 yards per route run. Mike Green leads
-      the Ravens with 5.5 sacks.
-    biggest_concern: The Ravens managed just 16 rushing yards on 15 carries against Los Angeles. Carolina has allowed
-      65.5 rushing yards per game in two games under Todd Wash.
-    changed_this_week: Madubuike and Hawkins are out. Humphrey is deactivated for one game. Ioane and Simpson have no
-      game designations.
+    summary: The Ravens enter Week 14 at 4-8 after their bye. They lost 26-23 in overtime at Houston despite
+      recording eight sacks, allowing none and committing no turnovers. Tampa Bay brings the NFL's top rushing attack
+      to M&T Bank Stadium.
+    biggest_strength: The Ravens rank seventh in explosive play rate. Their pass rush recorded eight sacks in Houston.
+    biggest_concern: Houston converted five of nine third downs requiring at least eight yards. Tampa Bay forces
+      the defense to stay disciplined against Bucky Irving before those passing downs.
+    changed_this_week: Nnamdi Madubuike and Jaylinn Hawkins are cleared. Trey Hendrickson is out, Rashod Bateman is
+      doubtful and Vega Ioane is questionable. Tyler Loop and Bilhal Kone are questionable and still require activation.
   metric_assessments:
     overall_efficiency:
       status: Average
-      reviewed_value: 45.1
-      reviewed_rank: 17
-      interpretation: League ranks include available Week 11 games. The Ravens have played ten games.
+      reviewed_value: 44.1
+      reviewed_rank: 19
+      interpretation: The current league comparison includes 12 Ravens games and the available Week 14 results.
     point_differential:
       status: Concern
-      reviewed_value: -50
+      reviewed_value: -55
       reviewed_rank: 24
-      interpretation: The three-point loss to the Chargers moved the season margin to -50.
+      interpretation: The overtime loss in Houston moved the season point differential to minus 55.
     turnover_differential:
-      status: Average
-      reviewed_value: -4
-      reviewed_rank: 24
-      interpretation: A Brissett interception and Flowers’ lost fumble moved the Ravens to minus four on the season.
+      status: Concern
+      reviewed_value: -7
+      reviewed_rank: 27
+      interpretation: Neither team recorded a takeaway in Houston. The Ravens enter Week 14 with a minus-seven turnover margin.
     offensive_epa_per_play:
       status: Average
-      reviewed_value: 0.01
-      reviewed_rank: 15
-      interpretation: Season efficiency still includes the stronger opening stretch. Brissett threw for 340 yards against
-        Los Angeles.
+      reviewed_value: 0.02
+      reviewed_rank: 13
+      interpretation: The Ravens posted 0.04 EPA per play against Houston. This card shows the full season rate.
     offensive_success_rate:
       status: Average
-      reviewed_value: 44.3
-      reviewed_rank: 12
-      interpretation: The season rate covers the eligible run and pass plays through the Chargers game.
+      reviewed_value: 45.3
+      reviewed_rank: 11
+      interpretation: The Ravens succeeded on 40.0% of qualifying plays against Houston, below their season rate.
     explosive_play_rate:
       status: Good
-      reviewed_value: 9.4
-      reviewed_rank: 16
-      interpretation: The season explosive rate covers runs of at least 10 yards and passes of at least 20.
+      reviewed_value: 10.2
+      reviewed_rank: 7
+      interpretation: The Ravens rank in the top quarter of the league on runs of at least 10 yards and passes of at least 20.
     red_zone_td_rate:
       status: Average
-      reviewed_value: 60.0
-      reviewed_rank: 15
-      interpretation: The Ravens have scored touchdowns on 60.0% of qualifying red-zone drives.
+      reviewed_value: 56.8
+      reviewed_rank: 18
+      interpretation: The Ravens have scored touchdowns on 56.8% of qualifying red-zone drives.
     defensive_epa_per_play:
       status: Average
-      reviewed_value: 0.02
-      reviewed_rank: 19
-      interpretation: Herbert threw for 129 yards, but the Chargers added 160 rushing yards.
+      reviewed_value: 0.03
+      reviewed_rank: 17
+      interpretation: Houston averaged 0.03 EPA per play despite taking eight sacks.
     defensive_success_rate:
       status: Concern
-      reviewed_value: 44.0
-      reviewed_rank: 19
-      interpretation: The season rate includes the Chargers game and the latest league comparison.
+      reviewed_value: 45.0
+      reviewed_rank: 20
+      interpretation: Houston converted five of nine third downs that required at least eight yards.
     explosive_play_rate_allowed:
       status: Good
-      reviewed_value: 8.5
-      reviewed_rank: 10
-      interpretation: The Chargers’ longest run was Herbert’s 22-yard touchdown.
+      reviewed_value: 8.6
+      reviewed_rank: 11
+      interpretation: This season rate counts opposing runs of at least 10 yards and passes of at least 20.
     opponent_red_zone_td_rate:
       status: Concern
-      reviewed_value: 64.7
-      reviewed_rank: 20
-      interpretation: Opponents have scored touchdowns on 64.7% of qualifying red-zone drives.
+      reviewed_value: 60.5
+      reviewed_rank: 19
+      interpretation: Opponents have scored touchdowns on 60.5% of qualifying red-zone drives.
   overviews:
     offense:
       status: Problem
-      assessment: Brissett completed 33 of 49 passes for 340 yards. Andrews caught eight passes for 82 yards, while the
-        run game produced only 16 yards.
-      trend_summary: Carolina’s third-down and red-zone defense offers a route to sustained drives.
+      assessment: The Ravens scored 23 points in Houston and protected Jacoby Brissett without allowing a sack.
+      trend_summary: Tampa Bay ranks seventh in defensive EPA per play. Antoine Winfield Jr.'s absence changes its safety rotation.
       metric_ids:
       - offensive_epa_per_play
       - explosive_play_rate
       - red_zone_td_rate
       links:
-      - label: Five takeaways from the Chargers loss
-        url: /ravens/first-and-five-chargers-week-ten-2026/
+      - label: Five takeaways from the Texans loss
+        url: /ravens/first-and-five-texans-week-twelve-2026/
     defense:
       status: Concern
-      assessment: Green recorded two sacks, but the Chargers ran for 160 yards and the Ravens forced no turnovers.
-      trend_summary: Hubbard and Carolina’s heavy formations test a front without Madubuike.
+      assessment: Eight sacks in Houston came alongside five conversions on third down with at least eight yards to go.
+      trend_summary: Tampa Bay averages an NFL-best 154.6 rushing yards per game. Madubuike is cleared to return.
       metric_ids:
       - defensive_epa_per_play
       - defensive_success_rate
       - explosive_play_rate_allowed
       links:
-      - label: Read the Panthers preview
-        url: /ravens/ravens-panthers-week-eleven-preview-2026/
+      - label: Ravens–Buccaneers game preview
+        url: https://www.baltimoreravens.com/news/ravens-buccaneers-game-preview-week-14-baker-mayfield-jacoby-brissett-return-after-bye-2026
   units:
   - name: Quarterback
     assessment: Solid
@@ -313,34 +310,33 @@ editorial:
     link: "/ravens/first-and-five-panthers-week-eleven-2026/"
   weekly_changes:
   - direction: down
-    title: Fifth straight defeat
-    text: The Chargers won 23-20. The Ravens are 4-6, 17th in Efficiency and 18th in the published Week 10 Power Index.
+    title: Seventh straight loss
+    text: Houston won 26-23 in overtime, dropping the Ravens to 4-8 ahead of their bye.
   - direction: up
-    title: Brissett and Andrews connect
-    text: Brissett threw for 340 yards in his debut. Andrews caught all eight targets for 82 yards.
+    title: Eight sacks against Houston
+    text: The pass rush got to C.J. Stroud eight times. The Ravens allowed no sacks.
+  - direction: up
+    title: Madubuike and Hawkins cleared
+    text: Both finished the week with full practices and carry no game designation.
   - direction: down
-    title: Three defensive starters unavailable
-    text: Madubuike and Hawkins are out against Carolina. Humphrey is deactivated for one game.
-  - direction: up
-    title: Ioane and Simpson cleared
-    text: Both guards have no game designation. Adam Randall is active and also cleared.
+    title: Hendrickson out against Tampa Bay
+    text: The elbow injury shifts more work to Green, Young and Burke.
   championship_check:
   - category: Quarterback play
-    status: Trending Right
-    explanation: Brissett’s 340-yard debut restored intermediate passing options.
+    status: Unclear
+    explanation: Brissett starts against Tampa Bay. Jackson and Huntley remain on injured reserve.
   - category: Pass protection
-    status: Concern
-    explanation: The Chargers recorded two sacks. Consistent blocking remains a major issue.
+    status: Trending Right
+    explanation: Houston recorded zero sacks. Ioane is questionable for Tampa Bay.
   - category: Explosive offense
-    status: Concern
-    explanation: The Ravens ran for just 16 yards. Carolina limits explosive passes.
+    status: Unclear
+    explanation: The Ravens rank seventh in explosive play rate. Tampa Bay allows explosive plays at the sixth-lowest rate.
   - category: Four-man pass rush
     status: Unclear
-    explanation: Green supplied both Ravens sacks against Los Angeles. The front needs consistent production around him.
+    explanation: The Ravens recorded eight sacks in Houston. Hendrickson is out for Week 14.
   - category: Health
     status: Concern
-    explanation: Madubuike and Hawkins are out. Jackson, Huntley and Loop remain on injured reserve. Humphrey is unavailable
-      for a non-injury reason.
+    explanation: Madubuike and Hawkins are cleared, Hendrickson is out and Bateman is doubtful.
 
 preseason_form:
   sequence: ["W", "W", "W"]
@@ -391,80 +387,52 @@ preseason_last_game:
   source_url: "https://www.baltimoreravens.com/news/ravens-dominate-commanders-2026-nfl-preseason-undefeated"
 
 matchup_focus:
-  team: CAR
-  label: Panthers matchup lens · Week 11
+  team: TB
+  label: Buccaneers matchup lens · Week 14
   items:
-  - title: Test the improved run front
-    text: Carolina allows 124 rushing yards per game on the season, but only 65.5 over Todd Wash’s first two games.
-    source_url: /ravens/ravens-panthers-week-eleven-preview-2026/
-  - title: Work the intermediate windows
-    text: Carolina ranks 31st on third down and in red-zone touchdown defense in the preview’s season sample.
-    source_url: /ravens/ravens-panthers-week-eleven-preview-2026/
-  - title: Three defensive starters unavailable
-    text: Madubuike and Hawkins are out; Humphrey is deactivated. Ioane and Simpson are cleared.
-    source_url: https://www.baltimoreravens.com/news/injury-report-ravens-panthers-nnamdi-madubuike-jaylinn-hawkins-practice-week-11
-  - title: Read the Week 11 preview
-    text: Blocking, coaching adjustments, young players and the leadership needed for 2027.
-    source_url: /ravens/ravens-panthers-week-eleven-preview-2026/
+  - title: Limit Bucky Irving on early downs
+    text: Tampa Bay leads the league at 154.6 rushing yards per game. Madubuike returns to the interior after missing two games.
+    source_url: https://www.baltimoreravens.com/news/ravens-buccaneers-game-preview-week-14-baker-mayfield-jacoby-brissett-return-after-bye-2026
+  - title: Find passing windows without Winfield
+    text: Tampa Bay ranks sixth in limiting explosive plays. With Winfield out, watch how Brissett works the middle with Mark Andrews and Zay Flowers.
+    source_url: https://www.buccaneers.com/team/injury-report/week/REG-14
+  - title: More work for the young edge rushers
+    text: Hendrickson is out. Green, Young and Burke are in line for more snaps against Baker Mayfield and Tampa Bay's run game.
+    source_url: https://www.baltimoreravens.com/news/transcript-press-conferences-12-11-26
 
 confirmed_quarterback:
-  week: 11
-  opponent: CAR
+  week: 14
+  opponent: TB
   name: Jacoby Brissett
-  source_url: https://www.baltimoreravens.com/news/game-preview-ravens-panthers-week-11-2026-derrick-henry-jacoby-brissett-marlon-humphrey-deactivated
+  source_url: https://www.baltimoreravens.com/news/ravens-buccaneers-game-preview-week-14-baker-mayfield-jacoby-brissett-return-after-bye-2026
 
 opponent_availability:
-  team: CAR
-  label: Panthers availability · November 21 check
-  note: Friday game designations and the current reserve roster. Return-window players still require activation.
-  source_label: Panthers official injury report
-  source_url: https://www.panthers.com/news/week-11-friday-injury-report-two-ruled-out-for-ravens-game-bobby-okereke-isaiah-simmons
+  team: TB
+  label: Buccaneers availability · December 12 check
+  note: Official Week 14 game designations.
+  source_label: Buccaneers official injury report
+  source_url: https://www.buccaneers.com/team/injury-report/week/REG-14
   items:
-  - player: Bobby Okereke
-    position: LB
+  - player: Antoine Winfield Jr.
+    position: S
     status: Out
-    detail: Foot. Missing his third straight game.
-    source_url: https://www.panthers.com/news/week-11-friday-injury-report-two-ruled-out-for-ravens-game-bobby-okereke-isaiah-simmons
-  - player: Isaiah Simmons
-    position: LB
+    detail: Ankle. Missed all three practices.
+    source_url: https://www.buccaneers.com/team/injury-report/week/REG-14
+  - player: Justin Skule
+    position: T
     status: Out
-    detail: Knee. Unavailable against the Ravens.
-    source_url: https://www.panthers.com/news/week-11-friday-injury-report-two-ruled-out-for-ravens-game-bobby-okereke-isaiah-simmons
-  - player: Darren Waller
-    position: TE
+    detail: Calf. Missed Friday's practice.
+    source_url: https://www.buccaneers.com/team/injury-report/week/REG-14
+  - player: Cody Mauch
+    position: G
     status: Questionable
-    detail: Knee. Limited Thursday and Friday.
-    source_url: https://www.panthers.com/news/week-11-friday-injury-report-two-ruled-out-for-ravens-game-bobby-okereke-isaiah-simmons
-  - player: Tommy Tremble
-    position: TE
+    detail: Knee and hamstring. Practiced fully Friday.
+    source_url: https://www.buccaneers.com/team/injury-report/week/REG-14
+  - player: Chris Godwin Jr.
+    position: WR
     status: Questionable
-    detail: Knee. Limited Thursday and Friday.
-    source_url: https://www.panthers.com/news/week-11-friday-injury-report-two-ruled-out-for-ravens-game-bobby-okereke-isaiah-simmons
-  - player: Mike Jackson
-    position: CB
-    status: Questionable / return window
-    detail: Groin. Full practice all week; still requires activation.
-    source_url: https://www.panthers.com/news/week-11-friday-injury-report-two-ruled-out-for-ravens-game-bobby-okereke-isaiah-simmons
-  - player: Jonathon Brooks
-    position: RB
-    status: Questionable / return window
-    detail: Groin. Full practice all week; still requires activation.
-    source_url: https://www.panthers.com/news/week-11-friday-injury-report-two-ruled-out-for-ravens-game-bobby-okereke-isaiah-simmons
-  - player: Brady Christensen
-    position: OL
-    status: Questionable / return window
-    detail: Hamstring. Still in the injured reserve practice window.
-    source_url: https://www.panthers.com/news/week-11-friday-injury-report-two-ruled-out-for-ravens-game-bobby-okereke-isaiah-simmons
-  - player: Jaycee Horn
-    position: CB
-    status: Injured Reserve
-    detail: Remains on the reserve roster.
-    source_url: https://www.panthers.com/team/players-roster/
-  - player: Taylor Moton
-    position: OT
-    status: Injured Reserve
-    detail: Remains on the reserve roster; Monroe Freeling is the listed right tackle.
-    source_url: https://www.panthers.com/team/players-roster/
+    detail: Shoulder. Practiced fully Friday.
+    source_url: https://www.buccaneers.com/team/injury-report/week/REG-14
 
 preseason_games:
   - { week: "Preseason 3", date: "2026-08-28", location: "home", opponent: "Washington Commanders", result: "W", ravens_score: 41, opponent_score: 3, takeaway: "The Ravens closed an unbeaten preseason with their largest margin, while the defense again kept the opponent out of the end zone.", recap_url: "https://www.baltimoreravens.com/news/ravens-dominate-commanders-2026-nfl-preseason-undefeated" }
@@ -472,66 +440,73 @@ preseason_games:
   - { week: "Preseason 1", date: "2026-08-15", location: "home", opponent: "Philadelphia Eagles", result: "W", ravens_score: 24, opponent_score: 7, takeaway: "The Ravens opened with a balanced win and allowed only one touchdown.", recap_url: "https://www.baltimoreravens.com/news/ravens-take-care-of-eagles-preseason-opener-ravens-2026" }
 
 injury_report_context:
-  label: Week 11 at Carolina · November 21 check
-  note: Friday’s official designations and the current reserve roster. Humphrey’s absence is a team decision. Cleared
-    players are omitted.
+  label: Week 14 vs. Tampa Bay · December 12 check
+  note: Friday game designations and the current reserve roster. Nnamdi Madubuike and Jaylinn Hawkins have no game designation.
 
 injuries:
+- player: Trey Hendrickson
+  position: EDGE
+  status: Out
+  injury: Elbow
+  importance: Starter
+  expected_availability: Missed all three practices and is out against Tampa Bay.
+  impact: Mike Green, Zion Young and Ethan Burke take on more work on the edge.
+  source_label: Week 14 injury report
+  source_url: https://www.buccaneers.com/team/injury-report/week/REG-14
+- player: Rashod Bateman
+  position: WR
+  status: Doubtful
+  injury: Illness
+  importance: Starter
+  expected_availability: Missed practice all week.
+  impact: Devontez Walker and Ja'Kobi Lane could see more snaps.
+  source_label: Week 14 injury report
+  source_url: https://www.buccaneers.com/team/injury-report/week/REG-14
+- player: Vega Ioane
+  position: G
+  status: Questionable
+  injury: Hand
+  importance: Starter
+  expected_availability: Practiced fully Thursday and missed Friday's practice.
+  impact: Emery Jones Jr. and Ryan Neuzil are options at right guard if Ioane sits.
+  source_label: Week 14 injury report
+  source_url: https://www.buccaneers.com/team/injury-report/week/REG-14
+- player: Tyler Loop
+  position: K
+  status: Questionable
+  injury: Right groin
+  importance: Starter
+  expected_availability: Limited in all three practices. Still on injured reserve and requires activation.
+  impact: Riley Patterson remains the active kicker.
+  source_label: Week 14 injury report
+  source_url: https://www.buccaneers.com/team/injury-report/week/REG-14
+- player: Bilhal Kone
+  position: CB
+  status: Questionable
+  injury: Quadriceps
+  importance: Depth
+  expected_availability: Practiced fully Thursday and Friday. Still in his return window and requires activation.
+  impact: Potential cornerback depth and special teams help once activated.
+  source_label: Week 14 injury report
+  source_url: https://www.buccaneers.com/team/injury-report/week/REG-14
 - player: Lamar Jackson
   position: QB
   status: Injured Reserve
   injury: Fractured and dislocated right thumb
   importance: Critical
-  expected_availability: Placed on injured reserve November 5. Ian Rapoport reported a six-to-nine-week recovery estimate.
-    Return depends on clearance.
-  impact: Brissett starts against Carolina.
-  source_label: Ravens report · Nov. 8
+  expected_availability: Placed on injured reserve November 5. Return depends on medical clearance.
+  impact: Jacoby Brissett starts against Tampa Bay.
+  source_label: Ravens recovery report
   source_url: https://www.baltimoreravens.com/news/lamar-jackson-return-this-season-told-teammates-ravens-just-stay-alive-thumb-injury
 - player: Tyler Huntley
   position: QB
   status: Injured Reserve
   injury: Turf toe
   importance: Critical
-  expected_availability: Placed on injured reserve November 5. The injury is reported to be season-ending.
-  impact: Joe Fagnano and Kedon Slovis are on the active roster behind Brissett.
-  source_label: Official IR announcement · Nov. 5
-  source_url: https://www.baltimoreravens.com/news/lamar-jackson-tyler-huntley-injured-reserve-austin-reed-adisa-isaac-jake-moody
-- player: Marlon Humphrey
-  position: CB
-  status: Out
-  injury: Non-injury / team deactivation
-  importance: Starter
-  expected_availability: Deactivated for one game. Minter expects him back at the facility Monday.
-  impact: Awuzie and Tampa are expected to take on additional cornerback snaps.
-  source_label: Friday game status · Nov. 20
-  source_url: https://www.baltimoreravens.com/news/injury-report-ravens-panthers-nnamdi-madubuike-jaylinn-hawkins-practice-week-11
-- player: Jaylinn Hawkins
-  position: S
-  status: Out
-  injury: Knee
-  importance: Starter
-  expected_availability: Limited Wednesday and Thursday, then missed Friday. Ruled out.
-  impact: The safety rotation remains without its regular starter.
-  source_label: Friday game status · Nov. 20
-  source_url: https://www.baltimoreravens.com/news/injury-report-ravens-panthers-nnamdi-madubuike-jaylinn-hawkins-practice-week-11
-- player: Nnamdi Madubuike
-  position: DL
-  status: Out
-  injury: Hamstring
-  importance: Starter
-  expected_availability: Missed all three practices after leaving the Chargers game.
-  impact: Travis Jones and the remaining front must handle more work against Hubbard.
-  source_label: Friday game status · Nov. 20
-  source_url: https://www.baltimoreravens.com/news/injury-report-ravens-panthers-nnamdi-madubuike-jaylinn-hawkins-practice-week-11
-- player: Tyler Loop
-  position: K
-  status: Injured Reserve
-  injury: Right groin
-  importance: Starter
-  expected_availability: On injured reserve since November 3 and unavailable against Carolina.
-  impact: Riley Patterson made both field goals and extra points against Los Angeles.
-  source_label: Ravens kicker update · Nov. 11
-  source_url: https://www.baltimoreravens.com/news/ravens-sign-kicker-riley-patterson-jake-moody-tyler-loop-2026
+  expected_availability: Remains on injured reserve as of December 12.
+  impact: Joe Fagnano is the other quarterback on the active roster.
+  source_label: Official roster
+  source_url: https://www.baltimoreravens.com/team/players-roster/
 - player: Tavius Robinson
   position: EDGE
   status: Injured Reserve
@@ -539,7 +514,7 @@ injuries:
   importance: Starter
   expected_availability: Remains on the official IR roster.
   impact: Season-ending absence reduces the edge rotation.
-  source_label: Official roster · checked Nov. 21
+  source_label: Official roster · checked Dec. 12
   source_url: https://www.baltimoreravens.com/team/players-roster/
 - player: Durham Smythe
   position: TE
@@ -548,7 +523,7 @@ injuries:
   importance: Rotation
   expected_availability: Remains on the official IR roster.
   impact: Season-ending absence reduces blocking depth.
-  source_label: Official roster · checked Nov. 21
+  source_label: Official roster · checked Dec. 12
   source_url: https://www.baltimoreravens.com/team/players-roster/
 - player: Danny Pinter
   position: C
@@ -557,7 +532,7 @@ injuries:
   importance: Starter
   expected_availability: Remains on the official IR roster.
   impact: Unavailable at center behind Jurgens.
-  source_label: Official roster · checked Nov. 21
+  source_label: Official roster · checked Dec. 12
   source_url: https://www.baltimoreravens.com/team/players-roster/
 - player: Jovaughn Gwyn
   position: C
@@ -566,7 +541,7 @@ injuries:
   importance: Starter
   expected_availability: Remains on the official IR roster.
   impact: Center depth remains reduced.
-  source_label: Official roster · checked Nov. 21
+  source_label: Official roster · checked Dec. 12
   source_url: https://www.baltimoreravens.com/team/players-roster/
 - player: Ethan Pocic
   position: C
@@ -575,16 +550,7 @@ injuries:
   importance: Rotation
   expected_availability: Remains on the official IR roster.
   impact: Unavailable as veteran center depth.
-  source_label: Official roster · checked Nov. 21
-  source_url: https://www.baltimoreravens.com/team/players-roster/
-- player: Bilhal Kone
-  position: CB
-  status: Returning
-  injury: Preseason injury
-  importance: Depth
-  expected_availability: Listed on injured reserve as designated for return. Still requires activation.
-  impact: Potential cornerback depth once activated.
-  source_label: Official roster · checked Nov. 21
+  source_label: Official roster · checked Dec. 12
   source_url: https://www.baltimoreravens.com/team/players-roster/
 - player: Jahquez Robinson
   position: S
@@ -593,7 +559,7 @@ injuries:
   importance: Depth
   expected_availability: Remains on the official IR roster.
   impact: Unavailable as safety depth.
-  source_label: Official roster · checked Nov. 21
+  source_label: Official roster · checked Dec. 12
   source_url: https://www.baltimoreravens.com/team/players-roster/
 - player: Skylar Thompson
   position: QB
@@ -602,7 +568,7 @@ injuries:
   importance: Depth
   expected_availability: Remains on the official IR roster.
   impact: Unavailable as reserve quarterback depth.
-  source_label: Official roster · checked Nov. 21
+  source_label: Official roster · checked Dec. 12
   source_url: https://www.baltimoreravens.com/team/players-roster/
 
 sources:
@@ -632,7 +598,6 @@ methodology_notes:
   - "Filmstudy ranks compare Ravens linemen only. Dual Eights converts each explicitly published adjusted game letter grade to a standard grade-point scale, weights it by that game's scored snaps and rounds the average to the nearest letter grade. Players need at least 20 graded snaps; ungraded appearances do not enter the average. Delayed scoring published inside a later report is assigned to the actual game week and counted once."
 
 related_articles:
-- /ravens/ravens-panthers-week-eleven-preview-2026/
-- /ravens/first-and-five-chargers-week-ten-2026/
-- /ravens/dual-eights-efficiency-index-week-ten-2026/
+- /ravens/first-and-five-texans-week-twelve-2026/
+- /ravens/dual-eights-efficiency-index-week-thirteen-2026/
 - /ravens/midseason-report-card-2026/
