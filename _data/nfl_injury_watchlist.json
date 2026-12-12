@@ -1,14 +1,14 @@
 {
   "season": 2026,
   "week": 14,
-  "as_of": "2026-12-11T07:32:24.051617+00:00",
+  "as_of": "2026-12-12T04:34:31.191083+00:00",
   "source": {
     "file": "injuries.parquet",
     "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.parquet",
-    "fetched_at": "2026-12-11T07:31:54.496480+00:00",
-    "http_last_modified": "Fri, 11 Dec 2026 07:01:06 GMT",
-    "source_sha256": "aa597b2ae4d75719b38cb03430c2ee9bd951f7e864dfc31028c994e159ae428a",
-    "cache_sha256": "aa597b2ae4d75719b38cb03430c2ee9bd951f7e864dfc31028c994e159ae428a"
+    "fetched_at": "2026-12-12T04:34:12.281615+00:00",
+    "http_last_modified": "Fri, 11 Dec 2026 17:01:04 GMT",
+    "source_sha256": "4aa3e5b9771a9c64816ed692c5c1daff08e38f6df75e0fd12c53a3ae228ecf3d",
+    "cache_sha256": "4aa3e5b9771a9c64816ed692c5c1daff08e38f6df75e0fd12c53a3ae228ecf3d"
   },
   "source_max_week": 14,
   "policy": "Only confirmed OUT/IR or two consecutive injury-related DNP daily reports in the game week qualify. Later LP/FP clears the DNP trigger. At least two meaningful players in a group are required. No automatic adjustments; returns remain manual scenarios.",
@@ -210,7 +210,7 @@
       "team": "LA",
       "name": "Los Angeles Rams",
       "coverage": "Latest report present; daily history / IR may be incomplete",
-      "report_players": 7,
+      "report_players": 8,
       "unresolved_participation_ids": 0,
       "cards": 0
     },
