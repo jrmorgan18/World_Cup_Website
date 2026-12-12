@@ -463,6 +463,532 @@
         }
       }
     },
+    "401882767": {
+      "away_score": 0,
+      "away_team": "101",
+      "competition": "laliga",
+      "date": "2026-12-12T15:15Z",
+      "event_id": "401882767",
+      "home_score": 2,
+      "home_team": "102",
+      "stats": {
+        "101": {
+          "accuratePasses": 263.0,
+          "attemptsConcededIbox": 18.0,
+          "ballRecovery": 49.0,
+          "bigChanceCreated": 2.0,
+          "defensiveActions": 37.0,
+          "expectedGoals": 1.467,
+          "expectedGoalsConceded": 1.985,
+          "finalThirdEntries": 33.0,
+          "foulsCommitted": 15.0,
+          "goalsPrevented": 0.53,
+          "interceptions": 8.0,
+          "offsideProvoked": 0.0,
+          "penAreaEntries": 22.0,
+          "possWonAtt3rd": 7.0,
+          "possessionPct": 34.1,
+          "ppda": 11.7,
+          "redCards": 1.0,
+          "saves": 4.0,
+          "shotsOnTarget": 2.0,
+          "totalPasses": 328.0,
+          "totalShots": 13.0,
+          "totalTackles": 25.0,
+          "touchesInOppBox": 15.0,
+          "yellowCards": 2.0
+        },
+        "102": {
+          "accuratePasses": 597.0,
+          "attemptsConcededIbox": 8.0,
+          "ballRecovery": 46.0,
+          "bigChanceCreated": 1.0,
+          "defensiveActions": 28.0,
+          "expectedGoals": 1.985,
+          "expectedGoalsConceded": 1.467,
+          "finalThirdEntries": 61.0,
+          "foulsCommitted": 13.0,
+          "goalsPrevented": 0.783,
+          "interceptions": 4.0,
+          "offsideProvoked": 0.0,
+          "penAreaEntries": 27.0,
+          "possWonAtt3rd": 5.0,
+          "possessionPct": 65.9,
+          "ppda": 8.9,
+          "redCards": 0.0,
+          "saves": 2.0,
+          "shotsOnTarget": 7.0,
+          "totalPasses": 653.0,
+          "totalShots": 23.0,
+          "totalTackles": 12.0,
+          "touchesInOppBox": 40.0,
+          "yellowCards": 2.0
+        }
+      }
+    },
+    "401882770": {
+      "away_score": 6,
+      "away_team": "83",
+      "barcelona_minutes": [
+        {
+          "minutes": 90,
+          "played": true,
+          "player_id": "297362",
+          "starter": true
+        },
+        {
+          "minutes": 58,
+          "played": true,
+          "player_id": "128714",
+          "starter": true
+        },
+        {
+          "minutes": 90,
+          "played": true,
+          "player_id": "368992",
+          "starter": true
+        },
+        {
+          "minutes": 90,
+          "played": true,
+          "player_id": "312015",
+          "starter": true
+        },
+        {
+          "minutes": 90,
+          "played": true,
+          "player_id": "231692",
+          "starter": true
+        },
+        {
+          "minutes": 45,
+          "played": true,
+          "player_id": "231828",
+          "starter": true
+        },
+        {
+          "minutes": 90,
+          "played": true,
+          "player_id": "227765",
+          "starter": true
+        },
+        {
+          "minutes": 57,
+          "played": true,
+          "player_id": "354334",
+          "starter": true
+        },
+        {
+          "minutes": 74,
+          "played": true,
+          "player_id": "231050",
+          "starter": true
+        },
+        {
+          "minutes": 58,
+          "played": true,
+          "player_id": "268782",
+          "starter": true
+        },
+        {
+          "minutes": 90,
+          "played": true,
+          "player_id": "274913",
+          "starter": true
+        },
+        {
+          "minutes": 0,
+          "played": false,
+          "player_id": "131634",
+          "starter": false
+        },
+        {
+          "minutes": 45,
+          "played": true,
+          "player_id": "376423",
+          "starter": false
+        },
+        {
+          "minutes": 0,
+          "played": false,
+          "player_id": "187946",
+          "starter": false
+        },
+        {
+          "minutes": 0,
+          "played": false,
+          "player_id": "403575",
+          "starter": false
+        },
+        {
+          "minutes": 16,
+          "played": true,
+          "player_id": "323702",
+          "starter": false
+        },
+        {
+          "minutes": 32,
+          "played": true,
+          "player_id": "217289",
+          "starter": false
+        },
+        {
+          "minutes": 33,
+          "played": true,
+          "player_id": "176399",
+          "starter": false
+        },
+        {
+          "minutes": 0,
+          "played": false,
+          "player_id": "416496",
+          "starter": false
+        },
+        {
+          "minutes": 0,
+          "played": false,
+          "player_id": "365318",
+          "starter": false
+        },
+        {
+          "minutes": 0,
+          "played": false,
+          "player_id": "94947",
+          "starter": false
+        },
+        {
+          "minutes": 32,
+          "played": true,
+          "player_id": "323703",
+          "starter": false
+        }
+      ],
+      "barcelona_player_stats": {
+        "128714": {
+          "assists": 0,
+          "goals": 0,
+          "goals_conceded": 0,
+          "red_cards": 0,
+          "shots": 0,
+          "shots_on_target": 0,
+          "yellow_cards": 0
+        },
+        "131634": {
+          "assists": 0,
+          "goals": 0,
+          "goals_conceded": 0,
+          "red_cards": 0,
+          "saves": 0,
+          "shots": 0,
+          "shots_on_target": 0,
+          "yellow_cards": 0
+        },
+        "176399": {
+          "assists": 1,
+          "goals": 0,
+          "goals_conceded": 0,
+          "red_cards": 0,
+          "shots": 0,
+          "shots_on_target": 0,
+          "yellow_cards": 0
+        },
+        "187946": {
+          "assists": 0,
+          "goals": 0,
+          "goals_conceded": 0,
+          "red_cards": 0,
+          "saves": 0,
+          "shots": 0,
+          "shots_on_target": 0,
+          "yellow_cards": 0
+        },
+        "217289": {
+          "assists": 0,
+          "goals": 2,
+          "goals_conceded": 0,
+          "red_cards": 0,
+          "shots": 4,
+          "shots_on_target": 2,
+          "yellow_cards": 0
+        },
+        "227765": {
+          "assists": 0,
+          "goals": 0,
+          "goals_conceded": 0,
+          "red_cards": 0,
+          "shots": 5,
+          "shots_on_target": 2,
+          "yellow_cards": 0
+        },
+        "231050": {
+          "assists": 1,
+          "goals": 1,
+          "goals_conceded": 0,
+          "red_cards": 0,
+          "shots": 2,
+          "shots_on_target": 1,
+          "yellow_cards": 0
+        },
+        "231692": {
+          "assists": 0,
+          "goals": 0,
+          "goals_conceded": 0,
+          "red_cards": 0,
+          "shots": 1,
+          "shots_on_target": 1,
+          "yellow_cards": 0
+        },
+        "231828": {
+          "assists": 0,
+          "goals": 0,
+          "goals_conceded": 0,
+          "red_cards": 0,
+          "shots": 0,
+          "shots_on_target": 0,
+          "yellow_cards": 0
+        },
+        "268782": {
+          "assists": 0,
+          "goals": 0,
+          "goals_conceded": 0,
+          "red_cards": 0,
+          "shots": 2,
+          "shots_on_target": 1,
+          "yellow_cards": 0
+        },
+        "274913": {
+          "assists": 1,
+          "goals": 1,
+          "goals_conceded": 0,
+          "red_cards": 0,
+          "shots": 2,
+          "shots_on_target": 2,
+          "yellow_cards": 0
+        },
+        "297362": {
+          "assists": 0,
+          "goals": 0,
+          "goals_conceded": 0,
+          "red_cards": 0,
+          "saves": 2,
+          "shots": 0,
+          "shots_on_target": 0,
+          "yellow_cards": 0
+        },
+        "312015": {
+          "assists": 1,
+          "goals": 0,
+          "goals_conceded": 0,
+          "red_cards": 0,
+          "shots": 0,
+          "shots_on_target": 0,
+          "yellow_cards": 0
+        },
+        "323702": {
+          "assists": 0,
+          "goals": 0,
+          "goals_conceded": 0,
+          "red_cards": 0,
+          "shots": 0,
+          "shots_on_target": 0,
+          "yellow_cards": 0
+        },
+        "323703": {
+          "assists": 1,
+          "goals": 0,
+          "goals_conceded": 0,
+          "red_cards": 0,
+          "shots": 0,
+          "shots_on_target": 0,
+          "yellow_cards": 0
+        },
+        "354334": {
+          "assists": 0,
+          "goals": 2,
+          "goals_conceded": 0,
+          "red_cards": 0,
+          "shots": 5,
+          "shots_on_target": 3,
+          "yellow_cards": 0
+        },
+        "365318": {
+          "assists": 0,
+          "goals": 0,
+          "goals_conceded": 0,
+          "red_cards": 0,
+          "shots": 0,
+          "shots_on_target": 0,
+          "yellow_cards": 0
+        },
+        "368992": {
+          "assists": 0,
+          "goals": 0,
+          "goals_conceded": 0,
+          "red_cards": 0,
+          "shots": 0,
+          "shots_on_target": 0,
+          "yellow_cards": 0
+        },
+        "376423": {
+          "assists": 0,
+          "goals": 0,
+          "goals_conceded": 0,
+          "red_cards": 0,
+          "shots": 0,
+          "shots_on_target": 0,
+          "yellow_cards": 0
+        },
+        "403575": {
+          "assists": 0,
+          "goals": 0,
+          "goals_conceded": 0,
+          "red_cards": 0,
+          "shots": 0,
+          "shots_on_target": 0,
+          "yellow_cards": 0
+        },
+        "416496": {
+          "assists": 0,
+          "goals": 0,
+          "goals_conceded": 0,
+          "red_cards": 0,
+          "shots": 0,
+          "shots_on_target": 0,
+          "yellow_cards": 0
+        },
+        "94947": {
+          "assists": 0,
+          "goals": 0,
+          "goals_conceded": 0,
+          "red_cards": 0,
+          "shots": 0,
+          "shots_on_target": 0,
+          "yellow_cards": 0
+        }
+      },
+      "competition": "laliga",
+      "date": "2026-12-12T17:30Z",
+      "event_id": "401882770",
+      "home_score": 0,
+      "home_team": "99",
+      "stats": {
+        "83": {
+          "accuratePasses": 846.0,
+          "attemptsConcededIbox": 4.0,
+          "ballRecovery": 50.0,
+          "bigChanceCreated": 6.0,
+          "defensiveActions": 26.0,
+          "expectedGoals": 4.413,
+          "expectedGoalsConceded": 1.001,
+          "finalThirdEntries": 63.0,
+          "foulsCommitted": 6.0,
+          "goalsPrevented": 0.415,
+          "interceptions": 9.0,
+          "offsideProvoked": 0.0,
+          "penAreaEntries": 24.0,
+          "possWonAtt3rd": 5.0,
+          "possessionPct": 80.2,
+          "ppda": 6.3,
+          "redCards": 0.0,
+          "saves": 2.0,
+          "shotsOnTarget": 12.0,
+          "totalPasses": 897.0,
+          "totalShots": 21.0,
+          "totalTackles": 15.0,
+          "touchesInOppBox": 41.0,
+          "yellowCards": 0.0
+        },
+        "99": {
+          "accuratePasses": 160.0,
+          "attemptsConcededIbox": 15.0,
+          "ballRecovery": 50.0,
+          "bigChanceCreated": 3.0,
+          "defensiveActions": 35.0,
+          "expectedGoals": 1.001,
+          "expectedGoalsConceded": 4.413,
+          "finalThirdEntries": 26.0,
+          "foulsCommitted": 15.0,
+          "goalsPrevented": -1.824,
+          "interceptions": 9.0,
+          "offsideProvoked": 0.0,
+          "penAreaEntries": 15.0,
+          "possWonAtt3rd": 4.0,
+          "possessionPct": 19.8,
+          "ppda": 18.8,
+          "redCards": 0.0,
+          "saves": 5.0,
+          "shotsOnTarget": 2.0,
+          "totalPasses": 214.0,
+          "totalShots": 7.0,
+          "totalTackles": 26.0,
+          "touchesInOppBox": 14.0,
+          "yellowCards": 4.0
+        }
+      }
+    },
+    "401882771": {
+      "away_score": 3,
+      "away_team": "96",
+      "competition": "laliga",
+      "date": "2026-12-12T13:00Z",
+      "event_id": "401882771",
+      "home_score": 3,
+      "home_team": "1538",
+      "stats": {
+        "1538": {
+          "accuratePasses": 298.0,
+          "attemptsConcededIbox": 7.0,
+          "ballRecovery": 47.0,
+          "bigChanceCreated": 2.0,
+          "defensiveActions": 31.0,
+          "expectedGoals": 2.122,
+          "expectedGoalsConceded": 2.245,
+          "finalThirdEntries": 36.0,
+          "foulsCommitted": 14.0,
+          "goalsPrevented": -0.494,
+          "interceptions": 10.0,
+          "offsideProvoked": 0.0,
+          "penAreaEntries": 23.0,
+          "possWonAtt3rd": 2.0,
+          "possessionPct": 43.1,
+          "ppda": 12.0,
+          "redCards": 0.0,
+          "saves": 1.0,
+          "shotsOnTarget": 5.0,
+          "totalPasses": 377.0,
+          "totalShots": 15.0,
+          "totalTackles": 12.0,
+          "touchesInOppBox": 23.0,
+          "yellowCards": 6.0
+        },
+        "96": {
+          "accuratePasses": 401.0,
+          "attemptsConcededIbox": 8.0,
+          "ballRecovery": 54.0,
+          "bigChanceCreated": 1.0,
+          "defensiveActions": 36.0,
+          "expectedGoals": 2.245,
+          "expectedGoalsConceded": 2.122,
+          "finalThirdEntries": 70.0,
+          "foulsCommitted": 20.0,
+          "goalsPrevented": -0.711,
+          "interceptions": 17.0,
+          "offsideProvoked": 0.0,
+          "penAreaEntries": 24.0,
+          "possWonAtt3rd": 2.0,
+          "possessionPct": 56.9,
+          "ppda": 8.8,
+          "redCards": 1.0,
+          "saves": 2.0,
+          "shotsOnTarget": 4.0,
+          "totalPasses": 494.0,
+          "totalShots": 9.0,
+          "totalTackles": 8.0,
+          "touchesInOppBox": 18.0,
+          "yellowCards": 2.0
+        }
+      }
+    },
     "401882773": {
       "away_score": 0,
       "away_team": "243",
@@ -523,6 +1049,69 @@
           "totalTackles": 23.0,
           "touchesInOppBox": 31.0,
           "yellowCards": 2.0
+        }
+      }
+    },
+    "401882775": {
+      "away_score": 1,
+      "away_team": "87",
+      "competition": "laliga",
+      "date": "2026-12-12T20:00Z",
+      "event_id": "401882775",
+      "home_score": 1,
+      "home_team": "244",
+      "stats": {
+        "244": {
+          "accuratePasses": 588.0,
+          "attemptsConcededIbox": 6.0,
+          "ballRecovery": 64.0,
+          "bigChanceCreated": 6.0,
+          "defensiveActions": 45.0,
+          "expectedGoals": 2.867,
+          "expectedGoalsConceded": 1.431,
+          "finalThirdEntries": 76.0,
+          "foulsCommitted": 6.0,
+          "goalsPrevented": 0.65,
+          "interceptions": 12.0,
+          "offsideProvoked": 0.0,
+          "penAreaEntries": 48.0,
+          "possWonAtt3rd": 9.0,
+          "possessionPct": 59.5,
+          "ppda": 8.6,
+          "redCards": 0.0,
+          "saves": 3.0,
+          "shotsOnTarget": 6.0,
+          "totalPasses": 659.0,
+          "totalShots": 23.0,
+          "totalTackles": 26.0,
+          "touchesInOppBox": 53.0,
+          "yellowCards": 0.0
+        },
+        "87": {
+          "accuratePasses": 384.0,
+          "attemptsConcededIbox": 19.0,
+          "ballRecovery": 57.0,
+          "bigChanceCreated": 3.0,
+          "defensiveActions": 11.0,
+          "expectedGoals": 1.431,
+          "expectedGoalsConceded": 2.867,
+          "finalThirdEntries": 44.0,
+          "foulsCommitted": 5.0,
+          "goalsPrevented": 0.271,
+          "interceptions": 8.0,
+          "offsideProvoked": 0.0,
+          "penAreaEntries": 9.0,
+          "possWonAtt3rd": 3.0,
+          "possessionPct": 40.5,
+          "ppda": 29.5,
+          "redCards": 0.0,
+          "saves": 5.0,
+          "shotsOnTarget": 4.0,
+          "totalPasses": 470.0,
+          "totalShots": 8.0,
+          "totalTackles": 21.0,
+          "touchesInOppBox": 12.0,
+          "yellowCards": 1.0
         }
       }
     },
