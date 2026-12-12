@@ -10,7 +10,7 @@ meta:
   update_context: Texans results · Week 13 bye · Buccaneers availability
   data_status: week-14-in-progress
   data_notice: Team stats cover 12 Ravens games and available Week 14 league results. Outside analytics retain
-    their source reporting periods. Editorial unit grades cover the first 11 games.
+    their source reporting periods. Editorial unit grades cover all 12 games through Houston.
 
 metric_definitions:
   - id: "overall_efficiency"
@@ -224,90 +224,105 @@ editorial:
   units:
   - name: Quarterback
     assessment: Solid
-    trend: down
+    trend: up
     season_grade: B-
-    season_grade_points: 2.7278
-    last_game_grade: B-
-    explanation: 'Week 11: Brissett threw for 276 yards, with 222 before halftime, but
-      his late interception ended the final possession.'
-    link: "/ravens/first-and-five-panthers-week-eleven-2026/"
+    season_grade_points: 2.7505
+    last_game_grade: B
+    explanation: >-
+      Week 12: Brissett threw for 251 yards and a touchdown without a turnover. He completed 13 of 27 passes, and
+      the offense converted just two of 12 third downs.
+    link: "/ravens/first-and-five-texans-week-twelve-2026/"
   - name: Running backs
     assessment: Solid
     trend: up
     season_grade: B-
-    season_grade_points: 2.5137
-    last_game_grade: C
-    explanation: 'Week 11: Good numbers but two costly fumbles.'
-    link: "/ravens/first-and-five-panthers-week-eleven-2026/"
+    season_grade_points: 2.5817
+    last_game_grade: B+
+    explanation: >-
+      Week 12: Henry ran for 83 yards on 20 carries. Hill added 65 yards from scrimmage and a rushing touchdown,
+      and neither back lost the ball.
+    link: "/ravens/first-and-five-texans-week-twelve-2026/"
   - name: Wide receivers
     assessment: Solid
     trend: up
     season_grade: B
-    season_grade_points: 3.0619
-    last_game_grade: B+
-    explanation: 'Week 11: Bateman caught a 52-yard touchdown as the passing game generated
-      first-half explosives.'
-    link: "/ravens/first-and-five-panthers-week-eleven-2026/"
+    season_grade_points: 3.1126
+    last_game_grade: A-
+    explanation: >-
+      Week 12: Flowers caught five passes for 110 yards, including a 75-yard touchdown. Walker added a 57-yard catch.
+      Those two supplied all 167 yards from the wide receivers.
+    link: "/ravens/first-and-five-texans-week-twelve-2026/"
   - name: Tight ends
     assessment: Mixed
-    trend: down
+    trend: up
     season_grade: C+
-    season_grade_points: 2.242
-    last_game_grade: C+
-    explanation: 'Week 11: Editorial grade: C+ against Carolina.'
-    link: "/ravens/first-and-five-panthers-week-eleven-2026/"
+    season_grade_points: 2.3327
+    last_game_grade: B+
+    explanation: >-
+      Week 12: Hibner led the group in snaps, caught two passes for 37 yards and contributed as a run blocker. Andrews
+      added two catches for 20 yards and helped in protection.
+    link: >-
+      https://www.baltimoreravens.com/news/grades-snap-counts-ravens-texans-week-12-ethan-burke-zion-young-mike-green-matthew-hibner-marlon-humphrey
   - name: Offensive line
     assessment: Mixed
-    trend: up
+    trend: down
     season_grade: C
-    season_grade_points: 1.8485
-    last_game_grade: B
-    explanation: 'Week 11: Run blocking improved against Carolina, though protection
-      broke down on the final possession.'
-    link: "/ravens/first-and-five-panthers-week-eleven-2026/"
+    season_grade_points: 1.8886
+    last_game_grade: C+
+    explanation: >-
+      Week 12: Jurgens and Edoga played well and the Ravens allowed no sacks. Filmstudy still charged the line with
+      nine pressures on 27 dropbacks.
+    link: https://www.filmstudybaltimore.com/offensiveline-notes-2026-w12/
   - name: Defensive line
     assessment: Solid
     trend: up
     season_grade: B
-    season_grade_points: 3.0898
-    last_game_grade: C+
-    explanation: 'Week 11: Editorial grade: C+ against Carolina.'
-    link: "/ravens/first-and-five-panthers-week-eleven-2026/"
+    season_grade_points: 3.1382
+    last_game_grade: A-
+    explanation: >-
+      Week 12: Travis Jones recorded a sack and Calais Campbell helped collapse the pocket. With Madubuike out,
+      the front helped limit Houston’s backs to 48 yards on 20 carries.
+    link: https://www.filmstudybaltimore.com/defensive-notes-week-12-2026/
   - name: Edge rushers
-    assessment: Mixed
-    trend: stable
-    season_grade: C+
-    season_grade_points: 2.4535
-    last_game_grade: C+
-    explanation: 'Week 11: Green recorded his second straight two-sack game. The overall
-      edge group receives C+.'
-    link: "/ravens/first-and-five-panthers-week-eleven-2026/"
+    assessment: Solid
+    trend: up
+    season_grade: B-
+    season_grade_points: 2.6099
+    last_game_grade: A+
+    explanation: >-
+      Week 12: Green and Burke each had 2.5 sacks. Hendrickson added one and Young shared another, giving the edge
+      group 6.5 of the Ravens’ eight sacks.
+    link: "/ravens/first-and-five-texans-week-twelve-2026/"
   - name: Linebackers
     assessment: Mixed
     trend: up
     season_grade: C+
-    season_grade_points: 2.4542
-    last_game_grade: C-
-    explanation: 'Week 11: Editorial grade: C- against Carolina.'
-    link: "/ravens/first-and-five-panthers-week-eleven-2026/"
+    season_grade_points: 2.4164
+    last_game_grade: C
+    explanation: >-
+      Week 12: Roquan Smith shared an overtime sack and the run defense held up. Pass coverage was uneven, including
+      a 17-yard gain by Woody Marks on third-and-10.
+    link: https://www.filmstudybaltimore.com/defensive-notes-week-12-2026/
   - name: Secondary
     assessment: Mixed
     trend: down
-    season_grade: C+
-    season_grade_points: 2.1828
-    last_game_grade: D+
-    explanation: 'Week 11: Tampa made an end-zone interception, but the overall defensive
-      backs grade is D+.'
-    link: "/ravens/first-and-five-panthers-week-eleven-2026/"
+    season_grade: C
+    season_grade_points: 2.0842
+    last_game_grade: D
+    explanation: >-
+      Week 12: Stroud threw for 346 yards and two touchdowns. Houston repeatedly converted third-and-long, including
+      Nico Collins’ 31-yard gain in overtime.
+    link: "/ravens/first-and-five-texans-week-twelve-2026/"
   - name: Specialists
-    assessment: Solid
-    trend: stable
-    season_grade: B-
-    season_grade_points: 2.545
-    last_game_grade: C-
-    explanation: 'Week 11: Walker returned a kickoff 86 yards for a touchdown, but return-game
-      mistakes hurt the overall grade.'
-    link: "/ravens/first-and-five-panthers-week-eleven-2026/"
+    assessment: Mixed
+    trend: down
+    season_grade: C+
+    season_grade_points: 2.4437
+    last_game_grade: D+
+    explanation: >-
+      Week 12: Patterson made three field goals and Walker downed a punt at the 1. A muffed kickoff cost field position,
+      and Houston blocked the potential winning 41-yard kick.
+    link: "/ravens/first-and-five-texans-week-twelve-2026/"
   weekly_changes:
   - direction: down
     title: Seventh straight loss
@@ -346,12 +361,13 @@ preseason_form:
   points_against: 13
 
 unit_grade_context:
-  season_label: Season through Week 11
-  last_game_label: Week 11 vs. Panthers
+  season_label: Season through Week 12
+  last_game_label: Week 12 at Texans
   analytics_as_of: Each league-wide metric carries its latest published week
-  graded_games: 11
-  rollup_method: Equal game weight. Ten parts existing Week 10 season points plus one
-    part Week 11 editorial grade, rounded to the nearest letter band.
+  graded_games: 12
+  rollup_method: >-
+    Equal game weight. Eleven parts existing Week 11 season points plus one part Week 12 editorial grade, rounded
+    to the nearest letter band.
   grade_points:
     A+: 4.33
     A: 4.0
