@@ -7,6 +7,7 @@ from pathlib import Path
 from unittest.mock import patch
 import pandas as pd
 import update_nfl_dashboard as dashboard
+from update_ravens_dashboard import team_turnovers
 from update_nfl_dashboard import (add_forecasts, completed_cutoff, archived_before_game,
     actual_starter_adjustment, reconcile_completed_qbs, model_for_rating,
     model_for_forecast, publication_is_frozen, preserve_previous_published_ranks,
@@ -14,6 +15,35 @@ from update_nfl_dashboard import (add_forecasts, completed_cutoff, archived_befo
 
 
 class NFLDashboardTests(unittest.TestCase):
+    def test_current_pbp_credits_lost_fumbles_to_the_actual_team(self):
+        with tempfile.TemporaryDirectory() as directory:
+            cache = Path(directory)
+            (cache / 'refinement').mkdir()
+            core_path = cache / 'pbp-2026.parquet'
+            extra_path = cache / 'refinement' / 'pbp-extra-2026.parquet'
+            plays = pd.DataFrame({
+                'game_id': ['punt-game', 'run-game'],
+                'play_id': [42, 42],
+                'play_type': ['punt', 'run'],
+                'posteam': ['BUF', 'SEA'],
+                'defteam': ['BAL', 'SF'],
+                'play_deleted': [0, 0],
+                'two_point_attempt': [0, 0],
+                'interception': [0, 0],
+                'fumble_lost': [1, 1],
+            })
+            plays.to_parquet(core_path, index=False)
+            pd.DataFrame({
+                'game_id': ['run-game', 'punt-game'],
+                'play_id': [42, 42],
+                'fumbled_1_team': ['SEA', 'BAL'],
+            }).to_parquet(extra_path, index=False)
+
+            loaded = dashboard.load_current_pbp(cache, 2026)
+            giveaways, takeaways = team_turnovers(loaded)
+            self.assertEqual(giveaways.to_dict(), {'BAL': 1, 'SEA': 1})
+            self.assertEqual(takeaways.to_dict(), {'BUF': 1, 'SF': 1})
+
     def production_config(self):
         return json.loads((Path(__file__).parent/'nfl_model_config.json').read_text())
 

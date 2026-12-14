@@ -284,6 +284,20 @@ def preserve_previous_published_ranks(teams, previous, season, rating_week):
         team['weekly_rank_change'] = ranks[team['abbr']] - team['rank']
 
 
+def load_current_pbp(cache, season):
+    plays = pd.read_parquet(cache / f'pbp-{season}.parquet')
+    if 'fumbled_1_team' in plays:
+        return plays
+
+    # The core projection omits the fumbler's team needed for return-play turnovers.
+    play_key = ['game_id', 'play_id']
+    fumble_teams = pd.read_parquet(
+        cache / 'refinement' / f'pbp-extra-{season}.parquet',
+        columns=play_key + ['fumbled_1_team'],
+    )
+    return plays.merge(fumble_teams, on=play_key, how='left', validate='one_to_one')
+
+
 def build(cache, season, requested, audit=False, allow_partial=False):
     model_config = json.loads((ROOT/'scripts/nfl_model_config.json').read_text())
     schedule = pd.read_csv(cache/'games.csv')
@@ -303,7 +317,7 @@ def build(cache, season, requested, audit=False, allow_partial=False):
         return
     config = model_for_rating(model_config, season, cutoff)
     seed = json.loads((ROOT/'scripts/nfl_model_seed.json').read_text())
-    current_pbp=pd.read_parquet(cache/f'pbp-{season}.parquet')
+    current_pbp = load_current_pbp(cache, season)
     missing=set(completed.game_id)-set(current_pbp.game_id)
     if missing:raise ValueError('Missing play-by-play for completed games: '+', '.join(sorted(missing)))
     builder = RefinedBuilder(cache,season,cutoff)
