@@ -1,4 +1,320 @@
 reports:
+  - id: "2026-12-13"
+    group: "prospects"
+    group_label: "Prospects"
+    published: "December 14, 2026"
+    window: "December 7-13, 2026"
+    week_ending: "December 13, 2026"
+    source_note: "The window is Monday December 7 through Sunday December 13, America/New_York, not the Monday-UTC trigger date. The current pool was reread: all 24 prospects and Julian Hall's configured Julian Zakrzewski research alias were searched and reconciled. Official club/federation/league records lead, with original local reporting prioritized over secondary match statistics. Context and recaps state verified facts or clearly attributed reporting; development reads and arrows are interpretation. December 13 USA-Jamaica was a senior friendly, not a competitive international, and its weakened squads temper the assessments. Completed final records replace stale live snippets: Sullivan played 82 minutes, Pierre 78 and Ellis 77; Sullivan's second goal followed a saved penalty, not a converted penalty. The official report's second-half minute 46 represents a halftime substitution: Mehmeti played 45 minutes. Utrecht lists Paredes entering at 70 while ESPN and other event feeds list 71; about 20 minutes and around the 70-minute mark preserve that discrepancy without false precision. Albert entered at 90 plus stoppage time, so no artificial zero-minute total is published. Dortmund's U19 and U23 reports were also checked; no additional Albert appearance was established. Palace U21's December 14 fixture and Lyngby's Monday December 14 cup return leg are outside the window. Availability is updated from actual appearances: Aaronson returned for the USA and is no longer marked injured; Paredes played again. Older injury/roster sources are explicitly dated background, not fresh medical updates or new transfers. Unsupported statistics are omitted; there are no public missing-minutes audit notes. Issues to Monitor excludes players whose club seasons are over. No official club change was confirmed."
+    summary:
+      biggest_risers: "Cavan Sullivan's two goals and Julian Hall's goal and assist led the USA past Jamaica. Peyton Miller scored a superb diving header to help New England reach MLS Cup, and Luca Bombino supplied Stoke's winner. Niko Tsakiris and Beau Leroux earned their first senior caps, while Paxten Aaronson returned to the field and Kevin Paredes took another step in his comeback."
+      issues_to_monitor: "Caleb Wiley and Zavier Gozo still need a more regular route onto the field. Cole Campbell's ankle injury kept him out again, and Rokas Pukstas remains sidelined as he recovers from hamstring surgery."
+      best_story: "The young Americans kept making their case, from Sullivan and Hall combining for the national team to Miller delivering in a conference final. Next week brings Miller's MLS Cup against Vancouver and Lyngby's cup return leg. No match action this week for Wiley, Gozo, Brady, Pukstas, Kochen, Sanchez, Westfield, Campbell, Hopkins or Ferree; those situations range from unused places and injuries to scheduled breaks and the offseason."
+    players:
+      - profile: "caleb-wiley"
+        name: "Caleb Wiley"
+        club: "Preston North End"
+        trend: "↓"
+        direction: "falling"
+        direction_label: "Another week without playing time"
+        context: "0 appearances, 0 starts, 0 minutes; left back/wingback, Championship"
+        recap: "Wiley was an unused substitute in Preston's 1-0 home loss to Portsmouth on December 9 and was outside the squad for the 3-1 defeat to Middlesbrough on December 12. The Lancashire Evening Post's confirmed team sheets support both selections."
+        development_read: "The concern is the continuing lack of football, not simply Preston's results. He needs a route back into the side; Saturday's omission alone does not establish a new injury."
+        sources:
+          - { label: "Confirmed Portsmouth squad (local Lancashire Evening Post)", url: "https://www.lep.co.uk/sport/football/preston-north-end/preston-portsmouth-team-news-latest-9496762" }
+          - { label: "Confirmed Middlesbrough squad (local Lancashire Evening Post)", url: "https://www.lep.co.uk/sport/football/preston-north-end/preston-north-end-v-middlesbrough-team-news-9501959" }
+          - { label: "Completed Portsmouth match record (secondary ESPN)", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/summary?event=401880102" }
+      - profile: "damion-downs"
+        name: "Damion Downs"
+        club: "St. Louis CITY SC"
+        trend: "→"
+        direction: "steady"
+        direction_label: "Another playoff substitute appearance"
+        context: "1 appearance, 0 starts, 19 minutes; striker, MLS playoffs; 0 goals, 0 assists"
+        recap: "Downs replaced Simon Becher in the 71st minute of St. Louis' 2-0 conference-final loss at Vancouver on December 12, with both goals already conceded. He did not register a shot. CITY's season is over."
+        development_read: "Three consecutive playoff appearances off the bench kept him involved, but this cameo did not change his position in the attack. Earning a starting role is the next step; a team defeat is not, by itself, a negative individual performance."
+        sources:
+          - { label: "Final result and substitutions (official St. Louis)", url: "https://www.stlcitysc.com/news/match-report-st-louis-city-sc-falls-in-western-conference-final-to-vancouver-whitecaps-fc-at-bc-place" }
+          - { label: "Completed appearance and shot record (secondary ESPN)", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/usa.1/summary?event=401938810" }
+      - profile: "zavier-gozo"
+        name: "Zavier Gozo"
+        club: "Crystal Palace"
+        trend: "↓"
+        direction: "falling"
+        direction_label: "Still waiting for first-team minutes"
+        context: "0 appearances, 0 starts, 0 minutes; winger/forward, Premier League and Europa League"
+        recap: "Gozo was absent from Palace's squads for the 2-2 draw at Jagiellonia on December 10 and the 2-1 win over Manchester United on December 13. Palace's next listed U21 fixture is against Burnley on Monday, December 14, outside this report's window."
+        development_read: "The lack of a regular match role is the concern. He needs consistent football at an appropriate level, whether with the first team or U21s; there is no new on-field performance to grade this week."
+        sources:
+          - { label: "Jagiellonia matchday squad (official Palace)", url: "https://www.cpfc.co.uk/news/match-reports/report-highlights-palace-jagiellonia-europa-league-december-2026/" }
+          - { label: "Manchester United matchday squad (official Palace)", url: "https://www.cpfc.co.uk/news/match-reports/report-highlights-crystal-palace-manchester-united-december-2026/" }
+          - { label: "Next U21 fixture: December 14 (official Palace)", url: "https://www.cpfc.co.uk/match/2679154/under-21/premier-league-2-division-1/2026-27/crystal-palace-u21-vs-burnley-u21-2026-12-14/" }
+      - profile: "julian-hall"
+        name: "Julian Hall"
+        club: "New York Red Bulls"
+        trend: "↑"
+        direction: "rising"
+        direction_label: "Goal and assist to finish the international year"
+        context: "1 appearance, 1 start, 61 minutes; striker, senior international friendly; 1 goal, 1 assist"
+        recap: "Hall threaded Sullivan through for the opener and punished a defensive mix-up for the second goal in the USA's 4-0 win over Jamaica on December 13. He also created another dangerous Sullivan chance with a backheel. The completed secondary record lists five shots, three on target. He finished his first senior international year with six goals and two assists."
+        development_read: "His running, combination play and finishing gave the attack a clear focal point. This was a weakened Jamaica side in an out-of-window friendly, but the quality of his link-up with Sullivan was still a meaningful positive."
+        sources:
+          - { label: "Goals, combination play and final lineup (official U.S. Soccer)", url: "https://www.ussoccer.com/stories/2026/12/usmnt-vs-jamaica-match-recap-highlights-fort-lauderdale-florida" }
+          - { label: "Completed individual match statistics (secondary ESPN)", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.friendly/summary?event=401930977" }
+      - profile: "justin-ellis"
+        name: "Justin Ellis"
+        club: "Orlando City"
+        trend: "↑"
+        direction: "rising"
+        direction_label: "Creative work alongside the goalscorers"
+        context: "1 appearance, 1 start, 77 minutes; left-sided forward, senior international friendly; 0 goals, 0 assists"
+        recap: "Ellis started the 4-0 win over Jamaica. His first-half dribble past Kyle Duncan and through ball set up a close-range Hall shot that Waite saved. ESPN's completed commentary also records his headed setup for Corcoran's saved effort and a later shot narrowly off target."
+        development_read: "The positive was his ability to create for others even without a goal or assist. A substantial senior start and those combinations strengthen his case, while the opposition and friendly setting keep the week in perspective."
+        sources:
+          - { label: "Ellis' chance creation and final lineup (official U.S. Soccer)", url: "https://www.ussoccer.com/stories/2026/12/usmnt-vs-jamaica-match-recap-highlights-fort-lauderdale-florida" }
+          - { label: "Individual attempts and chance-creating passes (secondary ESPN)", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.friendly/summary?event=401930977" }
+      - profile: "adri-mehmeti"
+        name: "Adri Mehmeti"
+        club: "New York Red Bulls"
+        trend: "→"
+        direction: "steady"
+        direction_label: "A full second half in the senior midfield"
+        context: "1 appearance, 0 starts, 45 minutes; central midfielder, senior international friendly; 0 goals, 0 assists"
+        recap: "Mehmeti replaced Matthew Corcoran at halftime in the USA's 4-0 win over Jamaica and played the entire second half. His late shot from outside the box went over following a Tsakiris pass from a corner sequence."
+        development_read: "Another extended senior-team opportunity is encouraging, but this was not a decisive attacking performance or a demanding enough midfield test to justify a larger change. The week reinforces his involvement rather than changing his outlook."
+        sources:
+          - { label: "Halftime change and completed lineup (official U.S. Soccer)", url: "https://www.ussoccer.com/stories/2026/12/usmnt-vs-jamaica-match-recap-highlights-fort-lauderdale-florida" }
+          - { label: "Late shooting sequence (secondary ESPN)", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.friendly/summary?event=401930977" }
+      - profile: "neil-pierre"
+        name: "Neil Pierre"
+        club: "Philadelphia Union"
+        trend: "↑"
+        direction: "rising"
+        direction_label: "A senior start and useful defensive work"
+        context: "1 appearance, 1 start, 78 minutes; center back, senior international friendly; no goals conceded while on the field"
+        recap: "Pierre started against Jamaica and was replaced by Stuart Hawkins in the 78th minute of the 4-0 win. U.S. Soccer highlighted his headed clearances from two Jamaica corners just before halftime. The completed commentary also records his pass for a Sullivan shot in the second half."
+        development_read: "The start and composed defensive contributions are positives for a young center back. Jamaica offered a limited test, so this supports his progress without proving how he would handle sustained pressure from stronger opposition."
+        sources:
+          - { label: "Defensive moments and final lineup (official U.S. Soccer)", url: "https://www.ussoccer.com/stories/2026/12/usmnt-vs-jamaica-match-recap-highlights-fort-lauderdale-florida" }
+          - { label: "Second-half passing sequence (secondary ESPN)", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.friendly/summary?event=401930977" }
+          - { label: "Retained for 2027; December 8 roster update (official Union)", url: "https://www.philadelphiaunion.com/news/philadelphia-union-announce-2027-roster-decisions" }
+      - profile: "chris-brady"
+        name: "Chris Brady"
+        club: "Chicago Fire"
+        trend: "→"
+        direction: "steady"
+        direction_label: "Senior camp, but no match appearance"
+        context: "0 appearances, 0 starts, 0 minutes; goalkeeper, senior international camp"
+        recap: "Chicago confirmed Brady's December 7 call-up. He was an unused substitute against Jamaica, with Matt Freese playing the first half and Brian Schwake the second in the USA's 4-0 victory."
+        development_read: "The selection keeps him in the senior goalkeeping group. There is no new match performance to grade, and one friendly's goalkeeper rotation is not enough to establish a lasting change in the pecking order."
+        sources:
+          - { label: "December call-up (official Chicago Fire)", url: "https://www.chicagofirefc.com/news/chicago-fire-fc-goalkeeper-chris-brady-called-up-to-the-u-s-men-s-national-team-for-december-match" }
+          - { label: "Used and unused goalkeepers (official U.S. Soccer)", url: "https://www.ussoccer.com/stories/2026/12/usmnt-vs-jamaica-match-recap-highlights-fort-lauderdale-florida" }
+      - profile: "rokas-pukstas"
+        name: "Rokas Pukstas"
+        club: "Middlesbrough"
+        trend: "✚"
+        direction: "insufficient"
+        direction_label: "Hamstring recovery continues"
+        context: "0 appearances, 0 starts, 0 minutes; central/attacking midfielder, Championship; injured"
+        recap: "Pukstas missed Middlesbrough's 2-0 win at West Ham and 3-1 win at Preston. The Northern Echo's December 7 update still described him as a long-term absentee. His November hamstring surgery remains the relevant recovery background."
+        development_read: "No performance evaluation this week. Getting healthy and rebuilding match fitness remain the priorities; Boro's wins do not tell us anything new about his own readiness."
+        sources:
+          - { label: "Current injury update; original Northern Echo reporting via Yahoo (local)", url: "https://uk.sports.yahoo.com/news/middlesbrough-injury-latest-kim-hellberg-140252720.html" }
+          - { label: "Surgery and recovery estimate; November background (firsthand Hayters via Yahoo)", url: "https://sports.yahoo.com/articles/lankshear-set-middlesbrough-return-hellberg-165600587.html" }
+          - { label: "Completed Preston squad (secondary ESPN)", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/summary?event=401880094" }
+      - profile: "cavan-sullivan"
+        name: "Cavan Sullivan"
+        club: "Philadelphia Union"
+        trend: "↑"
+        direction: "rising"
+        direction_label: "Historic brace caps a strong year"
+        context: "1 appearance, 1 start, 82 minutes; attacking midfielder/inside forward, senior international friendly; 2 goals, 0 assists"
+        recap: "Sullivan scored twice in the USA's 4-0 win over Jamaica: a composed far-corner finish from Hall's pass at 28 minutes, then a rebound finish after his own penalty was saved at 76. He also forced an excellent first-half save. U.S. Soccer named him man of the match and its youngest-ever brace scorer, at 17 years, 76 days."
+        development_read: "His movement and combination play with Hall stood out beyond the goals. The saved penalty is part of the story too, and this was not a full-strength international test, but he supplied another strong reason to keep him central to the next cycle."
+        sources:
+          - { label: "Goals, saved penalty and award (official U.S. Soccer)", url: "https://www.ussoccer.com/stories/2026/12/usmnt-vs-jamaica-match-recap-highlights-fort-lauderdale-florida" }
+          - { label: "Starting role and age (official U.S. Soccer)", url: "https://www.ussoccer.com/stories/2026/12/usmnt/starting-xi-lineup-notes-vs-jamaica-fort-lauderdale-florida" }
+          - { label: "Completed individual record (secondary ESPN)", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.friendly/summary?event=401930977" }
+      - profile: "niko-tsakiris"
+        name: "Niko Tsakiris"
+        club: "San Jose Earthquakes"
+        trend: "↑"
+        direction: "rising"
+        direction_label: "First senior cap after his club breakthrough"
+        context: "1 appearance, 0 starts, 29 minutes; attacking midfielder, senior international friendly; 0 goals, 0 assists"
+        recap: "San Jose confirmed Tsakiris' first senior call-up, and he made his debut by replacing Hall in the 61st minute against Jamaica. He set up Mehmeti's late shot from a corner sequence and sent a direct free kick high and wide. The USA won 4-0."
+        development_read: "The senior debut is a modest but real step forward after earning greater responsibility in San Jose. His delivery offered a glimpse of his creative role, though a short spell with the team already 2-0 up is not enough to judge his international ceiling."
+        sources:
+          - { label: "First senior selection and club role (official San Jose)", url: "https://www.sjearthquakes.com/news/news-san-jose-earthquakes-beau-leroux-reid-roberts-niko-tsakiris-dan-degeer-earn-call-ups-to-u-s-men-s-national-team" }
+          - { label: "Confirmed debut and final lineup (official U.S. Soccer)", url: "https://www.ussoccer.com/stories/2026/12/usmnt-vs-jamaica-match-recap-highlights-fort-lauderdale-florida" }
+          - { label: "Set-piece sequences (secondary ESPN)", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.friendly/summary?event=401930977" }
+      - profile: "paxten-aaronson"
+        name: "Paxten Aaronson"
+        club: "Colorado Rapids"
+        trend: "↑"
+        direction: "rising"
+        direction_label: "Back on the field with the national team"
+        context: "1 appearance, 0 starts, 8 minutes; attacking midfielder, senior international friendly; 0 goals, 0 assists"
+        recap: "Aaronson joined the December senior camp and replaced Sullivan in the 82nd minute of the 4-0 win over Jamaica. This was an actual playing return after the leg injury that ended his club season, not just a place on a roster."
+        development_read: "The up arrow is for returning to play and rejoining the senior setup. Eight minutes with the result settled do not establish a return to his best form, but he should no longer be presented as an inactive injury absence."
+        sources:
+          - { label: "December camp selection (official Colorado)", url: "https://www.coloradorapids.com/news/colorado-rapids-midfielder-paxten-aaronson-named-to-u-s-men-s-national-team-roster-for-december-camp" }
+          - { label: "Completed playing return (official U.S. Soccer)", url: "https://www.ussoccer.com/stories/2026/12/usmnt-vs-jamaica-match-recap-highlights-fort-lauderdale-florida" }
+          - { label: "Substitution and late involvement (secondary ESPN)", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.friendly/summary?event=401930977" }
+      - profile: "mathis-albert"
+        name: "Mathis Albert"
+        club: "Borussia Dortmund"
+        trend: "→"
+        direction: "steady"
+        direction_label: "A late Bundesliga cameo"
+        context: "1 appearance, 0 starts; late attacking substitute, Bundesliga; 0 goals, 0 assists"
+        recap: "Albert was an unused substitute in Dortmund's 2-1 Champions League win over Inter on December 9. He then replaced Maximilian Beier at the 90-minute mark of Saturday's 4-2 win over Augsburg. The completed match record credits him with one off-target shot."
+        development_read: "Staying around the first team is encouraging, but this very short appearance offers little new evidence. A longer spell or a more regular match role would tell us more about his progress than the team's results."
+        sources:
+          - { label: "Augsburg match report (official Dortmund)", url: "https://www.bvb.de/de/de/aktuelles/news/news.html/2026/12/12/BVB-gewinnt-letztes-Heimspiel-des-Jahres-gegen-Augsburg.html" }
+          - { label: "Confirmed Bundesliga substitution (official DFB)", url: "https://datencenter.dfb.de/en/data-center/bundesliga/2026-2027/13/2419465" }
+          - { label: "Inter squad and substitutions (official DFB)", url: "https://datencenter.dfb.de/datencenter/champions-league/2026-2027/6/borussia-dortmund-inter-mailand-2429575" }
+          - { label: "Completed Augsburg shot record (secondary ESPN)", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/summary?event=401884709" }
+      - profile: "diego-kochen"
+        name: "Diego Kochen"
+        club: "FC Barcelona / Lyngby"
+        trend: "→"
+        direction: "steady"
+        direction_label: "A quiet week before the cup return leg"
+        context: "0 appearances, 0 starts, 0 minutes; goalkeeper, Danish Superliga/cup"
+        recap: "Lyngby had no first-team match in the December 7-13 window after entering the Superliga winter break. Its cup return leg at Nordsjaelland is scheduled for Monday, December 14, following the 4-0 first-leg win. That match belongs to next week's report."
+        development_read: "No new performance changes the outlook after his strong league finish. The next question is who gets the cup start; the scheduled break is not a setback."
+        sources:
+          - { label: "League winter break; December 6 background (official Lyngby)", url: "https://lyngby-boldklub.dk/2026/12/06/lyngby-gaar-paa-superliga-juleferie-med-et-point-i-farum/" }
+          - { label: "Monday cup trip confirmed in December 9 update (official Lyngby)", url: "https://lyngby-boldklub.dk/2026/12/09/alle-mand-til-farum-ny-fanbus-i-salg-med-ekstra-opbakning-fra-sparekassen-danmark/" }
+          - { label: "First-leg result; December 3 background (official Lyngby)", url: "https://lyngby-boldklub.dk/2026/12/03/storsejr-over-fc-nordsjaelland-i-foerste-pokalderby/" }
+      - profile: "benjamin-cremaschi"
+        name: "Benjamin Cremaschi"
+        club: "Parma"
+        trend: "→"
+        direction: "steady"
+        direction_label: "Useful defensive work in a mixed cameo"
+        context: "1 appearance, 0 starts, 21 minutes; right-sided midfielder, Serie A; 0 goals, 0 assists"
+        recap: "Cremaschi replaced Almqvist in the 69th minute of Parma's 1-0 win over Fiorentina on December 13. Local ParmaPress24 noted some loose passing and lost possession before an important deeper defensive intervention. Parma needed Daffara's penalty save to protect the lead."
+        development_read: "Helping see out a tight Serie A win is useful experience. The defensive contribution was encouraging, but the uneven ball use and substitute role keep this a neutral week rather than a clear breakthrough."
+        sources:
+          - { label: "Result and confirmed substitution (official Parma)", url: "https://www.parmacalcio1913.com/en/main-news/serie-a-enilive-parma-fiorentina-1-0-2/" }
+          - { label: "Mixed possession work and defensive intervention (local ParmaPress24)", url: "https://parmapress24.it/daffara-di-piede-elphege-di-testa-le-pagelle/" }
+          - { label: "Completed individual record (secondary ESPN)", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/summary?event=401874761" }
+      - profile: "kevin-paredes"
+        name: "Kevin Paredes"
+        club: "FC Utrecht"
+        trend: "↑"
+        direction: "rising"
+        direction_label: "Another step in his return"
+        context: "1 appearance, 0 starts, about 20 minutes; midfielder, Eredivisie; 0 goals, 0 assists"
+        recap: "Paredes replaced Davy van den Berg around the 70-minute mark in Utrecht's 1-0 win over Fortuna Sittard on December 12. It was his second consecutive league appearance after returning from injury. The completed secondary commentary records four fouls won, including two in attacking areas."
+        development_read: "The positive is a longer, more involved spell after last week's brief return. Staying available and earning increasing responsibility matter more right now than an immediate goal contribution; he still needs to turn these cameos into a regular role."
+        sources:
+          - { label: "Result and substitution (official Utrecht)", url: "https://www.fcutrecht.nl/nieuws/2026/december/sterke-overwinning-op-fortuna-sittard/" }
+          - { label: "Fouls won and completed event record (secondary ESPN)", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/summary?event=401875516" }
+      - profile: "peyton-miller"
+        name: "Peyton Miller"
+        club: "New England Revolution"
+        trend: "↑"
+        direction: "rising"
+        direction_label: "A decisive goal on the way to MLS Cup"
+        context: "1 appearance, 1 start, 90 minutes; winger, MLS playoffs; 1 goal, 0 assists; 4 shots, 3 on target"
+        recap: "Miller scored a diving back-post header from Jack Harrison's cross at 35 minutes in New England's 2-0 win over Charlotte on December 12. He played the full match and led the team in shots. The Blazing Musket's original reporting highlighted his improved dribbling and Mitrovic's praise for his maturity in a higher attacking role. New England also confirmed he became MLS' youngest player to score multiple postseason goals."
+        development_read: "This was a strong all-around attacking performance, not simply a fullback getting forward. His movement, commitment to the cross and ability to beat opponents strengthen the winger case as New England heads to MLS Cup against Vancouver on December 18."
+        sources:
+          - { label: "Goal, full match, shooting totals and final schedule (official New England)", url: "https://www.revolutionsoccer.net/news/recap-revolution-advance-to-mls-cup-final-with-2-0-win-over-charlotte-fc" }
+          - { label: "Original reporting on Miller's performance and development (local The Blazing Musket)", url: "https://www.theblazingmusket.com/peyton-miller-bet-on-himself-now-he-is-headed-to-mls-cup-final/" }
+      - profile: "cooper-sanchez"
+        name: "Cooper Sanchez"
+        club: "Atlanta United"
+        trend: "→"
+        direction: "steady"
+        direction_label: "Offseason with Atlanta"
+        context: "0 appearances, 0 starts, 0 minutes; central midfielder, MLS offseason"
+        recap: "Atlanta had no match this week. Sanchez was not on the December senior national-team roster. His club's November 25 announcement exercised his option through the 2027 calendar year; no new transfer or loan was confirmed in the current window."
+        development_read: "There is no fresh performance to grade. Retaining a place at Atlanta gives him a platform, but the next development step is a steadier first-team role rather than treating an offseason week as a playing-time setback."
+        sources:
+          - { label: "Option exercised; November 25 background (official Atlanta)", url: "https://www.atlutd.com/news/atlanta-united-announces-year-end-roster-moves-november-2026" }
+          - { label: "December senior roster (official U.S. Soccer)", url: "https://www.ussoccer.com/stories/2026/12/usmnt/december-camp-roster-coach-steve-cherundolo-vs-jamaica" }
+      - profile: "beau-leroux"
+        name: "Beau Leroux"
+        club: "San Jose Earthquakes"
+        trend: "↑"
+        direction: "rising"
+        direction_label: "Senior debut follows his strong club season"
+        context: "1 appearance, 0 starts, 28 minutes; central midfielder, senior international friendly; 0 goals, 0 assists"
+        recap: "Leroux earned his first senior call-up and replaced Taha Habroune in the 62nd minute of the USA's 4-0 win over Jamaica. San Jose's announcement placed the selection after a season with seven goals and nine assists across all competitions, including his playoff goal."
+        development_read: "The debut is the positive, not an invented standout performance from a short substitute appearance. Turning a productive club season into senior international involvement strengthens his outlook, with more demanding midfield tests still ahead."
+        sources:
+          - { label: "First senior call-up and all-competition production (official San Jose)", url: "https://www.sjearthquakes.com/news/news-san-jose-earthquakes-beau-leroux-reid-roberts-niko-tsakiris-dan-degeer-earn-call-ups-to-u-s-men-s-national-team" }
+          - { label: "Confirmed debut and substitution (official U.S. Soccer)", url: "https://www.ussoccer.com/stories/2026/12/usmnt-vs-jamaica-match-recap-highlights-fort-lauderdale-florida" }
+      - profile: "francis-westfield"
+        name: "Francis Westfield"
+        club: "Philadelphia Union"
+        trend: "✚"
+        direction: "insufficient"
+        direction_label: "Offseason after the groin injury"
+        context: "0 appearances, 0 starts, 0 minutes; right back, MLS offseason; last confirmed absence was groin-related"
+        recap: "Philadelphia had no match after its playoff elimination. Westfield was listed under contract in the club's December 8 roster announcement. His last match absence was caused by the groin problem that kept him out of the December 2 decider; no new club recovery update was found this week."
+        development_read: "No performance evaluation. The new roster announcement confirms his place for next season, while the next useful on-field step is a healthy return. An offseason without matches is not a further loss of standing."
+        sources:
+          - { label: "Retained for 2027; December 8 update (official Union)", url: "https://www.philadelphiaunion.com/news/philadelphia-union-announce-2027-roster-decisions" }
+          - { label: "Last injury designation; December 2 background (official MLS)", url: "https://matchcenter.mlsnextpro.com/news/mls-player-status-report-round-one-best-of-3-series-game-3-x4376" }
+          - { label: "Groin problem explained before Game 3 (local The One Team We Agree On)", url: "https://theoneteamweagreeon.com/2026/12/01/philadelphia-union-face-new-england-in-win-or-go-home-game-3/" }
+      - profile: "cole-campbell"
+        name: "Cole Campbell"
+        club: "SV Elversberg"
+        trend: "✚"
+        direction: "insufficient"
+        direction_label: "Ankle injury still keeping him out"
+        context: "0 appearances, 0 starts, 0 minutes; winger, Bundesliga; injured"
+        recap: "Campbell missed Elversberg's 4-1 win at Paderborn on December 12. The club's December 10 preview explicitly said the match came too early for him after his ankle injury. No confirmed playing return was announced."
+        development_read: "No performance evaluation this week. His teammates' scoring run should not be mistaken for evidence that he has been dropped; the immediate priority is getting fit enough to compete again."
+        sources:
+          - { label: "Current availability: Paderborn too early (official Elversberg)", url: "https://sv07elversberg.de/sve-will-in-paderborn-das-notwendige-quaentchen-glueck-auf-ihre-seite-ziehen/" }
+          - { label: "Completed Paderborn result (official Elversberg)", url: "https://sv07elversberg.de/sve-gewinnt-letztes-auswaertsspiel-des-jahres-deutlich-mit-41/" }
+          - { label: "Ankle injury identified; December 4 background (local Saarnews)", url: "https://www.saarnews.com/landkreise/neunkirchen/spiesen-elversberg/sv-elversberg-vfb-stuttgart-bundesliga-2026/" }
+      - profile: "luca-bombino"
+        name: "Luca Bombino"
+        club: "Stoke City"
+        trend: "↑"
+        direction: "rising"
+        direction_label: "Winning assist in a two-start week"
+        context: "2 appearances, 2 starts, 180 minutes; left back/wingback, Championship; 0 goals, 1 assist"
+        recap: "Bombino played both the 2-0 loss at Lincoln on December 9 and the 1-0 win over West Brom on December 12. Against Albion, he supplied the low cross for Galbraith's 15th-minute winner. Original local coverage identified him as the left wingback and described his delivery as the decisive final ball."
+        development_read: "The assist and consecutive full matches are a clear positive. Stoke had to withstand plenty of West Brom pressure, and the midweek defeat still belongs in the picture, but his own attacking contribution helped turn the week around."
+        sources:
+          - { label: "Original match reporting and wingback role (local BirminghamWorld)", url: "https://www.birminghamworld.uk/sport/football/west-bromwich-albion/stoke-city-1-west-brom-0-unbeaten-run-ends-but-baggies-heartened-in-potteries-9502008" }
+          - { label: "Assist sequence (original Sky Sports match report)", url: "https://www.skysports.com/football/stoke-city-vs-west-bromwich-albion/report/8123079702055504232" }
+          - { label: "Lincoln result and match report (original Sky Sports)", url: "https://www.skysports.com/football/news/13621589/lincoln-2-0-stoke-city-alan-sheehan-claims-win-in-first-game-in-charge-of-imps" }
+          - { label: "Completed Lincoln appearance record (secondary ESPN)", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/summary?event=401880103" }
+          - { label: "Completed West Brom appearance and assist record (secondary ESPN)", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/summary?event=401880091" }
+      - profile: "jackson-hopkins"
+        name: "Jackson Hopkins"
+        club: "D.C. United"
+        trend: "✚"
+        direction: "insufficient"
+        direction_label: "Offseason after his injury-hit finish"
+        context: "0 appearances, 0 starts, 0 minutes; midfielder, MLS offseason; last confirmed absence was lower-leg-related"
+        recap: "D.C. had no match this week. Hopkins remains under contract in the club's November 24 roster announcement. His last official matchday injury listing was the lower-leg problem before the November 7 finale; no new club medical update was found in this window."
+        development_read: "No performance evaluation. The priority is a healthy preseason and a clearer route to an influential role. The absence of offseason fixtures should not be treated as another week of being left out."
+        sources:
+          - { label: "Under contract; November 24 background (official D.C.)", url: "https://www.dcunited.com/news/d-c-united-announces-roster-decisions-ahead-of-the-2027-mls-sprint-season" }
+          - { label: "Last matchday injury designation; November 7 background (official MLS)", url: "https://www.mlssoccer.com/news/mls-player-status-report-matchday-35-saturday-november-7" }
+      - profile: "duran-ferree"
+        name: "Duran Ferree"
+        club: "San Diego FC"
+        trend: "→"
+        direction: "steady"
+        direction_label: "No match during San Diego's offseason"
+        context: "0 appearances, 0 starts, 0 minutes; goalkeeper, MLS offseason"
+        recap: "San Diego had no match in this window, and Ferree was not selected for the December senior camp. The club's latest roster announcement retains him alongside CJ Dos Santos and Pablo Sisniega for 2027. No new loan or transfer was confirmed."
+        development_read: "There is no new performance to change the outlook. Finding a dependable route to starts remains the main question for his next season, rather than penalizing him for a week when his club was not playing."
+        sources:
+          - { label: "Retained goalkeeper group; November background (official San Diego)", url: "https://www.sandiegofc.com/news/san-diego-fc-announces-roster-decisions-to-conclude-2026-season" }
+          - { label: "December senior roster (official U.S. Soccer)", url: "https://www.ussoccer.com/stories/2026/12/usmnt/december-camp-roster-coach-steve-cherundolo-vs-jamaica" }
   - id: "2026-12-06"
     group: "prospects"
     group_label: "Prospects"
