@@ -8702,6 +8702,15 @@
       "source": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv"
     },
     {
+      "game_id": "2026_14_PIT_JAX",
+      "observed_at": "2026-12-14T15:04:09.530405+00:00",
+      "recorded_at": "2026-12-14T15:04:39.709750+00:00",
+      "home_margin": 6.0,
+      "forecast_generated_at": "2026-12-11T04:49:35.204783+00:00",
+      "forecast_home_margin": 6.135075340755214,
+      "source": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv"
+    },
+    {
       "game_id": "2026_14_TB_BAL",
       "observed_at": "2026-12-07T12:05:21.556990+00:00",
       "recorded_at": "2026-12-07T12:07:06.297504+00:00",
