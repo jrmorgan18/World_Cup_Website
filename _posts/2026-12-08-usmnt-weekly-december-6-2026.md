@@ -11,9 +11,9 @@ read_time: 28
 section_theme: "project"
 series: "USMNT Weekly"
 reporting_window: "November 30–December 6, 2026"
-usmnt_weekly_feature: true
+usmnt_weekly_feature: false
 home_feature: false
-home_recent: true
+home_recent: false
 feature_label: "USMNT Weekly"
 feature_kicker: "Project 2030"
 feature_topic: "USMNT Weekly"

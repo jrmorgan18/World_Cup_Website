@@ -18,7 +18,7 @@ home_image_position: "36% 45%"
 hero_alt: "Jacoby Brissett and head coach Jesse Minter on the Ravens sideline against Tampa Bay"
 hero_credit: "Shawn Hubbard / Baltimore Ravens Photos"
 hero_credit_url: "https://www.baltimoreravens.com/photos/game-action-gallery-ravens-vs-buccaneers-week-14"
-home_feature: true
+home_feature: false
 home_recent: false
 home_recent_label: "First and Five"
 ravens_feature: true
