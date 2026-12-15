@@ -230,3 +230,22 @@ Thus a bye does not erase the correction and new defensive evidence dilutes it.
 No future plays or other seasons qualify. Re-running the updater applies the
 review once, not cumulatively. Reviewed upcoming forecasts append normally and
 save their team-specific `rating_review_adjustments`; earlier records stay intact.
+
+## Recent form (display only)
+
+`nfl_recent_form.py` publishes `recent_rank`, `recent_shift` and `recent_form` for
+each team: opponent- and venue-adjusted play over the last five games, compared
+with the same team's earlier games. It uses the frozen DEPI coefficients and the
+current opponent unit ratings, with no prior, decay or shrinkage, so its points
+are not on the DEPI scale. It is attached after DEPI is final. Do not feed it into
+strengths, ranks, forecasts or scenarios. Fields stay null until every team has
+eight games.
+
+Why it is separate: a December 15, 2026 study replayed 2,079 games (2019 through
+2026 Week 14), leaving one season out at a time. Half-lives of 4-16 weeks were
+within 0.012 points of MAE of the current eight weeks from Week 7 on; two and
+three weeks were worse by 0.075 and 0.028. Adding last-3 to last-8 form did not
+lower MAE (last five, Week 10 on: 10.156 to 10.163), including for the largest
+changers (10.59 to 10.65). Last-five form alone correlated 0.51 with the next four
+games, against 0.55 for DEPI. The largest five-game shifts kept about 59% of the
+change over the next four games. These are retrospective comparisons.

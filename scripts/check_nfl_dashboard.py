@@ -23,6 +23,17 @@ def validate(data):
             assert abs(sum(r['effective_points'] for r in t['rating_reviews'])-t['rating_review_points'])<1e-7
             assert abs(t['components']['review_defense']-t['rating_review_points'])<1e-7
             assert all(r['team']==t['abbr'] and r['game_id'] in {g['game_id'] for g in data['games'] if g['status']=='Final'} for r in t['rating_reviews'])
+    formed=[t for t in data['teams'] if t.get('recent_form')]
+    if formed:
+        assert len(formed)==32 and sorted(t['recent_rank'] for t in formed)==list(range(1,33))
+        assert abs(sum(t['recent_form']['points'] for t in formed))<1e-6
+        for t in formed:
+            form=t['recent_form']
+            assert (t['recent_rank'],t['recent_shift'])==(form['rank'],form['shift'])
+            assert math.isfinite(form['points']) and form['games']+form['earlier_games']==t['games']
+            assert abs(form['points']-form['earlier_points']-form['shift'])<1e-7
+            assert abs(form['shift']-sum(form[k] for k in ['offense_shift','defense_shift','st_shift']))<1e-7
+            assert sum(q['games'] for q in form['starters'])<=form['games']
     if 'rating_week_complete' in data:
         assert data['rating_week_completed_games']<=data['rating_week_scheduled_games']
         assert data['rating_week_complete']==(data['rating_week_completed_games']==data['rating_week_scheduled_games'])

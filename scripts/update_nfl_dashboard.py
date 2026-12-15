@@ -29,6 +29,7 @@ from update_ravens_dashboard import compute_league_metrics, eligible_scrimmage_p
 from efficiency_dashboard import apply_model, calibration
 from nfl_market_history import observations_from_dashboard, merge_observations, attach_market_history
 from nfl_rating_reviews import apply_rating_reviews
+from nfl_recent_form import RECENT_GAMES, attach_recent_form, recent_form
 
 BASE = 'https://github.com/nflverse/nflverse-data/releases/download/'
 
@@ -372,6 +373,9 @@ def build(cache, season, requested, audit=False, allow_partial=False):
             'defense_success':float(efficiency.loc[abbr,'defensive_success_rate'])})
         for key in ['unreviewed_strength','rating_review_points','rating_reviews']:
             if key in t: teams[-1][key]=t[key]
+    # Display only: attached after DEPI is final and never read by forecasts.
+    attach_recent_form(teams,recent_form(builder.rows[season],builder.st[season],builder.games[season],
+        details[cutoff]['table'],dict(zip(exp.features,map(float,coef))),cutoff))
     current_week=cutoff+1
     upcoming=builder.all_schedule[(builder.all_schedule.season==season)&(builder.all_schedule.week==current_week)&(builder.all_schedule.game_type=='REG')]
     archive_path=ROOT/'_data/nfl_forecast_archive.json'
@@ -455,7 +459,7 @@ def build(cache, season, requested, audit=False, allow_partial=False):
         'efficiency_model':'Published opponent/venue-adjusted Efficiency Index: 45% offense, 45% defense, 10% special teams',
         'methodology':{'model_id':config['model_id'],'margin_penalty':config['experiment']['margin_penalty'],
             'point_multiplier':config.get('point_multiplier',1.),'offense_carry':exp.offense_carry,'defense_carry':exp.defense_carry,'history_share':exp.history_share,
-            'half_life':exp.half_life,'coach_multiplier':.65,'new_qb_multiplier':.60,
+            'half_life':exp.half_life,'recent_form_games':RECENT_GAMES,'coach_multiplier':.65,'new_qb_multiplier':.60,
             'projection_id':projection['id'] if projection else None,
             'strength_scale_by_week':projection['strength_scale_by_week'] if projection else []}}
     market_archive_path=ROOT/'_data/nfl_market_archive.json'
