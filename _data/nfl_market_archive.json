@@ -8846,9 +8846,27 @@
       "source": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv"
     },
     {
+      "game_id": "2026_15_ATL_WAS",
+      "observed_at": "2026-12-15T08:59:38.183735+00:00",
+      "recorded_at": "2026-12-15T09:00:09.533679+00:00",
+      "home_margin": 5.5,
+      "forecast_generated_at": "2026-12-15T05:34:43.069355+00:00",
+      "forecast_home_margin": 7.89865134755531,
+      "source": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv"
+    },
+    {
       "game_id": "2026_15_BAL_PIT",
       "observed_at": "2026-12-15T05:34:11.486690+00:00",
       "recorded_at": "2026-12-15T05:34:43.069355+00:00",
+      "home_margin": 2.5,
+      "forecast_generated_at": "2026-12-15T05:34:43.069355+00:00",
+      "forecast_home_margin": 0.5938255529102103,
+      "source": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv"
+    },
+    {
+      "game_id": "2026_15_BAL_PIT",
+      "observed_at": "2026-12-15T08:59:38.183735+00:00",
+      "recorded_at": "2026-12-15T09:00:09.533679+00:00",
       "home_margin": 2.5,
       "forecast_generated_at": "2026-12-15T05:34:43.069355+00:00",
       "forecast_home_margin": 0.5938255529102103,
@@ -8864,9 +8882,27 @@
       "source": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv"
     },
     {
+      "game_id": "2026_15_CHI_BUF",
+      "observed_at": "2026-12-15T08:59:38.183735+00:00",
+      "recorded_at": "2026-12-15T09:00:09.533679+00:00",
+      "home_margin": 2.5,
+      "forecast_generated_at": "2026-12-15T05:34:43.069355+00:00",
+      "forecast_home_margin": 1.6686212505565483,
+      "source": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv"
+    },
+    {
       "game_id": "2026_15_CIN_CAR",
       "observed_at": "2026-12-15T05:34:11.486690+00:00",
       "recorded_at": "2026-12-15T05:34:43.069355+00:00",
+      "home_margin": -3.5,
+      "forecast_generated_at": "2026-12-15T05:34:43.069355+00:00",
+      "forecast_home_margin": -3.477502597510761,
+      "source": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv"
+    },
+    {
+      "game_id": "2026_15_CIN_CAR",
+      "observed_at": "2026-12-15T08:59:38.183735+00:00",
+      "recorded_at": "2026-12-15T09:00:09.533679+00:00",
       "home_margin": -3.5,
       "forecast_generated_at": "2026-12-15T05:34:43.069355+00:00",
       "forecast_home_margin": -3.477502597510761,
@@ -8882,9 +8918,27 @@
       "source": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv"
     },
     {
+      "game_id": "2026_15_CLE_NYG",
+      "observed_at": "2026-12-15T08:59:38.183735+00:00",
+      "recorded_at": "2026-12-15T09:00:09.533679+00:00",
+      "home_margin": 2.5,
+      "forecast_generated_at": "2026-12-15T05:34:43.069355+00:00",
+      "forecast_home_margin": 0.9623809985377804,
+      "source": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv"
+    },
+    {
       "game_id": "2026_15_DAL_LA",
       "observed_at": "2026-12-15T05:34:11.486690+00:00",
       "recorded_at": "2026-12-15T05:34:43.069355+00:00",
+      "home_margin": 3.5,
+      "forecast_generated_at": "2026-12-15T05:34:43.069355+00:00",
+      "forecast_home_margin": 6.817160467007122,
+      "source": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv"
+    },
+    {
+      "game_id": "2026_15_DAL_LA",
+      "observed_at": "2026-12-15T08:59:38.183735+00:00",
+      "recorded_at": "2026-12-15T09:00:09.533679+00:00",
       "home_margin": 3.5,
       "forecast_generated_at": "2026-12-15T05:34:43.069355+00:00",
       "forecast_home_margin": 6.817160467007122,
@@ -8900,9 +8954,27 @@
       "source": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv"
     },
     {
+      "game_id": "2026_15_DEN_LV",
+      "observed_at": "2026-12-15T08:59:38.183735+00:00",
+      "recorded_at": "2026-12-15T09:00:09.533679+00:00",
+      "home_margin": -6.5,
+      "forecast_generated_at": "2026-12-15T05:34:43.069355+00:00",
+      "forecast_home_margin": -7.194838411966167,
+      "source": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv"
+    },
+    {
       "game_id": "2026_15_DET_MIN",
       "observed_at": "2026-12-15T05:34:11.486690+00:00",
       "recorded_at": "2026-12-15T05:34:43.069355+00:00",
+      "home_margin": 3.5,
+      "forecast_generated_at": "2026-12-15T05:34:43.069355+00:00",
+      "forecast_home_margin": -4.1391793187526345,
+      "source": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv"
+    },
+    {
+      "game_id": "2026_15_DET_MIN",
+      "observed_at": "2026-12-15T08:59:38.183735+00:00",
+      "recorded_at": "2026-12-15T09:00:09.533679+00:00",
       "home_margin": 3.5,
       "forecast_generated_at": "2026-12-15T05:34:43.069355+00:00",
       "forecast_home_margin": -4.1391793187526345,
@@ -8918,6 +8990,15 @@
       "source": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv"
     },
     {
+      "game_id": "2026_15_IND_TEN",
+      "observed_at": "2026-12-15T08:59:38.183735+00:00",
+      "recorded_at": "2026-12-15T09:00:09.533679+00:00",
+      "home_margin": 1.5,
+      "forecast_generated_at": "2026-12-15T05:34:43.069355+00:00",
+      "forecast_home_margin": -1.8469197060755358,
+      "source": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv"
+    },
+    {
       "game_id": "2026_15_JAX_HOU",
       "observed_at": "2026-12-15T05:34:11.486690+00:00",
       "recorded_at": "2026-12-15T05:34:43.069355+00:00",
@@ -8927,9 +9008,27 @@
       "source": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv"
     },
     {
+      "game_id": "2026_15_JAX_HOU",
+      "observed_at": "2026-12-15T08:59:38.183735+00:00",
+      "recorded_at": "2026-12-15T09:00:09.533679+00:00",
+      "home_margin": 1.5,
+      "forecast_generated_at": "2026-12-15T05:34:43.069355+00:00",
+      "forecast_home_margin": -5.644817226162763,
+      "source": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv"
+    },
+    {
       "game_id": "2026_15_MIA_GB",
       "observed_at": "2026-12-15T05:34:11.486690+00:00",
       "recorded_at": "2026-12-15T05:34:43.069355+00:00",
+      "home_margin": 13.5,
+      "forecast_generated_at": "2026-12-15T05:34:43.069355+00:00",
+      "forecast_home_margin": 15.618670233910972,
+      "source": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv"
+    },
+    {
+      "game_id": "2026_15_MIA_GB",
+      "observed_at": "2026-12-15T08:59:38.183735+00:00",
+      "recorded_at": "2026-12-15T09:00:09.533679+00:00",
       "home_margin": 13.5,
       "forecast_generated_at": "2026-12-15T05:34:43.069355+00:00",
       "forecast_home_margin": 15.618670233910972,
@@ -8945,9 +9044,27 @@
       "source": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv"
     },
     {
+      "game_id": "2026_15_NE_KC",
+      "observed_at": "2026-12-15T08:59:38.183735+00:00",
+      "recorded_at": "2026-12-15T09:00:09.533679+00:00",
+      "home_margin": 10.5,
+      "forecast_generated_at": "2026-12-15T05:34:43.069355+00:00",
+      "forecast_home_margin": 8.107145834451623,
+      "source": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv"
+    },
+    {
       "game_id": "2026_15_NO_TB",
       "observed_at": "2026-12-15T05:34:11.486690+00:00",
       "recorded_at": "2026-12-15T05:34:43.069355+00:00",
+      "home_margin": 6.5,
+      "forecast_generated_at": "2026-12-15T05:34:43.069355+00:00",
+      "forecast_home_margin": 8.194734067672064,
+      "source": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv"
+    },
+    {
+      "game_id": "2026_15_NO_TB",
+      "observed_at": "2026-12-15T08:59:38.183735+00:00",
+      "recorded_at": "2026-12-15T09:00:09.533679+00:00",
       "home_margin": 6.5,
       "forecast_generated_at": "2026-12-15T05:34:43.069355+00:00",
       "forecast_home_margin": 8.194734067672064,
@@ -8963,6 +9080,15 @@
       "source": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv"
     },
     {
+      "game_id": "2026_15_NYJ_ARI",
+      "observed_at": "2026-12-15T08:59:38.183735+00:00",
+      "recorded_at": "2026-12-15T09:00:09.533679+00:00",
+      "home_margin": -3.5,
+      "forecast_generated_at": "2026-12-15T05:34:43.069355+00:00",
+      "forecast_home_margin": -2.4856536643755875,
+      "source": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv"
+    },
+    {
       "game_id": "2026_15_SEA_PHI",
       "observed_at": "2026-12-15T05:34:11.486690+00:00",
       "recorded_at": "2026-12-15T05:34:43.069355+00:00",
@@ -8972,9 +9098,27 @@
       "source": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv"
     },
     {
+      "game_id": "2026_15_SEA_PHI",
+      "observed_at": "2026-12-15T08:59:38.183735+00:00",
+      "recorded_at": "2026-12-15T09:00:09.533679+00:00",
+      "home_margin": -11.5,
+      "forecast_generated_at": "2026-12-15T05:34:43.069355+00:00",
+      "forecast_home_margin": -12.116193896851348,
+      "source": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv"
+    },
+    {
       "game_id": "2026_15_SF_LAC",
       "observed_at": "2026-12-15T05:34:11.486690+00:00",
       "recorded_at": "2026-12-15T05:34:43.069355+00:00",
+      "home_margin": -11.5,
+      "forecast_generated_at": "2026-12-15T05:34:43.069355+00:00",
+      "forecast_home_margin": -15.577333016919974,
+      "source": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv"
+    },
+    {
+      "game_id": "2026_15_SF_LAC",
+      "observed_at": "2026-12-15T08:59:38.183735+00:00",
+      "recorded_at": "2026-12-15T09:00:09.533679+00:00",
       "home_margin": -11.5,
       "forecast_generated_at": "2026-12-15T05:34:43.069355+00:00",
       "forecast_home_margin": -15.577333016919974,
