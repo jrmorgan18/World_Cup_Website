@@ -1,16 +1,16 @@
 {
   "season": 2026,
   "week": 15,
-  "as_of": "2026-12-16T05:18:16.827057+00:00",
+  "as_of": "2026-12-16T20:28:36.272324+00:00",
   "source": {
     "file": "injuries.parquet",
     "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.parquet",
-    "fetched_at": "2026-12-16T05:17:57.626897+00:00",
-    "http_last_modified": "Tue, 15 Dec 2026 17:01:05 GMT",
-    "source_sha256": "6f13333106acea909d1d4cad5d5ce27f71ecc11d5d485d50a0e83c3479f9ea58",
-    "cache_sha256": "6f13333106acea909d1d4cad5d5ce27f71ecc11d5d485d50a0e83c3479f9ea58"
+    "fetched_at": "2026-12-16T20:28:10.494167+00:00",
+    "http_last_modified": "Wed, 16 Dec 2026 17:01:23 GMT",
+    "source_sha256": "c5a897a0bd44cfb77f282ff7852a7cf8dab7658e8f06eaab27996634f478ce4e",
+    "cache_sha256": "c5a897a0bd44cfb77f282ff7852a7cf8dab7658e8f06eaab27996634f478ce4e"
   },
-  "source_max_week": 14,
+  "source_max_week": 15,
   "policy": "Only confirmed OUT/IR or two consecutive injury-related DNP daily reports in the game week qualify. Later LP/FP clears the DNP trigger. At least two meaningful players in a group are required. No automatic adjustments; returns remain manual scenarios.",
   "practice_history": {
     "team_daily_reports": 0,
@@ -105,8 +105,8 @@
     {
       "team": "BUF",
       "name": "Buffalo Bills",
-      "coverage": "No current-week report",
-      "report_players": 0,
+      "coverage": "Latest report present; daily history / IR may be incomplete",
+      "report_players": 3,
       "unresolved_participation_ids": 0,
       "cards": 0
     },
@@ -121,9 +121,9 @@
     {
       "team": "CHI",
       "name": "Chicago Bears",
-      "coverage": "No current-week report",
-      "report_players": 0,
-      "unresolved_participation_ids": 0,
+      "coverage": "Latest report present; daily history / IR may be incomplete",
+      "report_players": 7,
+      "unresolved_participation_ids": 1,
       "cards": 0
     },
     {
@@ -217,8 +217,8 @@
     {
       "team": "LAC",
       "name": "Los Angeles Chargers",
-      "coverage": "No current-week report",
-      "report_players": 0,
+      "coverage": "Latest report present; daily history / IR may be incomplete",
+      "report_players": 7,
       "unresolved_participation_ids": 0,
       "cards": 0
     },
@@ -281,8 +281,8 @@
     {
       "team": "PHI",
       "name": "Philadelphia Eagles",
-      "coverage": "No current-week report",
-      "report_players": 0,
+      "coverage": "Latest report present; daily history / IR may be incomplete",
+      "report_players": 17,
       "unresolved_participation_ids": 0,
       "cards": 0
     },
@@ -297,16 +297,16 @@
     {
       "team": "SEA",
       "name": "Seattle Seahawks",
-      "coverage": "No current-week report",
-      "report_players": 0,
+      "coverage": "Latest report present; daily history / IR may be incomplete",
+      "report_players": 12,
       "unresolved_participation_ids": 0,
       "cards": 0
     },
     {
       "team": "SF",
       "name": "San Francisco 49ers",
-      "coverage": "No current-week report",
-      "report_players": 0,
+      "coverage": "Latest report present; daily history / IR may be incomplete",
+      "report_players": 10,
       "unresolved_participation_ids": 0,
       "cards": 0
     },
