@@ -24,6 +24,7 @@ section_theme: soccer
 {% assign longform_feature = site.posts | where: "slug", "why-the-usmnt-will-never-be-argentina-part-2" | first %}
 {% assign checkpoint_story = site.posts | where: "checkpoint_feature", true | first %}
 {% assign prospect_story = site.posts | where: "prospect_feature", true | first %}
+{% assign euro_weekend_recap_story = site.posts | where: "euro_weekend_recap_feature", true | first %}
 {% assign power_rankings_story = site.posts | where: "power_rankings_feature", true | first %}
 {% assign laliga_preview_story = site.posts | where: "laliga_preview_feature", true | first %}
 {% assign premier_league_preview_story = site.posts | where: "premier_league_preview_feature", true | first %}
@@ -39,6 +40,11 @@ section_theme: soccer
 {% assign usmnt_coaching_search_story = site.posts | where: "usmnt_coaching_search_feature", true | first %}
 {% assign usmnt_camp_story = site.posts | where: "usmnt_camp_feature", true | first %}
 {% assign best_xi_image = '/assets/images/champions-league-matchday-6-best-xi-2026.png' %}
+{% if euro_weekend_recap_story %}
+  {% unless euro_team_of_week_story and euro_team_of_week_story.date >= euro_weekend_recap_story.date %}
+    {% assign best_xi_recap = euro_weekend_recap_story %}
+  {% endunless %}
+{% endif %}
 {% assign usmnt_match_recap_story = site.posts | where: "usmnt_match_recap_feature", true | first %}
 {% assign soccer_feature = usmnt_weekly_story | default: usmnt_match_recap_story | default: usmnt_coaching_search_story | default: champions_league_recap_story | default: euro_team_of_week_story | default: power_rankings_story | default: usmnt_camp_story | default: premier_league_preview_story | default: longform_feature %}
 {% assign power_rankings_edition = site.data.european_club_power_rankings.editions | first %}
@@ -47,7 +53,12 @@ section_theme: soccer
   <div class="soccer-editorial-grid">
     {% if best_xi_image or power_rankings_edition %}
     <div class="soccer-left-rail">
-      {% if best_xi_image %}
+      {% if best_xi_recap %}
+      <a class="soccer-euro-totw-promo" href="{{ best_xi_recap.url | relative_url }}#team-of-the-week">
+        {% include european-weekend-best-xi.html image=best_xi_recap.soccer_promo_image loading="eager" %}
+        <span>European Team of the Week</span>
+      </a>
+      {% elsif best_xi_image %}
       {% if euro_team_of_week_story.soccer_promo_image == best_xi_image %}
       <a class="soccer-euro-totw-promo" href="{{ euro_team_of_week_story.url | relative_url }}">
       {% else %}
@@ -107,15 +118,26 @@ section_theme: soccer
         <span>Recent</span>
       </div>
       <ol class="soccer-sidebar-list">
-        {% if power_rankings_story %}<li><span class="soccer-sidebar-number">01</span><a href="{{ power_rankings_story.url | relative_url }}"><small>European Power Rankings</small><h3>{{ power_rankings_story.title }}</h3><p>{{ power_rankings_story.date | date: "%B %-d, %Y" }}</p></a></li>{% endif %}
-        {% if euro_team_of_week_story and euro_team_of_week_story.url != soccer_feature.url %}<li><span class="soccer-sidebar-number">02</span><a href="{{ euro_team_of_week_story.url | relative_url }}"><small>European Team of the Week</small><h3>{{ euro_team_of_week_story.title }}</h3><p>{{ euro_team_of_week_story.date | date: "%B %-d, %Y" }}</p></a></li>{% endif %}
-        {% if usmnt_match_recap_story and usmnt_match_recap_story.url != soccer_feature.url %}<li><span class="soccer-sidebar-number">03</span><a href="{{ usmnt_match_recap_story.url | relative_url }}"><small>USMNT Match Recap</small><h3>{{ usmnt_match_recap_story.title }}</h3><p>{{ usmnt_match_recap_story.date | date: "%B %-d, %Y" }}</p></a></li>{% endif %}
-        {% if champions_league_recap_story and champions_league_recap_story.url != soccer_feature.url %}<li><span class="soccer-sidebar-number">04</span><a href="{{ champions_league_recap_story.url | relative_url }}"><small>Champions League</small><h3>{{ champions_league_recap_story.title }}</h3><p>{{ champions_league_recap_story.date | date: "%B %-d, %Y" }}</p></a></li>{% endif %}
-        {% if barcelona_breaking_story %}<li><span class="soccer-sidebar-number">05</span><a href="{{ barcelona_breaking_story.url | relative_url }}"><small>Barcelona</small><h3>{{ barcelona_breaking_story.title }}</h3><p>{{ barcelona_breaking_story.date | date: "%B %-d, %Y" }}</p></a></li>{% endif %}
-        {% if previous_champions_league_recap_story %}<li><span class="soccer-sidebar-number">06</span><a href="{{ previous_champions_league_recap_story.url | relative_url }}"><small>Champions League</small><h3>{{ previous_champions_league_recap_story.title }}</h3><p>{{ previous_champions_league_recap_story.date | date: "%B %-d, %Y" }}</p></a></li>{% endif %}
-        {% if previous_barcelona_story %}<li><span class="soccer-sidebar-number">07</span><a href="{{ previous_barcelona_story.url | relative_url }}"><small>Barcelona</small><h3>{{ previous_barcelona_story.title }}</h3><p>{{ previous_barcelona_story.date | date: "%B %-d, %Y" }}</p></a></li>{% endif %}
-        {% if premier_league_weekly_recap_story %}<li><span class="soccer-sidebar-number">08</span><a href="{{ premier_league_weekly_recap_story.url | relative_url }}"><small>Premier League</small><h3>{{ premier_league_weekly_recap_story.title }}</h3><p>{{ premier_league_weekly_recap_story.date | date: "%B %-d, %Y" }}</p></a></li>{% endif %}
-        {% if rodri_barcelona_story %}<li><span class="soccer-sidebar-number">09</span><a href="{{ rodri_barcelona_story.url | relative_url }}"><small>Barcelona</small><h3>{{ rodri_barcelona_story.title }}</h3><p>{{ rodri_barcelona_story.date | date: "%B %-d, %Y" }}</p></a></li>{% endif %}
+        {% assign soccer_sidebar_number = 0 %}
+        {% if euro_weekend_recap_story %}
+          {% assign soccer_sidebar_number = soccer_sidebar_number | plus: 1 %}
+          <li><span class="soccer-sidebar-number">{{ soccer_sidebar_number | prepend: '0' | slice: -2, 2 }}</span><a href="{{ euro_weekend_recap_story.url | relative_url }}"><small>European Weekend Recap</small><h3>{{ euro_weekend_recap_story.title }}</h3><p>{{ euro_weekend_recap_story.date | date: "%B %-d, %Y" }}</p></a></li>
+        {% endif %}
+        {% assign show_power_rankings_story = true %}
+        {% assign show_euro_team_of_week_story = true %}
+        {% if euro_weekend_recap_story %}
+          {% if power_rankings_story.date <= euro_weekend_recap_story.date %}{% assign show_power_rankings_story = false %}{% endif %}
+          {% if euro_team_of_week_story.date <= euro_weekend_recap_story.date %}{% assign show_euro_team_of_week_story = false %}{% endif %}
+        {% endif %}
+        {% if power_rankings_story and show_power_rankings_story %}{% assign soccer_sidebar_number = soccer_sidebar_number | plus: 1 %}<li><span class="soccer-sidebar-number">{{ soccer_sidebar_number | prepend: '0' | slice: -2, 2 }}</span><a href="{{ power_rankings_story.url | relative_url }}"><small>European Power Rankings</small><h3>{{ power_rankings_story.title }}</h3><p>{{ power_rankings_story.date | date: "%B %-d, %Y" }}</p></a></li>{% endif %}
+        {% if euro_team_of_week_story and show_euro_team_of_week_story and euro_team_of_week_story.url != soccer_feature.url %}{% assign soccer_sidebar_number = soccer_sidebar_number | plus: 1 %}<li><span class="soccer-sidebar-number">{{ soccer_sidebar_number | prepend: '0' | slice: -2, 2 }}</span><a href="{{ euro_team_of_week_story.url | relative_url }}"><small>European Team of the Week</small><h3>{{ euro_team_of_week_story.title }}</h3><p>{{ euro_team_of_week_story.date | date: "%B %-d, %Y" }}</p></a></li>{% endif %}
+        {% if usmnt_match_recap_story and usmnt_match_recap_story.url != soccer_feature.url %}{% assign soccer_sidebar_number = soccer_sidebar_number | plus: 1 %}<li><span class="soccer-sidebar-number">{{ soccer_sidebar_number | prepend: '0' | slice: -2, 2 }}</span><a href="{{ usmnt_match_recap_story.url | relative_url }}"><small>USMNT Match Recap</small><h3>{{ usmnt_match_recap_story.title }}</h3><p>{{ usmnt_match_recap_story.date | date: "%B %-d, %Y" }}</p></a></li>{% endif %}
+        {% if champions_league_recap_story and champions_league_recap_story.url != soccer_feature.url %}{% assign soccer_sidebar_number = soccer_sidebar_number | plus: 1 %}<li><span class="soccer-sidebar-number">{{ soccer_sidebar_number | prepend: '0' | slice: -2, 2 }}</span><a href="{{ champions_league_recap_story.url | relative_url }}"><small>Champions League</small><h3>{{ champions_league_recap_story.title }}</h3><p>{{ champions_league_recap_story.date | date: "%B %-d, %Y" }}</p></a></li>{% endif %}
+        {% if barcelona_breaking_story %}{% assign soccer_sidebar_number = soccer_sidebar_number | plus: 1 %}<li><span class="soccer-sidebar-number">{{ soccer_sidebar_number | prepend: '0' | slice: -2, 2 }}</span><a href="{{ barcelona_breaking_story.url | relative_url }}"><small>Barcelona</small><h3>{{ barcelona_breaking_story.title }}</h3><p>{{ barcelona_breaking_story.date | date: "%B %-d, %Y" }}</p></a></li>{% endif %}
+        {% if previous_champions_league_recap_story %}{% assign soccer_sidebar_number = soccer_sidebar_number | plus: 1 %}<li><span class="soccer-sidebar-number">{{ soccer_sidebar_number | prepend: '0' | slice: -2, 2 }}</span><a href="{{ previous_champions_league_recap_story.url | relative_url }}"><small>Champions League</small><h3>{{ previous_champions_league_recap_story.title }}</h3><p>{{ previous_champions_league_recap_story.date | date: "%B %-d, %Y" }}</p></a></li>{% endif %}
+        {% if previous_barcelona_story %}{% assign soccer_sidebar_number = soccer_sidebar_number | plus: 1 %}<li><span class="soccer-sidebar-number">{{ soccer_sidebar_number | prepend: '0' | slice: -2, 2 }}</span><a href="{{ previous_barcelona_story.url | relative_url }}"><small>Barcelona</small><h3>{{ previous_barcelona_story.title }}</h3><p>{{ previous_barcelona_story.date | date: "%B %-d, %Y" }}</p></a></li>{% endif %}
+        {% if premier_league_weekly_recap_story %}{% assign soccer_sidebar_number = soccer_sidebar_number | plus: 1 %}<li><span class="soccer-sidebar-number">{{ soccer_sidebar_number | prepend: '0' | slice: -2, 2 }}</span><a href="{{ premier_league_weekly_recap_story.url | relative_url }}"><small>Premier League</small><h3>{{ premier_league_weekly_recap_story.title }}</h3><p>{{ premier_league_weekly_recap_story.date | date: "%B %-d, %Y" }}</p></a></li>{% endif %}
+        {% if rodri_barcelona_story %}{% assign soccer_sidebar_number = soccer_sidebar_number | plus: 1 %}<li><span class="soccer-sidebar-number">{{ soccer_sidebar_number | prepend: '0' | slice: -2, 2 }}</span><a href="{{ rodri_barcelona_story.url | relative_url }}"><small>Barcelona</small><h3>{{ rodri_barcelona_story.title }}</h3><p>{{ rodri_barcelona_story.date | date: "%B %-d, %Y" }}</p></a></li>{% endif %}
       </ol>
     </aside>
   </div>
