@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T02:51:29Z",
-  "as_of": "2026-12-15",
+  "generated_at": "2026-12-16T02:41:51Z",
+  "as_of": "2026-12-16",
   "season": 2026,
   "season_label": "2026-27",
   "team": {
@@ -6103,8 +6103,8 @@
   "injuries": [],
   "rotation": {
     "window_days": 21,
-    "window_start": "2026-11-24",
-    "window_end": "2026-12-15",
+    "window_start": "2026-11-25",
+    "window_end": "2026-12-16",
     "matches_in_window": 6,
     "available_minutes": 540,
     "players": [
