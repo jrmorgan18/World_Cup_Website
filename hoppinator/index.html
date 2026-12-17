@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Hoppinator — Dual Eights</title>
+<meta name="description" content="Think of any player from Europe’s big five leagues, from 2012–13 to this season. The Hoppinator works out who it is.">
+<meta name="theme-color" content="#101b66">
+<meta property="og:site_name" content="Dual Eights">
+<meta property="og:type" content="website">
+<meta property="og:title" content="The Hoppinator: a Dual Eights game">
+<meta property="og:description" content="Think of any player from Europe’s big five leagues. Survive 20 questions and you’ve scored a golazo.">
+<meta property="og:url" content="https://dualeights.com/hoppinator/">
+<link rel="canonical" href="https://dualeights.com/hoppinator/">
+<meta property="og:image" content="https://dualeights.com/hoppinator/share.png">
+<meta property="og:image:alt" content="A cartoon footballer rising out of a gold trophy, next to the words The Hoppinator, a Dual Eights game">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232340c7'/%3E%3Cpath d='M9 7h14v6a7 7 0 0 1-14 0zM14 19h4v4h3v3H11v-3h3z' fill='%23ffc83d'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css?v=3">
+</head>
+<body>
+<svg width="0" height="0" class="defs" aria-hidden="true"><defs>
+  <symbol id="de" viewBox="0 0 40 40">
+    <path d="M20 1.200L38.800 20 20 38.800 1.200 20z" fill="#0b0b0c" stroke="#77777d" stroke-width="1"/>
+    <path d="M19 3.200h2l1 1V28.300H10l-1-1.100V12.600z" fill="#f75f00"/><path d="M18.200 11.800h11.900l1.200 1.200v14.200L20 38l-1.800-1.800z" fill="#562eb5"/>
+    <path d="M12.700 11.500h3.200c1.400 0 1.900.7 1.900 2v4.400c0 1.300-.5 2-1.900 2h-3.200zm2 1.500v5.400h.6c.4 0 .6-.2.600-.6v-4.200c0-.4-.2-.6-.6-.6zM22.700 20.700h3.900v1.700h-1.900v2.100h1.700v1.600h-1.700v1.300h1.900v1.700h-3.900z" fill="#fff" fill-rule="evenodd"/>
+  </symbol>
+  <symbol id="ball" viewBox="0 0 40 40">
+    <circle cx="20" cy="20" r="18" style="fill:var(--ball,#fff)" stroke="#0e1640" stroke-width="2.5"/>
+    <path d="M20 12.5l7.2 5.2-2.8 8.4h-8.8l-2.8-8.4z" fill="#0e1640"/>
+    <path d="M20 12.5V5M27.2 17.7l7.500-2.700M24.400 26.100l4.600 6.400M15.600 26.100L11 32.500M12.800 17.700L5.300 15" stroke="#0e1640" stroke-width="2.200"/>
+    <path d="M14 3.500l6 4 6-4a18 18 0 0 0-12 0zM36.800 13l-3.300 6 4 5a18 18 0 0 0-.7-11zM31.800 33.500l-5.800-.500-2.500 4.500a18 18 0 0 0 8.300-4zM16.500 37.500L14 33l-5.800.5a18 18 0 0 0 8.300 4zM2.500 24l4-5-3.300-6a18 18 0 0 0-.7 11z" fill="#0e1640"/>
+  </symbol>
+</defs></svg>
+
+<div class="arena">
+  <svg class="scene" viewBox="0 0 1440 640" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <defs>
+      <radialGradient id="glow"><stop offset="0" stop-color="#b9c8ff" stop-opacity=".55"/><stop offset=".35" stop-color="#7d95ff" stop-opacity=".2"/><stop offset="1" stop-color="#7d95ff" stop-opacity="0"/></radialGradient>
+      <linearGradient id="dim" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#101b66" stop-opacity=".85"/><stop offset="1" stop-color="#101b66" stop-opacity=".1"/></linearGradient>
+      <pattern id="crowd" width="168" height="80" patternUnits="userSpaceOnUse">
+        <g fill="#3753d8"><circle cx="12" cy="12" r="7.500"/><circle cx="60" cy="12" r="7.500"/><circle cx="108" cy="12" r="7.500"/><circle cx="48" cy="32" r="7.500"/><circle cx="120" cy="32" r="7.500"/><circle cx="144" cy="32" r="7.500"/><circle cx="12" cy="52" r="7.500"/><circle cx="84" cy="52" r="7.500"/><circle cx="156" cy="52" r="7.500"/><circle cx="24" cy="72" r="7.500"/><circle cx="96" cy="72" r="7.500"/></g>
+        <g fill="#4a66e6"><circle cx="36" cy="12" r="7.500"/><circle cx="132" cy="12" r="7.500"/><circle cx="24" cy="32" r="7.500"/><circle cx="96" cy="32" r="7.500"/><circle cx="60" cy="52" r="7.500"/><circle cx="132" cy="52" r="7.500"/><circle cx="48" cy="72" r="7.500"/><circle cx="144" cy="72" r="7.500"/></g>
+        <g fill="#7188f5"><circle cx="84" cy="12" r="7.500"/><circle cx="36" cy="52" r="7.500"/><circle cx="120" cy="72" r="7.500"/></g>
+        <circle cx="72" cy="32" r="7.500" fill="#c9a545"/><circle cx="108" cy="52" r="7.500" fill="#a9b6ff"/><circle cx="72" cy="72" r="7.500" fill="#3753d8"/><circle cx="156" cy="12" r="7.500" fill="#3753d8"/>
+      </pattern>
+      <g id="tower">
+        <ellipse cx="0" cy="84" rx="330" ry="250" fill="url(#glow)"/>
+        <path d="M-5 110H5l9 330h-28z" fill="#0c1450"/><rect x="-44" y="50" width="88" height="66" rx="8" fill="#0c1450"/>
+        <g fill="#fff8dc"><circle cx="-30" cy="65" r="6.500"/><circle cx="-10" cy="65" r="6.500"/><circle cx="10" cy="65" r="6.500"/><circle cx="30" cy="65" r="6.500"/><circle cx="-30" cy="83" r="6.500"/><circle cx="-10" cy="83" r="6.500"/><circle cx="10" cy="83" r="6.500"/><circle cx="30" cy="83" r="6.500"/><circle cx="-30" cy="101" r="6.500"/><circle cx="-10" cy="101" r="6.500"/><circle cx="10" cy="101" r="6.500"/><circle cx="30" cy="101" r="6.500"/></g>
+      </g>
+      <path id="tier" d="M-600 300C0 250 1440 250 2040 300V470H-600z"/>
+    </defs>
+    <use href="#tower" x="1155"/>
+    <use href="#tier" fill="#2139b4"/><use href="#tier" fill="url(#crowd)"/><use href="#tier" fill="url(#dim)"/>
+    <path d="M-600 292C0 242 1440 242 2040 292v16C1440 258 0 258-600 308z" fill="#0c1450"/>
+    <path d="M-600 470h2640v170H-600z" fill="#2a45c8"/><path d="M-600 470h2640v170H-600z" fill="url(#crowd)"/><path d="M-600 470h2640v90H-600z" fill="url(#dim)"/>
+    <path d="M-600 448h2640v22H-600z" fill="#0c1450"/>
+  </svg>
+
+  <header class="bar">
+    <div class="names"><button class="brand" id="home" type="button">The Hoppinator</button><a class="by" href="https://dualeights.com/soccer/" data-from="header">A Dual Eights game</a></div>
+    <nav>
+      <button class="plain" id="open-how" type="button">How to play</button>
+      <button class="plain" id="open-album" type="button">Your album</button>
+    </nav>
+  </header>
+
+  <main class="stage">
+    <div class="side">
+    <button class="score" id="score" type="button">
+      <span><small>You</small><b id="score-you">0</b></span>
+      <span><small>Hoppinator</small><b id="score-him">0</b></span>
+    </button>
+    <div class="genie" id="genie" data-mood="idle" aria-hidden="true">
+      <svg viewBox="0 0 360 480">
+        <defs>
+          <linearGradient id="wisp" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5fd0b0"/><stop offset="1" stop-color="#2a9a83"/></linearGradient>
+          <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffe08a"/><stop offset=".45" stop-color="#ffc83d"/><stop offset="1" stop-color="#e79f14"/></linearGradient>
+          <path id="torso" d="M140 210c-26 8-44 14-50 32 2 28 12 48 18 82h144c6-34 16-54 18-82-6-18-24-24-50-32-12 14-68 14-80 0z"/>
+          <path id="face" d="M118 98c0-34 26-52 62-52s62 18 62 52v38c0 24-9 42-24 55-11 10-24 14-38 14s-27-4-38-14c-15-13-24-31-24-55z"/>
+          <g id="ears"><ellipse cx="113" cy="138" rx="12" ry="18"/><ellipse cx="247" cy="138" rx="12" ry="18"/></g>
+          <g id="curls"><circle cx="130" cy="66" r="17"/><circle cx="140" cy="46" r="19"/><circle cx="160" cy="30" r="20"/><circle cx="186" cy="23" r="20"/><circle cx="210" cy="34" r="19"/><circle cx="227" cy="52" r="17"/><circle cx="230" cy="70" r="14"/><circle cx="160" cy="56" r="24"/><circle cx="194" cy="52" r="26"/><circle cx="150" cy="76" r="14"/><circle cx="172" cy="78" r="13"/><circle cx="192" cy="78" r="14"/><circle cx="213" cy="74" r="15"/></g>
+          <clipPath id="torso-clip"><path d="M140 210c-26 8-44 14-50 32 2 28 12 48 18 82h144c6-34 16-54 18-82-6-18-24-24-50-32-12 14-68 14-80 0z"/></clipPath>
+          <clipPath id="sash-clip"><path d="M105 306c40 14 110 14 150 0l2 24c-40 15-114 15-154 0z"/></clipPath>
+          <clipPath id="face-clip"><path d="M118 98c0-34 26-52 62-52s62 18 62 52v38c0 24-9 42-24 55-11 10-24 14-38 14s-27-4-38-14c-15-13-24-31-24-55z"/></clipPath>
+          <clipPath id="cup-clip"><path d="M108 372h144c2 46-20 72-52 78h-40c-32-6-54-32-52-78z"/></clipPath>
+        </defs>
+        <ellipse class="shadow" cx="180" cy="470" rx="92" ry="8" fill="#0e1640" opacity=".35"/>
+        <g class="hopper">
+          <g class="float">
+            <!-- white sticker edge, drawn first so it only shows round the outside -->
+            <g fill="#fff" stroke="#fff" stroke-width="13" stroke-linejoin="round" stroke-linecap="round">
+              <use href="#torso"/><path d="M106 322h148c-8 26-40 30-46 56h-52c2-28-42-30-50-56z"/>
+              <g fill="none"><path d="M106 242 84 266M254 242l30 25" stroke-width="53" stroke-linecap="butt"/><path d="M106 242 66 286l46 26M254 242l38 32 36-44" stroke-width="38"/></g>
+              <path d="M312 222c8 8 34 8 42-2l-10 18h-24z"/>
+            </g>
+            <g class="head" fill="#fff" stroke="#fff" stroke-width="13" stroke-linejoin="round"><use href="#face"/><use href="#curls"/><use href="#ears"/></g>
+
+            <!-- smoke -->
+            <path d="M106 322h148c-8 26-40 30-46 68h-52c2-40-42-42-50-68z" fill="url(#wisp)"/>
+            <path d="M136 346c24 12 62 12 88-2M154 364c16 6 36 6 52-2" fill="none" stroke="#8ee8cf" stroke-width="5" stroke-linecap="round" opacity=".7"/>
+
+            <!-- arms: one hand on his hip, one under the ball -->
+            <path d="M106 242 66 286l46 26" fill="none" stroke="#e2a880" stroke-width="25" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M254 242l38 32 36-44" fill="none" stroke="#f4c8a4" stroke-width="25" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M312 221c8 9 34 8 43-2 3 8-4 17-12 21l-20 2c-8-5-13-13-11-21z" fill="#f4c8a4"/><path d="M314 224c10 7 28 6 38-1" fill="none" stroke="#dc9f76" stroke-width="3" stroke-linecap="round"/>
+            <path d="M304 240l20 16" stroke="#ffc83d" stroke-width="10"/>
+            <path d="M110 238 84 266" stroke="#123f96" stroke-width="40"/><path d="M250 238l34 29" stroke="#2a66d8" stroke-width="40"/>
+            <path d="M69.500 252.500l29 27M297 252l-26 30" stroke="#fff" stroke-width="6"/>
+
+            <!-- shirt -->
+            <use href="#torso" fill="#1d55c4"/>
+            <g clip-path="url(#torso-clip)"><path d="M86 226c18 30 22 62 24 100H84zM236 214c14 34 8 76-6 112h50V214z" fill="#123f96" opacity=".6"/><path d="M118 236c10 24 12 50 10 84" fill="none" stroke="#5c90f2" stroke-width="5" stroke-linecap="round" opacity=".7"/></g>
+            <text x="181" y="302" text-anchor="middle" fill="#fff" style="font:700 62px var(--display);font-stretch:75%">43</text>
+
+            <!-- sash, one colour per league -->
+            <path d="M222 326l27-8 16 48-28 8z" fill="#0f9d58"/><path d="M228 344l27-8 5 14-28 8z" fill="#fff"/><path d="M232 357l28-8 5 17-28 8z" fill="#ffc83d"/>
+            <g clip-path="url(#sash-clip)"><path d="M96 300h36v50H96z" fill="#7b3fe4"/><path d="M132 300h32v50h-32z" fill="#e4002b"/><path d="M164 300h32v50h-32z" fill="#ffc83d"/><path d="M196 300h32v50h-32z" fill="#fff"/><path d="M228 300h36v50h-36z" fill="#0f9d58"/><path d="M96 328c44 14 124 14 168 0v24H96z" fill="#0e1640" opacity=".16"/></g>
+            <circle cx="112" cy="311" r="15" fill="#e2a880"/><path d="M106 303l14 2M104 311l15 2M106 319l12 1" stroke="#c98a62" stroke-width="3" stroke-linecap="round"/>
+
+            <!-- neck and collar -->
+            <path d="M152 186h56v30c-6 12-18 18-28 24-10-6-22-12-28-24z" fill="#f4c8a4"/><path d="M152 190h56v10c-16 16-40 16-56 0z" fill="#c98a62" opacity=".75"/>
+            <path d="M146 206c4 16 20 24 34 32 14-8 30-16 34-32l9 6c-3 22-25 33-43 42-18-9-40-20-43-42z" fill="#fff"/><path d="M143 213c6 18 23 26 37 34 14-8 31-16 37-34" fill="none" stroke="#1d55c4" stroke-width="2.500"/>
+
+            <g class="head">
+              <use href="#ears" fill="#eab48b"/><path d="M108 130c-5 2-4 14 3 18M252 130c5 2 4 14-3 18" fill="none" stroke="#c98a62" stroke-width="4" stroke-linecap="round"/>
+              <use href="#face" fill="#f4c8a4"/>
+              <g clip-path="url(#face-clip)">
+                <path d="M228 80h30v130h-84c34-10 60-50 54-130z" fill="#dc9f76" opacity=".5"/>
+                <path d="M110 70h140v22c-40 16-100 16-140 0z" fill="#b97a52" opacity=".4"/>
+                <ellipse cx="136" cy="160" rx="13" ry="8" fill="#f08a6c" opacity=".4"/><ellipse cx="224" cy="160" rx="13" ry="8" fill="#f08a6c" opacity=".4"/>
+                <!-- short back and sides -->
+                <path d="M112 128V50h34c-4 18-16 26-19 44-1 12-2 24-5 34zM248 128V50h-34c4 18 16 26 19 44 1 12 2 24 5 34z" fill="#4b2d1a"/>
+              </g>
+              <g class="eyes open"><ellipse cx="153" cy="136" rx="14" ry="14.500" fill="#fff"/><ellipse cx="207" cy="136" rx="14" ry="14.500" fill="#fff"/><g class="pupils"><circle cx="155" cy="137" r="8" fill="#2c1a10"/><circle cx="205" cy="137" r="8" fill="#2c1a10"/><circle cx="158" cy="134" r="2.700" fill="#fff"/><circle cx="208" cy="134" r="2.700" fill="#fff"/></g></g>
+              <g class="eyes glad" fill="none" stroke="#2c1a10" stroke-width="6" stroke-linecap="round"><path d="M140 139c5-11 21-11 26 0M194 139c5-11 21-11 26 0"/></g>
+              <g class="brows" fill="none" stroke="#3a2213" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"><path class="bl" d="M136 115c8-5 18-6 30-2"/><path class="br" d="M194 113c12-4 22-3 30 2"/></g>
+              <path d="M184 134c0 10 9 19 5 26-3 5-12 5-17 2" fill="none" stroke="#c98a62" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+              <g class="mouth calm"><path d="M157 175c14 5 33 5 48-2-2 11-11 16-23 16s-22-5-25-14z" fill="#fff" stroke="#6b3324" stroke-width="3.500" stroke-linejoin="round"/></g>
+              <g class="mouth grin"><path d="M150 171c18 5 42 5 60 0 0 18-12 28-30 28s-30-10-30-28z" fill="#6b1f1a"/><path d="M154 173c16 4 36 4 52 0-1 5-3 8-5 9-12 3-30 3-42 0-2-2-4-5-5-9z" fill="#fff"/><path d="M166 195c8-7 20-7 28 0-8 5-20 5-28 0z" fill="#f2786d"/></g>
+              <ellipse class="mouth gasp" cx="181" cy="183" rx="10" ry="11" fill="#6b1f1a"/>
+
+              <!-- the curls -->
+              <use href="#curls" fill="#6e4528"/>
+              <path d="M126 72c2-12 12-18 22-14M214 76c12 2 20-6 20-16M158 78c-2-12 6-20 18-18M192 76c-4-12 4-22 16-20M146 40c8-8 18-6 22 2M190 40c2-10 14-14 22-6" fill="none" stroke="#472a17" stroke-width="5" stroke-linecap="round"/>
+              <path d="M134 56c2-10 10-16 20-14M166 26c8-8 20-6 24 2M206 28c10-2 18 6 18 14M172 50c4-9 16-11 22-3M222 54c6 2 9 8 8 14M142 74c2-6 6-9 12-9M204 70c2-5 7-8 12-6" fill="none" stroke="#b17d47" stroke-width="5" stroke-linecap="round"/>
+            </g>
+          </g>
+          <g transform="translate(334 168)"><g class="spin-ball"><use href="#ball" x="-26" y="-26" width="52" height="52"/></g></g>
+          <!-- the cup he lives in -->
+          <path d="M118 388c-40-10-58 8-48 32 8 18 36 26 62 22M242 388c40-10 58 8 48 32-8 18-36 26-62 22" fill="none" stroke="#c9860f" stroke-width="13"/><path d="M116 385c-38-9-54 8-46 30M244 385c38-9 54 8 46 30" fill="none" stroke="#ffd768" stroke-width="4" stroke-linecap="round"/>
+          <path d="M108 372h144c2 46-20 72-52 78h-40c-32-6-54-32-52-78z" fill="url(#gold)"/>
+          <g clip-path="url(#cup-clip)"><path class="glint" d="M60 360h22L56 460H34z" fill="#fff" opacity=".65"/></g>
+          <path d="M180 392l5.500 11 12 1.700-8.700 8.500 2 12-10.800-5.700-10.800 5.700 2-12-8.700-8.500 12-1.700z" fill="#c9860f"/>
+          <ellipse cx="180" cy="372" rx="74" ry="10" fill="#9a6306"/><path d="M106 372a74 10 0 0 0 148 0" fill="none" stroke="#ffe39a" stroke-width="4"/>
+          <path d="M140 448h80l10 22H130z" fill="#18225f"/><rect x="154" y="455" width="52" height="9" rx="2" fill="#ffc83d"/>
+        </g>
+      </svg>
+    </div>
+    </div>
+
+    <section class="card" id="card"><p class="lead">Opening my files…</p></section>
+  </main>
+</div>
+
+<footer class="ground">
+  <div class="boards" aria-hidden="true"><span>Premier League</span><span>La Liga</span><span>Serie A</span><span>Bundesliga</span><span>Ligue 1</span></div>
+  <div class="pitch"><p><b>A <a href="https://dualeights.com/soccer/" data-from="footer">Dual Eights</a> game.</b> It’s unofficial. The name and the cartoon are a tribute to Matthew Hoppe, who isn’t involved and hasn’t endorsed it. Nor has any league or club. Player data: <a href="https://github.com/dcaribou/transfermarkt-datasets">transfermarkt-datasets</a> to 2025–26, and <a href="https://www.kaggle.com/datasets/hubertsidorowicz/football-players-stats-2026-2027">Hubert Sidorowicz</a> (from FBref) for this season to mid-December 2026. We count games and clicks with Google Analytics.</p></div>
+</footer>
+
+<dialog id="how" aria-labelledby="how-title">
+  <h2 id="how-title" tabindex="-1" autofocus>How to play</h2>
+  <ul>
+    <li>Think of a man who has played at least one league game in the Premier League, La Liga, Serie A, the Bundesliga or Ligue 1 since the start of 2012–13. My files run to mid-December 2026, so this season’s new arrivals are in.</li>
+    <li>Answer for that stretch only. If he left Arsenal in 2011, that doesn’t count here.</li>
+    <li>“Probably” and “Don’t know” are fine, and a wrong answer or two won’t throw me off. Open “My answers” to change one you regret.</li>
+    <li>I get 20 questions and can guess whenever I like. After question 20 I get one last shot. If I still can’t name him, you’ve scored a <b>golazo</b>.</li>
+    <li>Tell me who it was and VAR checks your answers. Up to two wrong ones are fine, and so are ten “Don’t knows”. Any more and it’s ruled out.</li>
+    <li>Golazos go in the net in your album. Every third one earns a gold hat-trick ball.</li>
+    <li>On a keyboard, press 1 to 5 to answer and Backspace to go back.</li>
+  </ul>
+  <h3 class="sub">Why “Hoppinator”?</h3>
+  <p>In January 2021 a 19-year-old American called Matthew Hoppe scored a hat-trick for Schalke and ended their 30-game wait for a Bundesliga win. It takes a proper ball-knower to think of him, so the genie is a cartoon of him in his old number 43. He has nothing to do with this game.</p>
+  <p>There’s no AI in here either. I keep score of how well every player fits your answers, then ask whatever should narrow it down the most.</p>
+  <form method="dialog"><button class="main">Got it</button></form>
+</dialog>
+<dialog id="album" class="wide" aria-labelledby="album-title"><h2 id="album-title" tabindex="-1" autofocus>Your album</h2><div id="album-body"></div><form method="dialog"><button class="main">Close</button></form></dialog>
+<dialog id="answers" aria-labelledby="answers-title"><h2 id="answers-title" tabindex="-1" autofocus>Your answers</h2><p class="copy">Change any you got wrong and I’ll rethink.</p><div id="answers-body"></div><form method="dialog"><button class="main">Back to the game</button></form></dialog>
+
+<noscript>The Hoppinator needs JavaScript to run.</noscript>
+<script src="data.js?v=3"></script>
+<script src="engine.js?v=3"></script>
+<script src="desk.js?v=3"></script>
+<script src="app.js?v=3"></script>
+</body>
+</html>
