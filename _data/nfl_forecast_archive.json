@@ -7137,6 +7137,25 @@
       "model_id": "depi-refit-2026-week6",
       "projection_id": "late-season-v1",
       "strength_scale": 1.48
+    },
+    {
+      "game_id": "2026_15_NYJ_ARI",
+      "season": 2026,
+      "week": 15,
+      "generated_at": "2026-12-17T17:23:50.181295+00:00",
+      "rating_week": 14,
+      "home_margin": -0.6326680077945952,
+      "home_qb": "Kedon Slovis",
+      "away_qb": "Geno Smith",
+      "home_qb_id": "00-0039577",
+      "away_qb_id": "00-0030565",
+      "provenance": "Saved research forecast",
+      "published_before_kickoff": false,
+      "rating_week_complete": true,
+      "rating_games": 208,
+      "model_id": "depi-refit-2026-week6",
+      "projection_id": "late-season-v1",
+      "strength_scale": 1.48
     }
   ]
 }
