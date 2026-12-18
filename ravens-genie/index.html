@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#100729">
+  <title>Ravens Genie · A Dual Eights game</title>
+  <meta name="description" content="Think of a Baltimore Ravens game or play. Can you stump the Ravens Genie in 12 questions, or 20 in Superfan mode?">
+  <meta name="robots" content="noindex">
+  <meta property="og:title" content="Can you stump the Ravens Genie?">
+  <meta property="og:description" content="Pick a Ravens game or challenge Superfan mode with a single play.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://dualeights.com/ravens-genie/">
+  <meta property="og:image" content="https://dualeights.com/ravens-genie/raven.webp">
+  <meta property="og:image:alt" content="A cartoon raven in a purple jersey rising from a golden lamp">
+  <link rel="icon" href="raven.webp">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="data.js"></script>
+  <script defer src="engine.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <svg width="0" height="0" class="defs" aria-hidden="true">
+    <defs>
+      <symbol id="football" viewBox="0 0 48 48">
+        <g transform="rotate(-39 24 24)" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round">
+          <path d="M2 24C9 5 39 5 46 24C39 43 9 43 2 24Z"/>
+          <path d="M11 14Q16 24 11 34M37 14Q32 24 37 34M17 23H31M20 20V26M24 20V26M28 20V26" stroke-width="2.6"/>
+        </g>
+      </symbol>
+      <symbol id="stadium" viewBox="0 0 48 48">
+        <path d="M4 20L8 37Q24 45 40 37L44 20M4 20C4 12 44 12 44 20S4 28 4 20ZM15 27L16 39M33 27L32 39M24 28V40M24 14V3L34 6L24 9M8 16V8L14 10L8 12M40 16V8L46 10L40 12"/>
+      </symbol>
+      <symbol id="play" viewBox="0 0 48 48">
+        <circle cx="11" cy="36" r="6"/><circle cx="36" cy="36" r="6"/>
+        <path d="M5 8L15 18M15 8L5 18M22 36V25Q22 18 29 18H34Q39 18 39 12V5M32 11L39 4L46 11"/>
+      </symbol>
+      <symbol id="cup" viewBox="0 0 24 24">
+        <path d="M6 3H18V8Q18 15 12 16Q6 15 6 8ZM6 5H2Q2 12 7 12M18 5H22Q22 12 17 12M12 16V21M7 21H17"/>
+      </symbol>
+      <symbol id="help" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="10"/><path d="M9 9A3 3 0 1 1 14 11L12 13V14M12 17H12.01"/>
+      </symbol>
+      <symbol id="next" viewBox="0 0 24 24"><path d="M8 5L15 12L8 19" stroke-width="3.7"/></symbol>
+    </defs>
+  </svg>
+  <header>
+    <button id="home" aria-label="Ravens Genie home"><svg><use href="#football"/></svg><span>Ravens <em>Genie</em></span></button>
+    <button class="score" aria-label="See record" id="score">You <strong id="fan">0</strong><span>–</span><strong id="bird">0</strong> Genie</button>
+    <nav>
+      <button id="rules"><svg><use href="#help"/></svg>How to play</button>
+      <button id="history"><svg><use href="#cup"/></svg>My wins</button>
+    </nav>
+  </header>
+  <main>
+    <div class="mascot"><img src="raven.webp" alt="A cartoon raven genie emerging from a golden lamp"></div>
+    <section id="board" aria-live="polite" tabindex="-1">
+      <div class="bubble"><h2>Loading Ravens Genie…</h2>
+        <p class="details">If the game doesn’t appear, enable JavaScript and <a href="./index.html">reload</a>.</p>
+      </div>
+    </section>
+  </main>
+  <footer>A Dual Eights game <span>•</span> Unofficial Ravens fan game</footer>
+
+  <template id="menu">
+    <div class="bubble welcome">
+      <h1>Can you <em>stump me?</em></h1>
+      <p>Think of a Ravens game or play.<br>I’ll try to read your mind.</p>
+    </div>
+    <button class="mode purple" id="game">
+      <svg class="icon"><use href="#stadium"/></svg>
+      <span><b>Guess the Game</b><small>1996–2026 · 12 questions</small></span>
+      <svg><use href="#next"/></svg>
+    </button>
+    <button class="mode gold" id="superfan">
+      <svg class="icon"><use href="#play"/></svg>
+      <span><b>Guess the Play <i>Superfan</i></b><small>1999–2026 · 20 questions</small></span>
+      <svg><use href="#next"/></svg>
+    </button>
+  </template>
+
+  <dialog id="modal" aria-labelledby="dialogTitle">
+    <div class="dialogHead">
+      <h2 id="dialogTitle"></h2>
+      <button id="close" aria-label="Close">×</button>
+    </div>
+    <div id="content"></div>
+  </dialog>
+  <template id="instructions">
+    <p>Pick a memory and keep it secret. I get up to three guesses. My third guess or my guess at the question limit is final.</p>
+    <h3>Guess the Game</h3>
+    <p>Think of a Baltimore regular-season or playoff game from 1996 through December 13, 2026. I get 12 questions.</p>
+    <h3>Guess the Play · Superfan</h3>
+    <p>Pick a play by either team from Week 2 of 1999 through December 13, 2026. I get 20 questions. Runs, passes, kicks, returns, sacks and penalties count. Timeouts and reviews are excluded.</p>
+    <p>Use the season year for playoff games. The clock refers to the start of the play. For a play erased by a penalty, answer using the official result. Choose “Don’t know” when you’re unsure. You can review and change earlier answers.</p>
+    <h3>Scoring</h3>
+    <p>If I miss, find your pick in the archive. You win with up to two answers that disagree with the record and up to half marked “Don’t know”. Otherwise it’s a draw. Wins are saved in this browser.</p>
+    <p class="fine">Keys 1–5 answer questions. Backspace takes you back one question.</p>
+    <p class="fine">Game data adapted from <a href="https://github.com/nflverse/nflverse-data" target="_blank" rel="noopener">nflverse</a> (<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>) and the <a href="https://www.baltimoreravens.com/schedule/1996/" target="_blank" rel="noopener">Ravens archives</a>. Historical records can contain errors. Unofficial fan game.</p>
+  </template>
+</body>
+</html>
