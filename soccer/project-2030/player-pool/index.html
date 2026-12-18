@@ -115,3 +115,19 @@ section_theme: project
     <a class="de-button de-button--light" href="https://jrmorgan18.github.io/USMNT_Roster_Site/" target="_blank" rel="noopener">Open roster builder <span>&rarr;</span></a>
   </footer>
 </section>
+
+<style>.pool-player-card { scroll-margin-top: calc(var(--header-height) + 64px); }</style>
+<script>
+  /* A link to one player, such as #player-ricardo-pepi, opens his group and card. */
+  (function () {
+    function openFromHash() {
+      var card = /^#player-/.test(location.hash) && document.getElementById(location.hash.slice(1));
+      if (!card) return;
+      for (var node = card; node; node = node.parentElement) if (node.tagName === 'DETAILS') node.open = true;
+      card.scrollIntoView({ block: 'start', behavior: 'instant' });
+    }
+    openFromHash();
+    window.addEventListener('load', openFromHash);
+    window.addEventListener('hashchange', openFromHash);
+  })();
+</script>
