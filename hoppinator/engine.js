@@ -80,12 +80,11 @@
 
     next() {
       const { N, matrix, Q } = this.f, w = this.w;
-      const asked = new Set(this.log.map(x => x.q)), idk = {}, used = {}, group = f => (f === "first" || f === "last" || f === "born" ? "when" : f);
+      const asked = new Set(this.log.map(x => x.q)), idk = {}, group = f => (f === "first" || f === "last" || f === "born" ? "when" : f);
       const recent = this.log.slice(-2).map(x => group(Q[x.q].f));
       for (const { q, a } of this.log) {
         const f = Q[q].f;
         if (!f) continue;
-        used[group(f)] = (used[group(f)] || 0) + 1;
         if (a === "unsure") idk[f] = (idk[f] || 0) + 1;
       }
       // Only look at players who still matter.
@@ -97,12 +96,14 @@
         const q = Q[qi], off = qi * N, p = q.p, H = q.H;
         let s = 0, py = 0, h = 0;
         for (let k = 0; k < order.length; k++) { const i = order[k], v = matrix[off + i], x = w[i]; s += x; py += x * p[v]; h += x * H[v]; }
-        let gain = (entropy(py / s) - h / s) * q.w;
+        // Pure information gain. Weighting by how well-known a question is (q.w) cost accuracy in testing;
+        // "don't know" answers are already handled by the penalty below.
+        let gain = entropy(py / s) - h / s;
         if (q.f) {
           if (idk[q.f] && q.f !== "club" && q.f !== "nat") gain *= Math.pow(0.55, idk[q.f]);
-          const f = group(q.f);
-          if (recent[recent.length - 1] === f) gain *= 0.75;            // keep the conversation moving
-          if (f === "when" && used.when) gain *= Math.pow(0.88, used.when);
+          // Keep the conversation moving: rarely the same topic twice running. Era questions aren't rationed
+          // beyond that, because they narrow things down better than almost anything else.
+          if (recent[recent.length - 1] === group(q.f)) gain *= 0.75;
         }
         ranked.push([gain, qi]);
       }
