@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T16:47:11Z",
-  "as_of": "2026-12-18",
+  "generated_at": "2026-12-19T15:55:20Z",
+  "as_of": "2026-12-19",
   "season": 2026,
   "benchmark_season": 2025,
   "efficiency_model": {
@@ -1435,7 +1435,7 @@
     }
   },
   "league_efficiency_rankings": {
-    "label": "Games through December 18",
+    "label": "Games through December 19",
     "sample_note": "Completed regular-season games; early-season sample",
     "teams": [
       {
@@ -1445,7 +1445,7 @@
         "full_name": "San Francisco 49ers",
         "record": "13-1",
         "value": 68.2,
-        "unrounded_value": 68.22409908342323,
+        "unrounded_value": 68.22409908342324,
         "offense_rank": 1,
         "defense_rank": 11,
         "special_teams_rank": 27
@@ -1469,7 +1469,7 @@
         "full_name": "Jacksonville Jaguars",
         "record": "9-4",
         "value": 64.4,
-        "unrounded_value": 64.3819985356483,
+        "unrounded_value": 64.38199853564831,
         "offense_rank": 8,
         "defense_rank": 5,
         "special_teams_rank": 12
@@ -1493,7 +1493,7 @@
         "full_name": "Chicago Bears",
         "record": "11-2",
         "value": 62.0,
-        "unrounded_value": 62.0242762527681,
+        "unrounded_value": 62.024276252768104,
         "offense_rank": 9,
         "defense_rank": 8,
         "special_teams_rank": 1
@@ -1505,7 +1505,7 @@
         "full_name": "Kansas City Chiefs",
         "record": "9-4",
         "value": 62.0,
-        "unrounded_value": 61.988047475305365,
+        "unrounded_value": 61.98804747530536,
         "offense_rank": 5,
         "defense_rank": 7,
         "special_teams_rank": 31
@@ -1517,7 +1517,7 @@
         "full_name": "Detroit Lions",
         "record": "10-3",
         "value": 60.2,
-        "unrounded_value": 60.216621920796996,
+        "unrounded_value": 60.21662192079697,
         "offense_rank": 2,
         "defense_rank": 23,
         "special_teams_rank": 5
@@ -1529,7 +1529,7 @@
         "full_name": "Minnesota Vikings",
         "record": "10-3",
         "value": 56.8,
-        "unrounded_value": 56.785952979142955,
+        "unrounded_value": 56.78595297914296,
         "offense_rank": 29,
         "defense_rank": 2,
         "special_teams_rank": 4
@@ -1541,7 +1541,7 @@
         "full_name": "Buffalo Bills",
         "record": "11-2",
         "value": 55.4,
-        "unrounded_value": 55.372151631002744,
+        "unrounded_value": 55.37215163100275,
         "offense_rank": 4,
         "defense_rank": 26,
         "special_teams_rank": 7
@@ -1553,7 +1553,7 @@
         "full_name": "Cincinnati Bengals",
         "record": "9-4",
         "value": 54.9,
-        "unrounded_value": 54.85787387313971,
+        "unrounded_value": 54.85787387313972,
         "offense_rank": 6,
         "defense_rank": 22,
         "special_teams_rank": 8
@@ -1577,7 +1577,7 @@
         "full_name": "Tampa Bay Buccaneers",
         "record": "5-8",
         "value": 53.4,
-        "unrounded_value": 53.374323199406234,
+        "unrounded_value": 53.37432319940622,
         "offense_rank": 23,
         "defense_rank": 6,
         "special_teams_rank": 6
@@ -1589,7 +1589,7 @@
         "full_name": "New England Patriots",
         "record": "7-6",
         "value": 50.2,
-        "unrounded_value": 50.23211251801602,
+        "unrounded_value": 50.23211251801601,
         "offense_rank": 11,
         "defense_rank": 14,
         "special_teams_rank": 10
@@ -1613,7 +1613,7 @@
         "full_name": "Cleveland Browns",
         "record": "8-5",
         "value": 47.1,
-        "unrounded_value": 47.099922432425174,
+        "unrounded_value": 47.09992243242517,
         "offense_rank": 19,
         "defense_rank": 10,
         "special_teams_rank": 21
@@ -1625,7 +1625,7 @@
         "full_name": "Houston Texans",
         "record": "5-8",
         "value": 46.0,
-        "unrounded_value": 45.960331075040614,
+        "unrounded_value": 45.96033107504061,
         "offense_rank": 21,
         "defense_rank": 12,
         "special_teams_rank": 11
@@ -1637,7 +1637,7 @@
         "full_name": "Pittsburgh Steelers",
         "record": "8-5",
         "value": 45.5,
-        "unrounded_value": 45.491940634678464,
+        "unrounded_value": 45.49194063467846,
         "offense_rank": 28,
         "defense_rank": 9,
         "special_teams_rank": 14
@@ -1649,7 +1649,7 @@
         "full_name": "Washington Commanders",
         "record": "6-6-1",
         "value": 44.6,
-        "unrounded_value": 44.60985612667826,
+        "unrounded_value": 44.609856126678274,
         "offense_rank": 17,
         "defense_rank": 15,
         "special_teams_rank": 13
@@ -1673,7 +1673,7 @@
         "full_name": "Baltimore Ravens",
         "record": "4-9",
         "value": 43.9,
-        "unrounded_value": 43.85061702710093,
+        "unrounded_value": 43.850617027100924,
         "offense_rank": 15,
         "defense_rank": 19,
         "special_teams_rank": 26
@@ -1685,7 +1685,7 @@
         "full_name": "Dallas Cowboys",
         "record": "5-8",
         "value": 43.5,
-        "unrounded_value": 43.46758513845189,
+        "unrounded_value": 43.467585138451895,
         "offense_rank": 3,
         "defense_rank": 30,
         "special_teams_rank": 18
@@ -1697,7 +1697,7 @@
         "full_name": "Green Bay Packers",
         "record": "7-6",
         "value": 43.3,
-        "unrounded_value": 43.30677967151726,
+        "unrounded_value": 43.306779671517255,
         "offense_rank": 12,
         "defense_rank": 17,
         "special_teams_rank": 30
@@ -1709,7 +1709,7 @@
         "full_name": "New York Jets",
         "record": "4-9",
         "value": 40.8,
-        "unrounded_value": 40.76144131963137,
+        "unrounded_value": 40.76144131963136,
         "offense_rank": 13,
         "defense_rank": 28,
         "special_teams_rank": 17
@@ -1733,7 +1733,7 @@
         "full_name": "Indianapolis Colts",
         "record": "4-9",
         "value": 40.2,
-        "unrounded_value": 40.16581480634797,
+        "unrounded_value": 40.16581480634796,
         "offense_rank": 25,
         "defense_rank": 16,
         "special_teams_rank": 22
@@ -1757,7 +1757,7 @@
         "full_name": "New Orleans Saints",
         "record": "3-10",
         "value": 35.1,
-        "unrounded_value": 35.111536018012,
+        "unrounded_value": 35.11153601801201,
         "offense_rank": 27,
         "defense_rank": 27,
         "special_teams_rank": 25
@@ -1793,7 +1793,7 @@
         "full_name": "Tennessee Titans",
         "record": "2-11",
         "value": 30.4,
-        "unrounded_value": 30.42415497286894,
+        "unrounded_value": 30.424154972868916,
         "offense_rank": 18,
         "defense_rank": 31,
         "special_teams_rank": 24
@@ -1805,7 +1805,7 @@
         "full_name": "Las Vegas Raiders",
         "record": "5-8",
         "value": 27.6,
-        "unrounded_value": 27.558960159259463,
+        "unrounded_value": 27.558960159259467,
         "offense_rank": 22,
         "defense_rank": 32,
         "special_teams_rank": 19
@@ -1817,7 +1817,7 @@
         "full_name": "Miami Dolphins",
         "record": "1-12",
         "value": 21.6,
-        "unrounded_value": 21.614553892997996,
+        "unrounded_value": 21.61455389299799,
         "offense_rank": 32,
         "defense_rank": 29,
         "special_teams_rank": 32
@@ -1965,13 +1965,13 @@
       {
         "source_label": "SumerSports",
         "source_url": "https://sumersports.com/players/wide-receiver/",
-        "period_label": "Updated Dec. 18, 2026",
+        "period_label": "Updated Dec. 19, 2026",
         "label": "Flowers YPRR",
         "value": "2.86",
         "rank": 4,
         "rank_group": "WR",
         "season": 2026,
-        "source_updated_at": "2026-12-18T09:23:42.950000+00:00",
+        "source_updated_at": "2026-12-19T09:41:06.926000+00:00",
         "routes": 349,
         "receiving_yards": 999,
         "qualified_receivers": 118,
@@ -2464,6 +2464,6 @@
       "url": "https://nflreadr.nflverse.com/articles/nflverse_data_schedule.html"
     },
     "license": "CC BY 4.0",
-    "retrieved_at": "2026-12-18T16:47:11Z"
+    "retrieved_at": "2026-12-19T15:55:20Z"
   }
 }
