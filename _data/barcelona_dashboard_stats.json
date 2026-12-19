@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T13:27:02Z",
-  "as_of": "2026-12-18",
+  "generated_at": "2026-12-19T12:50:03Z",
+  "as_of": "2026-12-19",
   "season": 2026,
   "season_label": "2026-27",
   "team": {
@@ -6103,8 +6103,8 @@
   "injuries": [],
   "rotation": {
     "window_days": 21,
-    "window_start": "2026-11-27",
-    "window_end": "2026-12-18",
+    "window_start": "2026-11-28",
+    "window_end": "2026-12-19",
     "matches_in_window": 5,
     "available_minutes": 450,
     "players": [
@@ -6306,7 +6306,7 @@
     "load_level": "Moderate",
     "shortest_rest_recent": 3,
     "average_rest_recent": 3.2,
-    "matches_next_14_days": 1,
+    "matches_next_14_days": 2,
     "matches_next_30_days": 4,
     "shortest_rest_upcoming": 7,
     "recent": [
