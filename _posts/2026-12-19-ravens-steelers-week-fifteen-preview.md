@@ -71,8 +71,6 @@ tldr:
 
 <p data-source-paragraph="16">The Steelers averaged 117.9 rushing yards per game before their bye. They have averaged just 82.4 since, and Warren is averaging 2.9 yards per carry over his last five games, dead last among running backs with at least 50 carries. According to <a href="https://www.sharpfootballanalysis.com/fantasy/ravens-steelers-week-15-fantasy-football-preview-nfl-worksheet-rich-hribar-2026/">Sharp Football Analysis</a>, Pittsburgh ranks 29th in rushing success rate over that stretch. The loss of guard Mason McCormick has certainly not helped.</p>
 
-<div class="ravens-preview-table-wrap"><table class="ravens-preview-table" data-source-table="0"><thead><tr><th scope="col">Steelers rushing</th><th scope="col">Weeks 1–8</th><th scope="col">Weeks 10–14</th></tr></thead><tbody><tr><th scope="row">Carries per game</th><td>24.1</td><td>24.6</td></tr><tr><th scope="row">Yards per game</th><td>117.9</td><td>82.4</td></tr><tr><th scope="row">Yards per carry</th><td>4.9</td><td>3.3</td></tr><tr><th scope="row">Rushing touchdowns</th><td>4</td><td>0</td></tr></tbody></table></div>
-
 <p data-source-paragraph="17"><em>NFL game logs through Week 14. Eight games before the bye and five since.</em></p>
 
 <figure class="ravens-article-figure ravens-article-figure--uncropped">
@@ -143,8 +141,6 @@ Warren is still a good running back, and Pittsburgh would undoubtedly like to le
 <br>
 He has been reasonably effective at avoiding sacks once pressured, however, going down on just 10.8% of those plays. His 54-yard completion to Metcalf against Jacksonville came after he escaped the initial rush. But overall his numbers have been considerably worse when under pressure, completing just 45.5% of his passes for 7 yards per attempt, compared to 80.5% and 10.4 when the pocket is clean.</p>
 
-<div class="ravens-preview-table-wrap"><table class="ravens-preview-table" data-source-table="2"><thead><tr><th scope="col">Mason Rudolph</th><th scope="col">Clean pocket</th><th scope="col">Under pressure</th></tr></thead><tbody><tr><th scope="row">Completions / attempts</th><td>33 / 41</td><td>15 / 33</td></tr><tr><th scope="row">Completion percentage</th><td>80.5%</td><td>45.5%</td></tr><tr><th scope="row">Passing yards</th><td>427</td><td>232</td></tr><tr><th scope="row">Yards per attempt</th><td>10.4</td><td>7.0</td></tr><tr><th scope="row">Touchdowns / interceptions</th><td>2 / 0</td><td>0 / 2</td></tr></tbody></table></div>
-
 <p data-source-paragraph="42"><em>Sharp Football Analysis, Rudolph’s three starts in Weeks 12–14.</em></p>
 
 <figure class="ravens-article-figure ravens-article-figure--uncropped">
@@ -178,8 +174,6 @@ He has been reasonably effective at avoiding sacks once pressured, however, goin
   <img src="{{ '/assets/images/ravens/steelers-week-fifteen-2026/derrick-henry-steelers-practice.jpg' | relative_url }}" alt="Derrick Henry carries the ball during Ravens practice ahead of the Steelers game" loading="lazy" decoding="async">
   <figcaption>Derrick Henry at practice before the Ravens’ first meeting with Pittsburgh this season. Photo: <a href="https://www.baltimoreravens.com/photos/top-shots-from-ravens-wednesday-practice-leading-up-to-steelers-game" rel="noopener">Shawn Hubbard / Baltimore Ravens Photos</a>.</figcaption>
 </figure>
-
-<div class="ravens-preview-table-wrap"><table class="ravens-preview-table" data-source-table="3"><thead><tr><th scope="col">Rushing metric</th><th scope="col">Ravens offense</th><th scope="col">Steelers defense</th></tr></thead><tbody><tr><th scope="row">Yards per game</th><td>126.9 (7th)</td><td>84.5 (1st)</td></tr><tr><th scope="row">Yards per carry</th><td>4.6</td><td>3.5</td></tr><tr><th scope="row">EPA per carry</th><td>−0.028 (15th)</td><td>−0.108 (2nd)</td></tr><tr><th scope="row">Yards before first contact</th><td>1.33 (5th)</td><td>0.77 (2nd)</td></tr><tr><th scope="row">Explosive run rate</th><td>12.3% (6th)</td><td>8.3% (6th)</td></tr></tbody></table></div>
 
 <p data-source-paragraph="51">The emergence of second-year defensive lineman Yahya Black has been instrumental in their ability to stuff the run. Black has been playing more frequently at nose tackle, where he’s become exceptionally difficult to move, even with a double team. That has allowed Cameron Heyward and Keeanu Benton to be more aggressive attacking gaps on either side of him while keeping opposing offensive linemen off Patrick Queen and Payton Wilson.</p>
 
@@ -216,8 +210,6 @@ He has been reasonably effective at avoiding sacks once pressured, however, goin
 <p data-source-paragraph="62">The Ravens and Steelers have somehow managed to end up at almost precisely opposite ends of the spectrum in the fourth quarter. The Ravens are allowing a league-worst 10.1 points per game in the final period. Pittsburgh is allowing 3.5, second fewest in football.</p>
 
 <p data-source-paragraph="63">The Steelers are 5-2 in one-possession games. The Ravens have lost their last four games by a combined nine points. Their first-quarter scoring differential this season is plus-23. Their fourth-quarter differential is minus-63.</p>
-
-<div class="ravens-preview-table-wrap"><table class="ravens-preview-table" data-source-table="4"><thead><tr><th scope="col">Fourth quarter</th><th scope="col">Ravens</th><th scope="col">Steelers</th></tr></thead><tbody><tr><th scope="row">Points scored</th><td>68</td><td>81</td></tr><tr><th scope="row">Points allowed</th><td>131</td><td>46</td></tr><tr><th scope="row">Points allowed per game</th><td>10.1</td><td>3.5</td></tr><tr><th scope="row">Point differential</th><td>−63</td><td>+35</td></tr></tbody></table></div>
 
 <p data-source-paragraph="64"><em>Team scoring through Week 14, excluding overtime. Compiled from NFL Skybox quarter scores.</em></p>
 
