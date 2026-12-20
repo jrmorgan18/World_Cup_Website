@@ -1,14 +1,14 @@
 {
   "season": 2026,
   "week": 15,
-  "as_of": "2026-12-19T16:06:15.999603+00:00",
+  "as_of": "2026-12-20T16:23:13.478590+00:00",
   "source": {
     "file": "injuries.parquet",
     "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.parquet",
-    "fetched_at": "2026-12-19T16:05:54.813348+00:00",
-    "http_last_modified": "Sat, 19 Dec 2026 07:01:11 GMT",
-    "source_sha256": "b9f8f05668f539a4416c976b902f9e5fa2c15d2bb2b7308ff867e33eb34cf6cf",
-    "cache_sha256": "b9f8f05668f539a4416c976b902f9e5fa2c15d2bb2b7308ff867e33eb34cf6cf"
+    "fetched_at": "2026-12-20T16:22:58.087709+00:00",
+    "http_last_modified": "Sun, 20 Dec 2026 07:01:16 GMT",
+    "source_sha256": "d53844593db64907f83eaf55912e160b9f28a1d6b4e5db3b00dce0f9fc3bfe0e",
+    "cache_sha256": "d53844593db64907f83eaf55912e160b9f28a1d6b4e5db3b00dce0f9fc3bfe0e"
   },
   "source_max_week": 15,
   "policy": "Only confirmed OUT/IR or two consecutive injury-related DNP daily reports in the game week qualify. Later LP/FP clears the DNP trigger. At least two meaningful players in a group are required. No automatic adjustments; returns remain manual scenarios.",
@@ -202,7 +202,7 @@
       "team": "KC",
       "name": "Kansas City Chiefs",
       "coverage": "Latest report present; daily history / IR may be incomplete",
-      "report_players": 11,
+      "report_players": 12,
       "unresolved_participation_ids": 1,
       "cards": 0
     },
@@ -351,7 +351,7 @@
           "return_candidate": false,
           "report_status": "Out",
           "practice_status": "Did Not Participate In Practice",
-          "observed_at": "2026-12-19T16:05:54.813348+00:00",
+          "observed_at": "2026-12-20T16:22:58.087709+00:00",
           "practice_dates": [],
           "source_urls": [
             "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.parquet"
@@ -366,7 +366,7 @@
           "return_candidate": false,
           "report_status": "Out",
           "practice_status": "Did Not Participate In Practice",
-          "observed_at": "2026-12-19T16:05:54.813348+00:00",
+          "observed_at": "2026-12-20T16:22:58.087709+00:00",
           "practice_dates": [],
           "source_urls": [
             "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.parquet"
@@ -381,7 +381,7 @@
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.parquet"
         }
       ],
-      "observed_at": "2026-12-19T16:05:54.813348+00:00",
+      "observed_at": "2026-12-20T16:22:58.087709+00:00",
       "reviewed": false
     },
     {
@@ -399,7 +399,7 @@
           "return_candidate": false,
           "report_status": "Out",
           "practice_status": "Did Not Participate In Practice",
-          "observed_at": "2026-12-19T16:05:54.813348+00:00",
+          "observed_at": "2026-12-20T16:22:58.087709+00:00",
           "practice_dates": [],
           "source_urls": [
             "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.parquet"
@@ -414,7 +414,7 @@
           "return_candidate": false,
           "report_status": "Out",
           "practice_status": "Did Not Participate In Practice",
-          "observed_at": "2026-12-19T16:05:54.813348+00:00",
+          "observed_at": "2026-12-20T16:22:58.087709+00:00",
           "practice_dates": [],
           "source_urls": [
             "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.parquet"
@@ -429,7 +429,7 @@
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.parquet"
         }
       ],
-      "observed_at": "2026-12-19T16:05:54.813348+00:00",
+      "observed_at": "2026-12-20T16:22:58.087709+00:00",
       "reviewed": false
     },
     {
@@ -447,7 +447,7 @@
           "return_candidate": false,
           "report_status": "Out",
           "practice_status": "Limited Participation in Practice",
-          "observed_at": "2026-12-19T16:05:54.813348+00:00",
+          "observed_at": "2026-12-20T16:22:58.087709+00:00",
           "practice_dates": [],
           "source_urls": [
             "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.parquet"
@@ -462,7 +462,7 @@
           "return_candidate": false,
           "report_status": "Out",
           "practice_status": "Did Not Participate In Practice",
-          "observed_at": "2026-12-19T16:05:54.813348+00:00",
+          "observed_at": "2026-12-20T16:22:58.087709+00:00",
           "practice_dates": [],
           "source_urls": [
             "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.parquet"
@@ -477,7 +477,7 @@
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.parquet"
         }
       ],
-      "observed_at": "2026-12-19T16:05:54.813348+00:00",
+      "observed_at": "2026-12-20T16:22:58.087709+00:00",
       "reviewed": false
     },
     {
@@ -495,7 +495,7 @@
           "return_candidate": false,
           "report_status": "Out",
           "practice_status": "Did Not Participate In Practice",
-          "observed_at": "2026-12-19T16:05:54.813348+00:00",
+          "observed_at": "2026-12-20T16:22:58.087709+00:00",
           "practice_dates": [],
           "source_urls": [
             "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.parquet"
@@ -510,7 +510,7 @@
           "return_candidate": false,
           "report_status": "Out",
           "practice_status": "Did Not Participate In Practice",
-          "observed_at": "2026-12-19T16:05:54.813348+00:00",
+          "observed_at": "2026-12-20T16:22:58.087709+00:00",
           "practice_dates": [],
           "source_urls": [
             "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.parquet"
@@ -525,7 +525,7 @@
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.parquet"
         }
       ],
-      "observed_at": "2026-12-19T16:05:54.813348+00:00",
+      "observed_at": "2026-12-20T16:22:58.087709+00:00",
       "reviewed": false
     }
   ],

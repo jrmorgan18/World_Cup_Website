@@ -7156,6 +7156,25 @@
       "model_id": "depi-refit-2026-week6",
       "projection_id": "late-season-v1",
       "strength_scale": 1.48
+    },
+    {
+      "game_id": "2026_15_MIA_GB",
+      "season": 2026,
+      "week": 15,
+      "generated_at": "2026-12-20T16:23:13.478590+00:00",
+      "rating_week": 14,
+      "home_margin": 12.292772345624149,
+      "home_qb": "Jordan Love",
+      "away_qb": "Malik Willis",
+      "home_qb_id": "00-0036264",
+      "away_qb_id": "00-0038128",
+      "provenance": "Saved research forecast",
+      "published_before_kickoff": false,
+      "rating_week_complete": true,
+      "rating_games": 208,
+      "model_id": "depi-refit-2026-week6",
+      "projection_id": "late-season-v1",
+      "strength_scale": 1.48
     }
   ]
 }
