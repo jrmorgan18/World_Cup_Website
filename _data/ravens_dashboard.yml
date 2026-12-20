@@ -6,11 +6,12 @@
 meta:
   season: 2026
   season_label: 2026 Season
-  last_updated: '2026-12-12'
-  update_context: Texans results · Week 13 bye · Buccaneers availability
-  data_status: week-14-in-progress
-  data_notice: Team stats cover 12 Ravens games and available Week 14 league results. Outside analytics retain
-    their source reporting periods. Editorial unit grades cover all 12 games through Houston.
+  last_updated: '2026-12-19'
+  update_context: Buccaneers results · Pittsburgh matchup and availability
+  data_status: week-15-in-progress
+  data_notice: >-
+    Team stats cover 13 Ravens games and available Week 15 league results. Outside analytics retain their source
+    reporting periods. Editorial unit grades cover all 13 games through Tampa Bay.
 
 metric_definitions:
   - id: "overall_efficiency"
@@ -134,224 +135,243 @@ scorecard_groups:
 
 editorial:
   state:
-    summary: The Ravens enter Week 14 at 4-8 after their bye. They lost 26-23 in overtime at Houston despite
-      recording eight sacks, allowing none and committing no turnovers. Tampa Bay brings the NFL's top rushing attack
-      to M&T Bank Stadium.
-    biggest_strength: The Ravens rank seventh in explosive play rate. Their pass rush recorded eight sacks in Houston.
-    biggest_concern: Houston converted five of nine third downs requiring at least eight yards. Tampa Bay forces
-      the defense to stay disciplined against Bucky Irving before those passing downs.
-    changed_this_week: Nnamdi Madubuike and Jaylinn Hawkins are cleared. Trey Hendrickson is out, Rashod Bateman is
-      doubtful and Vega Ioane is questionable. Tyler Loop and Bilhal Kone are questionable and still require activation.
+    summary: >-
+      The Ravens are 4-9 after a 33-32 loss to Tampa Bay. They visit Pittsburgh on an eight-game skid, with their
+      final four games against AFC North opponents.
+    biggest_strength: >-
+      The Ravens recorded 14 sacks over the past two games. Brissett threw for 303 yards and three touchdowns
+      against Tampa Bay.
+    biggest_concern: >-
+      Three giveaways erased a strong offensive day against Tampa Bay. Pittsburgh has a plus-nine turnover margin
+      and the Ravens are minus-nine.
+    changed_this_week: >-
+      Wiggins and Martin are out. Green is questionable, Hendrickson and Walker went on injured reserve, and Loop
+      was activated.
   metric_assessments:
     overall_efficiency:
       status: Average
-      reviewed_value: 44.1
-      reviewed_rank: 19
-      interpretation: The current league comparison includes 12 Ravens games and the available Week 14 results.
+      reviewed_value: 43.9
+      reviewed_rank: 20
+      interpretation: The current league comparison includes 13 Ravens games and available Week 15 results.
     point_differential:
       status: Concern
-      reviewed_value: -55
-      reviewed_rank: 24
-      interpretation: The overtime loss in Houston moved the season point differential to minus 55.
+      reviewed_value: -56
+      reviewed_rank: 23
+      interpretation: The one-point loss to Tampa Bay moved the season point differential to minus 56.
     turnover_differential:
       status: Concern
-      reviewed_value: -7
-      reviewed_rank: 27
-      interpretation: Neither team recorded a takeaway in Houston. The Ravens enter Week 14 with a minus-seven turnover margin.
+      reviewed_value: -9
+      reviewed_rank: 29
+      interpretation: Three giveaways and one takeaway against Tampa Bay moved the Ravens to minus nine.
     offensive_epa_per_play:
       status: Average
-      reviewed_value: 0.02
-      reviewed_rank: 13
-      interpretation: The Ravens posted 0.04 EPA per play against Houston. This card shows the full season rate.
+      reviewed_value: 0.01
+      reviewed_rank: 15
+      interpretation: The Ravens finished at minus 0.03 EPA per play against Tampa Bay. This card shows the full
+        season rate.
     offensive_success_rate:
       status: Average
-      reviewed_value: 45.3
-      reviewed_rank: 11
-      interpretation: The Ravens succeeded on 40.0% of qualifying plays against Houston, below their season rate.
+      reviewed_value: 45.0
+      reviewed_rank: 14
+      interpretation: The Ravens succeeded on 40.4% of qualifying plays against Tampa Bay, below their season
+        rate.
     explosive_play_rate:
       status: Good
-      reviewed_value: 10.2
-      reviewed_rank: 7
-      interpretation: The Ravens rank in the top quarter of the league on runs of at least 10 yards and passes of at least 20.
+      reviewed_value: 10.4
+      reviewed_rank: 6
+      interpretation: The Ravens rank in the top quarter of the league on runs of at least 10 yards and passes
+        of at least 20.
     red_zone_td_rate:
       status: Average
-      reviewed_value: 56.8
-      reviewed_rank: 18
-      interpretation: The Ravens have scored touchdowns on 56.8% of qualifying red-zone drives.
+      reviewed_value: 58.5
+      reviewed_rank: 14
+      interpretation: The Ravens have scored touchdowns on 58.5% of qualifying red-zone drives.
     defensive_epa_per_play:
       status: Average
       reviewed_value: 0.03
-      reviewed_rank: 17
-      interpretation: Houston averaged 0.03 EPA per play despite taking eight sacks.
+      reviewed_rank: 20
+      interpretation: Tampa Bay averaged 0.12 EPA per play despite taking six sacks.
     defensive_success_rate:
       status: Concern
-      reviewed_value: 45.0
-      reviewed_rank: 20
-      interpretation: Houston converted five of nine third downs that required at least eight yards.
+      reviewed_value: 45.7
+      reviewed_rank: 21
+      interpretation: Tampa Bay succeeded on 53.4% of qualifying offensive plays.
     explosive_play_rate_allowed:
       status: Good
-      reviewed_value: 8.6
-      reviewed_rank: 11
+      reviewed_value: 8.5
+      reviewed_rank: 9
       interpretation: This season rate counts opposing runs of at least 10 yards and passes of at least 20.
     opponent_red_zone_td_rate:
       status: Concern
-      reviewed_value: 60.5
-      reviewed_rank: 19
-      interpretation: Opponents have scored touchdowns on 60.5% of qualifying red-zone drives.
+      reviewed_value: 63.8
+      reviewed_rank: 22
+      interpretation: Tampa Bay scored touchdowns on all four red-zone trips.
   overviews:
     offense:
       status: Problem
-      assessment: The Ravens scored 23 points in Houston and protected Jacoby Brissett without allowing a sack.
-      trend_summary: Tampa Bay ranks seventh in defensive EPA per play. Antoine Winfield Jr.'s absence changes its safety rotation.
+      assessment: >-
+        The Ravens gained 407 yards and scored four offensive touchdowns against Tampa Bay. Three giveaways undermined
+        that production.
+      trend_summary: Early-down passing can help the Ravens avoid long-yardage situations against Pittsburgh.
       metric_ids:
       - offensive_epa_per_play
       - explosive_play_rate
       - red_zone_td_rate
       links:
-      - label: Five takeaways from the Texans loss
-        url: /ravens/first-and-five-texans-week-twelve-2026/
+      - label: Five takeaways from the Tampa Bay loss
+        url: "/ravens/first-and-five-buccaneers-week-fourteen-2026/"
     defense:
       status: Concern
-      assessment: Eight sacks in Houston came alongside five conversions on third down with at least eight yards to go.
-      trend_summary: Tampa Bay averages an NFL-best 154.6 rushing yards per game. Madubuike is cleared to return.
+      assessment: >-
+        The Ravens held Tampa Bay to 72 rushing yards and recorded six sacks. Baker Mayfield still threw four
+        touchdowns.
+      trend_summary: Wiggins and Martin are out against a Pittsburgh offense with a downfield threat in DK Metcalf.
       metric_ids:
       - defensive_epa_per_play
       - defensive_success_rate
       - explosive_play_rate_allowed
       links:
-      - label: Ravens–Buccaneers game preview
-        url: https://www.baltimoreravens.com/news/ravens-buccaneers-game-preview-week-14-baker-mayfield-jacoby-brissett-return-after-bye-2026
+      - label: Ravens–Steelers game preview
+        url: "/ravens/ravens-steelers-week-fifteen-preview-2026/"
   units:
   - name: Quarterback
     assessment: Solid
-    trend: up
+    trend: stable
     season_grade: B-
-    season_grade_points: 2.7505
+    season_grade_points: 2.7697
     last_game_grade: B
     explanation: >-
-      Week 12: Brissett threw for 251 yards and a touchdown without a turnover. He completed 13 of 27 passes, and
-      the offense converted just two of 12 third downs.
-    link: "/ravens/first-and-five-texans-week-twelve-2026/"
+      Week 14: Brissett completed 19 of 28 passes for 303 yards and three touchdowns. His tipped screen was intercepted
+      with the Ravens protecting a five-point lead.
+    link: "/ravens/first-and-five-buccaneers-week-fourteen-2026/"
   - name: Running backs
     assessment: Solid
-    trend: up
+    trend: down
     season_grade: B-
-    season_grade_points: 2.5817
-    last_game_grade: B+
+    season_grade_points: 2.5885
+    last_game_grade: B-
     explanation: >-
-      Week 12: Henry ran for 83 yards on 20 carries. Hill added 65 yards from scrimmage and a rushing touchdown,
-      and neither back lost the ball.
-    link: "/ravens/first-and-five-texans-week-twelve-2026/"
+      Week 14: Hill gained 84 yards on four carries, including a 59-yarder, and added 15 receiving yards. Henry
+      scored but gained only 26 yards on 15 carries.
+    link: "/ravens/first-and-five-buccaneers-week-fourteen-2026/"
   - name: Wide receivers
     assessment: Solid
-    trend: up
+    trend: down
     season_grade: B
-    season_grade_points: 3.1126
-    last_game_grade: A-
+    season_grade_points: 3.1039
+    last_game_grade: B
     explanation: >-
-      Week 12: Flowers caught five passes for 110 yards, including a 75-yard touchdown. Walker added a 57-yard catch.
-      Those two supplied all 167 yards from the wide receivers.
-    link: "/ravens/first-and-five-texans-week-twelve-2026/"
+      Week 14: Flowers had 104 yards and a 47-yard touchdown. Lane caught three passes for 80 yards, including
+      a late third-and-14 conversion. Flowers lost one of his two fumbles.
+    link: "/ravens/first-and-five-buccaneers-week-fourteen-2026/"
   - name: Tight ends
     assessment: Mixed
-    trend: up
+    trend: stable
     season_grade: C+
-    season_grade_points: 2.3327
+    season_grade_points: 2.4094
     last_game_grade: B+
     explanation: >-
-      Week 12: Hibner led the group in snaps, caught two passes for 37 yards and contributed as a run blocker. Andrews
-      added two catches for 20 yards and helped in protection.
+      Week 14: Cuevas caught all four targets and scored twice. Hibner added 47 yards on two catches. Andrews’
+      lost fumble was returned for a touchdown.
     link: >-
-      https://www.baltimoreravens.com/news/grades-snap-counts-ravens-texans-week-12-ethan-burke-zion-young-mike-green-matthew-hibner-marlon-humphrey
+      https://www.baltimoreravens.com/news/ravens-grades-snap-counts-buccaneers-josh-cuevas-jakobi-lane-rookies-2026
   - name: Offensive line
     assessment: Mixed
-    trend: down
-    season_grade: C
-    season_grade_points: 1.8886
-    last_game_grade: C+
-    explanation: >-
-      Week 12: Jurgens and Edoga played well and the Ravens allowed no sacks. Filmstudy still charged the line with
-      nine pressures on 27 dropbacks.
-    link: https://www.filmstudybaltimore.com/offensiveline-notes-2026-w12/
-  - name: Defensive line
-    assessment: Solid
     trend: up
-    season_grade: B
-    season_grade_points: 3.1382
-    last_game_grade: A-
+    season_grade: C
+    season_grade_points: 1.9487
+    last_game_grade: B-
     explanation: >-
-      Week 12: Travis Jones recorded a sack and Calais Campbell helped collapse the pocket. With Madubuike out,
-      the front helped limit Houston’s backs to 48 yards on 20 carries.
-    link: https://www.filmstudybaltimore.com/defensive-notes-week-12-2026/
+      Week 14: Brissett took one sack as the Ravens gained 303 passing yards. The run game outside Hill’s 59-yarder
+      averaged 2.3 yards per carry.
+    link: https://www.filmstudybaltimore.com/offense-vs-buccaneers-12-13-26-part-1/
+  - name: Defensive line
+    assessment: Strength
+    trend: up
+    season_grade: B+
+    season_grade_points: 3.2045
+    last_game_grade: A
+    explanation: >-
+      Week 14: Madubuike had two sacks in his return. The front helped hold the league’s leading rushing offense
+      to 72 yards and Bucky Irving to 48 on 17 carries.
+    link: https://www.filmstudybaltimore.com/defense-vs-buccaneers-12-13-26-part-1/
   - name: Edge rushers
     assessment: Solid
-    trend: up
+    trend: down
     season_grade: B-
-    season_grade_points: 2.6099
-    last_game_grade: A+
+    season_grade_points: 2.6399
+    last_game_grade: B
     explanation: >-
-      Week 12: Green and Burke each had 2.5 sacks. Hendrickson added one and Young shared another, giving the edge
-      group 6.5 of the Ravens’ eight sacks.
-    link: "/ravens/first-and-five-texans-week-twelve-2026/"
+      Week 14: Young registered his first full sack and helped set the edge against the run. Green played 61 snaps
+      without a sack, and Hendrickson was inactive.
+    link: >-
+      https://www.baltimoreravens.com/news/ravens-grades-snap-counts-buccaneers-josh-cuevas-jakobi-lane-rookies-2026
   - name: Linebackers
     assessment: Mixed
     trend: up
     season_grade: C+
-    season_grade_points: 2.4164
-    last_game_grade: C
+    season_grade_points: 2.4867
+    last_game_grade: B+
     explanation: >-
-      Week 12: Roquan Smith shared an overtime sack and the run defense held up. Pass coverage was uneven, including
-      a 17-yard gain by Woody Marks on third-and-10.
-    link: https://www.filmstudybaltimore.com/defensive-notes-week-12-2026/
+      Week 14: Simpson recorded two sacks, including a fourth-down stop. Roquan Smith led the front seven in the
+      team’s published run-defense grades.
+    link: >-
+      https://www.baltimoreravens.com/news/ravens-grades-snap-counts-buccaneers-josh-cuevas-jakobi-lane-rookies-2026
   - name: Secondary
     assessment: Mixed
-    trend: down
+    trend: stable
     season_grade: C
-    season_grade_points: 2.0842
+    season_grade_points: 2.0008
     last_game_grade: D
     explanation: >-
-      Week 12: Stroud threw for 346 yards and two touchdowns. Houston repeatedly converted third-and-long, including
-      Nico Collins’ 31-yard gain in overtime.
-    link: "/ravens/first-and-five-texans-week-twelve-2026/"
+      Week 14: Mayfield threw for 306 yards and four touchdowns. Tampa Bay scored on two late-clock drives, including
+      the fourth-down winner to Cade Otton.
+    link: "/ravens/first-and-five-buccaneers-week-fourteen-2026/"
   - name: Specialists
     assessment: Mixed
-    trend: down
+    trend: up
     season_grade: C+
-    season_grade_points: 2.4437
-    last_game_grade: D+
+    season_grade_points: 2.4096
+    last_game_grade: C
     explanation: >-
-      Week 12: Patterson made three field goals and Walker downed a punt at the 1. A muffed kickoff cost field position,
-      and Houston blocked the potential winning 41-yard kick.
-    link: "/ravens/first-and-five-texans-week-twelve-2026/"
+      Week 14: Burke blocked an extra point and finished the two-point return. Ali forced a turnover. Patterson
+      missed an extra point and Larvadain muffed a punt the Ravens recovered.
+    link: "/ravens/first-and-five-buccaneers-week-fourteen-2026/"
   weekly_changes:
   - direction: down
-    title: Seventh straight loss
-    text: Houston won 26-23 in overtime, dropping the Ravens to 4-8 ahead of their bye.
+    title: Eighth straight loss
+    text: Tampa Bay won 33-32 on a fourth-down touchdown as time expired.
   - direction: up
-    title: Eight sacks against Houston
-    text: The pass rush got to C.J. Stroud eight times. The Ravens allowed no sacks.
-  - direction: up
-    title: Madubuike and Hawkins cleared
-    text: Both finished the week with full practices and carry no game designation.
+    title: Explosive offense and six sacks
+    text: Brissett threw for three touchdowns and Madubuike recorded two sacks in his return.
   - direction: down
-    title: Hendrickson out against Tampa Bay
-    text: The elbow injury shifts more work to Green, Young and Burke.
+    title: Cornerback depth tested
+    text: Wiggins and Martin are both out with concussions. Hendrickson and Walker went on injured reserve.
+  - direction: up
+    title: Tyler Loop activated
+    text: Loop returns to kick at Pittsburgh after missing five games.
   championship_check:
   - category: Quarterback play
     status: Unclear
-    explanation: Brissett starts against Tampa Bay. Jackson and Huntley remain on injured reserve.
+    explanation: >-
+      Brissett has averaged 292.5 passing yards in four Ravens starts. Ball security matters against Pittsburgh’s
+      opportunistic defense.
   - category: Pass protection
     status: Trending Right
-    explanation: Houston recorded zero sacks. Ioane is questionable for Tampa Bay.
+    explanation: Brissett was sacked once against Tampa Bay. Pittsburgh’s edge rush tests the tackles.
   - category: Explosive offense
     status: Unclear
-    explanation: The Ravens rank seventh in explosive play rate. Tampa Bay allows explosive plays at the sixth-lowest rate.
+    explanation: >-
+      Flowers and Lane combined for 184 receiving yards against Tampa Bay. Pittsburgh is among the league leaders
+      at limiting yards after the catch.
   - category: Four-man pass rush
     status: Unclear
-    explanation: The Ravens recorded eight sacks in Houston. Hendrickson is out for Week 14.
+    explanation: The Ravens recorded 14 sacks in two games. Hendrickson is on injured reserve and Green is questionable.
   - category: Health
     status: Concern
-    explanation: Madubuike and Hawkins are cleared, Hendrickson is out and Bateman is doubtful.
+    explanation: >-
+      The Ravens are without Wiggins and Martin for Pittsburgh. Loop was activated and Madubuike carries no game
+      designation.
 
 preseason_form:
   sequence: ["W", "W", "W"]
@@ -361,13 +381,13 @@ preseason_form:
   points_against: 13
 
 unit_grade_context:
-  season_label: Season through Week 12
-  last_game_label: Week 12 at Texans
+  season_label: Season through Week 14
+  last_game_label: Week 14 vs. Buccaneers
   analytics_as_of: Each league-wide metric carries its latest published week
-  graded_games: 12
+  graded_games: 13
   rollup_method: >-
-    Equal game weight. Eleven parts existing Week 11 season points plus one part Week 12 editorial grade, rounded
-    to the nearest letter band.
+    Equal weight for each of 13 games. The 12-game average and the Tampa Bay grade are combined, then rounded
+    to the nearest letter band. The bye carries no grade.
   grade_points:
     A+: 4.33
     A: 4.0
@@ -403,52 +423,57 @@ preseason_last_game:
   source_url: "https://www.baltimoreravens.com/news/ravens-dominate-commanders-2026-nfl-preseason-undefeated"
 
 matchup_focus:
-  team: TB
-  label: Buccaneers matchup lens · Week 14
+  team: PIT
+  label: Steelers matchup lens · Week 15
   items:
-  - title: Limit Bucky Irving on early downs
-    text: Tampa Bay leads the league at 154.6 rushing yards per game. Madubuike returns to the interior after missing two games.
-    source_url: https://www.baltimoreravens.com/news/ravens-buccaneers-game-preview-week-14-baker-mayfield-jacoby-brissett-return-after-bye-2026
-  - title: Find passing windows without Winfield
-    text: Tampa Bay ranks sixth in limiting explosive plays. With Winfield out, watch how Brissett works the middle with Mark Andrews and Zay Flowers.
-    source_url: https://www.buccaneers.com/team/injury-report/week/REG-14
-  - title: More work for the young edge rushers
-    text: Hendrickson is out. Green, Young and Burke are in line for more snaps against Baker Mayfield and Tampa Bay's run game.
-    source_url: https://www.baltimoreravens.com/news/transcript-press-conferences-12-11-26
+  - title: Protect the football
+    text: Pittsburgh has 20 takeaways and a plus-nine margin. The Ravens have 20 giveaways and a minus-nine margin.
+    source_url: "/ravens/ravens-steelers-week-fifteen-preview-2026/"
+  - title: Pressure Rudolph with four
+    text: >-
+      Pittsburgh has struggled under pressure. The Ravens need coverage help for DK Metcalf with two cornerbacks
+      out.
+    source_url: "/ravens/ravens-steelers-week-fifteen-preview-2026/"
+  - title: Find early-down passing windows
+    text: Pittsburgh allows a league-low 84.5 rushing yards per game. Early throws could open lanes for Henry
+      later.
+    source_url: "/ravens/ravens-steelers-week-fifteen-preview-2026/"
 
 confirmed_quarterback:
-  week: 14
-  opponent: TB
+  week: 15
+  opponent: PIT
   name: Jacoby Brissett
-  source_url: https://www.baltimoreravens.com/news/ravens-buccaneers-game-preview-week-14-baker-mayfield-jacoby-brissett-return-after-bye-2026
+  source_url: >-
+    https://www.baltimoreravens.com/news/ravens-steelers-week-15-game-preview-zay-flowers-derrick-henry-jacoby-brissett-jesse-minter-mike-mccarthy
 
 opponent_availability:
-  team: TB
-  label: Buccaneers availability · December 12 check
-  note: Official Week 14 game designations.
-  source_label: Buccaneers official injury report
-  source_url: https://www.buccaneers.com/team/injury-report/week/REG-14
+  team: PIT
+  label: Steelers availability · December 19 check
+  note: >-
+    Friday game designations with Saturday’s kicking update. Starting center Zach Frazier has no game designation.
+  source_label: Steelers official injury report
+  source_url: https://www.steelers.com/team/injury-report/week/REG-15
   items:
-  - player: Antoine Winfield Jr.
-    position: S
-    status: Out
-    detail: Ankle. Missed all three practices.
-    source_url: https://www.buccaneers.com/team/injury-report/week/REG-14
-  - player: Justin Skule
-    position: T
-    status: Out
-    detail: Calf. Missed Friday's practice.
-    source_url: https://www.buccaneers.com/team/injury-report/week/REG-14
-  - player: Cody Mauch
-    position: G
+  - player: Chris Boswell
+    position: K
     status: Questionable
-    detail: Knee and hamstring. Practiced fully Friday.
-    source_url: https://www.buccaneers.com/team/injury-report/week/REG-14
-  - player: Chris Godwin Jr.
-    position: WR
-    status: Questionable
-    detail: Shoulder. Practiced fully Friday.
-    source_url: https://www.buccaneers.com/team/injury-report/week/REG-14
+    detail: Back. Limited all week. Michael Badgley was elevated Saturday as cover.
+    source_url: https://steelersdepot.com/2026/12/steelers-make-pair-of-practice-squad-elevations-ahead-of-ravens-matchup/
+  - player: Sean Murphy-Bunting
+    position: CB
+    status: Out
+    detail: Quadriceps. Did not practice this week.
+    source_url: https://www.steelers.com/team/injury-report/week/REG-15
+  - player: Jack Sawyer
+    position: EDGE
+    status: Out
+    detail: Knee. Limited Friday.
+    source_url: https://www.steelers.com/team/injury-report/week/REG-15
+  - player: Donte Kent
+    position: CB
+    status: Out
+    detail: Knee. Remains on the Physically Unable to Perform list.
+    source_url: https://www.steelers.com/team/injury-report/week/REG-15
 
 preseason_games:
   - { week: "Preseason 3", date: "2026-08-28", location: "home", opponent: "Washington Commanders", result: "W", ravens_score: 41, opponent_score: 3, takeaway: "The Ravens closed an unbeaten preseason with their largest margin, while the defense again kept the opponent out of the end zone.", recap_url: "https://www.baltimoreravens.com/news/ravens-dominate-commanders-2026-nfl-preseason-undefeated" }
@@ -456,70 +481,85 @@ preseason_games:
   - { week: "Preseason 1", date: "2026-08-15", location: "home", opponent: "Philadelphia Eagles", result: "W", ravens_score: 24, opponent_score: 7, takeaway: "The Ravens opened with a balanced win and allowed only one touchdown.", recap_url: "https://www.baltimoreravens.com/news/ravens-take-care-of-eagles-preseason-opener-ravens-2026" }
 
 injury_report_context:
-  label: Week 14 vs. Tampa Bay · December 12 check
-  note: Friday game designations and the current reserve roster. Nnamdi Madubuike and Jaylinn Hawkins have no game designation.
+  label: Week 15 at Pittsburgh · December 19 check
+  note: >-
+    Friday game designations and Saturday roster moves. Tyler Loop was activated and will kick. Madubuike, Bateman,
+    Flowers and Ioane have no game designation.
 
 injuries:
+- player: Nate Wiggins
+  position: CB
+  status: Out
+  injury: Concussion
+  importance: Starter
+  expected_availability: Ruled out for Pittsburgh.
+  impact: Tampa, Humphrey and Awuzie are options outside.
+  source_label: Week 15 injury report
+  source_url: https://www.steelers.com/team/injury-report/week/REG-15
+- player: Keyon Martin
+  position: CB
+  status: Out
+  injury: Concussion
+  importance: Rotation
+  expected_availability: Ruled out for Pittsburgh.
+  impact: Chandler Rivers is an option in the slot.
+  source_label: Week 15 injury report
+  source_url: https://www.steelers.com/team/injury-report/week/REG-15
+- player: Mike Green
+  position: EDGE
+  status: Questionable
+  injury: Foot
+  importance: Starter
+  expected_availability: Limited Friday after missing Thursday.
+  impact: Young and Burke may take on more snaps if he cannot play.
+  source_label: Week 15 injury report
+  source_url: https://www.steelers.com/team/injury-report/week/REG-15
 - player: Trey Hendrickson
   position: EDGE
-  status: Out
+  status: Injured Reserve
   injury: Elbow
   importance: Starter
-  expected_availability: Missed all three practices and is out against Tampa Bay.
-  impact: Mike Green, Zion Young and Ethan Burke take on more work on the edge.
-  source_label: Week 14 injury report
-  source_url: https://www.buccaneers.com/team/injury-report/week/REG-14
-- player: Rashod Bateman
+  expected_availability: Placed on injured reserve December 18.
+  impact: Adisa Isaac was signed to add depth behind Young and Burke.
+  source_label: Ravens roster moves
+  source_url: >-
+    https://www.baltimoreravens.com/news/devontez-walker-injured-reserve-devin-duvernay-roster-moves-ravens-steelers
+- player: Devontez Walker
   position: WR
-  status: Doubtful
-  injury: Illness
-  importance: Starter
-  expected_availability: Missed practice all week.
-  impact: Devontez Walker and Ja'Kobi Lane could see more snaps.
-  source_label: Week 14 injury report
-  source_url: https://www.buccaneers.com/team/injury-report/week/REG-14
-- player: Vega Ioane
-  position: G
-  status: Questionable
-  injury: Hand
-  importance: Starter
-  expected_availability: Practiced fully Thursday and missed Friday's practice.
-  impact: Emery Jones Jr. and Ryan Neuzil are options at right guard if Ioane sits.
-  source_label: Week 14 injury report
-  source_url: https://www.buccaneers.com/team/injury-report/week/REG-14
-- player: Tyler Loop
-  position: K
-  status: Questionable
-  injury: Right groin
-  importance: Starter
-  expected_availability: Limited in all three practices. Still on injured reserve and requires activation.
-  impact: Riley Patterson remains the active kicker.
-  source_label: Week 14 injury report
-  source_url: https://www.buccaneers.com/team/injury-report/week/REG-14
+  status: Injured Reserve
+  injury: Knee
+  importance: Rotation
+  expected_availability: Placed on injured reserve December 19.
+  impact: Lane is in line for a larger role. Devin Duvernay was promoted to the roster.
+  source_label: Ravens roster moves
+  source_url: >-
+    https://www.baltimoreravens.com/news/devontez-walker-injured-reserve-devin-duvernay-roster-moves-ravens-steelers
 - player: Bilhal Kone
   position: CB
   status: Questionable
   injury: Quadriceps
   importance: Depth
-  expected_availability: Practiced fully Thursday and Friday. Still in his return window and requires activation.
-  impact: Potential cornerback depth and special teams help once activated.
-  source_label: Week 14 injury report
-  source_url: https://www.buccaneers.com/team/injury-report/week/REG-14
+  expected_availability: In his return-to-practice window and needs activation to play.
+  impact: Baltimore elevated Amani Oruwariye to add depth this week.
+  source_label: Ravens return-window update
+  source_url: >-
+    https://www.baltimoreravens.com/news/tyler-loop-ravens-back-to-pittsburgh-kicker-bilhal-kone-ethan-burke-news-notes-2026
 - player: Lamar Jackson
   position: QB
   status: Injured Reserve
   injury: Fractured and dislocated right thumb
   importance: Critical
   expected_availability: Placed on injured reserve November 5. Return depends on medical clearance.
-  impact: Jacoby Brissett starts against Tampa Bay.
+  impact: Jacoby Brissett starts against Pittsburgh.
   source_label: Ravens recovery report
-  source_url: https://www.baltimoreravens.com/news/lamar-jackson-return-this-season-told-teammates-ravens-just-stay-alive-thumb-injury
+  source_url: >-
+    https://www.baltimoreravens.com/news/lamar-jackson-return-this-season-told-teammates-ravens-just-stay-alive-thumb-injury
 - player: Tyler Huntley
   position: QB
   status: Injured Reserve
   injury: Turf toe
   importance: Critical
-  expected_availability: Remains on injured reserve as of December 12.
+  expected_availability: Remains on injured reserve as of December 19.
   impact: Joe Fagnano is the other quarterback on the active roster.
   source_label: Official roster
   source_url: https://www.baltimoreravens.com/team/players-roster/
@@ -530,7 +570,7 @@ injuries:
   importance: Starter
   expected_availability: Remains on the official IR roster.
   impact: Season-ending absence reduces the edge rotation.
-  source_label: Official roster · checked Dec. 12
+  source_label: Official roster · checked Dec. 19
   source_url: https://www.baltimoreravens.com/team/players-roster/
 - player: Durham Smythe
   position: TE
@@ -539,7 +579,7 @@ injuries:
   importance: Rotation
   expected_availability: Remains on the official IR roster.
   impact: Season-ending absence reduces blocking depth.
-  source_label: Official roster · checked Dec. 12
+  source_label: Official roster · checked Dec. 19
   source_url: https://www.baltimoreravens.com/team/players-roster/
 - player: Danny Pinter
   position: C
@@ -548,7 +588,7 @@ injuries:
   importance: Starter
   expected_availability: Remains on the official IR roster.
   impact: Unavailable at center behind Jurgens.
-  source_label: Official roster · checked Dec. 12
+  source_label: Official roster · checked Dec. 19
   source_url: https://www.baltimoreravens.com/team/players-roster/
 - player: Jovaughn Gwyn
   position: C
@@ -557,7 +597,7 @@ injuries:
   importance: Starter
   expected_availability: Remains on the official IR roster.
   impact: Center depth remains reduced.
-  source_label: Official roster · checked Dec. 12
+  source_label: Official roster · checked Dec. 19
   source_url: https://www.baltimoreravens.com/team/players-roster/
 - player: Ethan Pocic
   position: C
@@ -566,7 +606,7 @@ injuries:
   importance: Rotation
   expected_availability: Remains on the official IR roster.
   impact: Unavailable as veteran center depth.
-  source_label: Official roster · checked Dec. 12
+  source_label: Official roster · checked Dec. 19
   source_url: https://www.baltimoreravens.com/team/players-roster/
 - player: Jahquez Robinson
   position: S
@@ -575,7 +615,7 @@ injuries:
   importance: Depth
   expected_availability: Remains on the official IR roster.
   impact: Unavailable as safety depth.
-  source_label: Official roster · checked Dec. 12
+  source_label: Official roster · checked Dec. 19
   source_url: https://www.baltimoreravens.com/team/players-roster/
 - player: Skylar Thompson
   position: QB
@@ -584,7 +624,7 @@ injuries:
   importance: Depth
   expected_availability: Remains on the official IR roster.
   impact: Unavailable as reserve quarterback depth.
-  source_label: Official roster · checked Dec. 12
+  source_label: Official roster · checked Dec. 19
   source_url: https://www.baltimoreravens.com/team/players-roster/
 
 sources:
@@ -614,6 +654,7 @@ methodology_notes:
   - "Filmstudy ranks compare Ravens linemen only. Dual Eights converts each explicitly published adjusted game letter grade to a standard grade-point scale, weights it by that game's scored snaps and rounds the average to the nearest letter grade. Players need at least 20 graded snaps; ungraded appearances do not enter the average. Delayed scoring published inside a later report is assigned to the actual game week and counted once."
 
 related_articles:
-- /ravens/first-and-five-texans-week-twelve-2026/
-- /ravens/dual-eights-efficiency-index-week-thirteen-2026/
-- /ravens/midseason-report-card-2026/
+- "/ravens/ravens-steelers-week-fifteen-preview-2026/"
+- "/ravens/first-and-five-buccaneers-week-fourteen-2026/"
+- "/ravens/dual-eights-efficiency-index-week-fourteen-2026/"
+- "/ravens/midseason-report-card-2026/"
