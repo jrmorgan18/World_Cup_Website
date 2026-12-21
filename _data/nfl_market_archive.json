@@ -10016,6 +10016,15 @@
       "source": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv"
     },
     {
+      "game_id": "2026_15_NE_KC",
+      "observed_at": "2026-12-21T20:31:58.176072+00:00",
+      "recorded_at": "2026-12-21T20:32:29.954622+00:00",
+      "home_margin": 10.5,
+      "forecast_generated_at": "2026-12-15T05:34:43.069355+00:00",
+      "forecast_home_margin": 8.107145834451623,
+      "source": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv"
+    },
+    {
       "game_id": "2026_15_NO_TB",
       "observed_at": "2026-12-15T05:34:11.486690+00:00",
       "recorded_at": "2026-12-15T05:34:43.069355+00:00",
