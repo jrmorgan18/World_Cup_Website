@@ -18,7 +18,7 @@ home_image_position: "65% 44%"
 hero_alt: "Ravens kicker Tyler Loop follows his kick at Acrisure Stadium"
 hero_credit: "Baltimore Ravens"
 hero_credit_url: "https://www.baltimoreravens.com/video/tyler-loop-clutch-field-goal-ravens-steelers-week-15-highlights"
-home_feature: true
+home_feature: false
 home_recent: false
 home_recent_label: "First and Five"
 ravens_feature: true
