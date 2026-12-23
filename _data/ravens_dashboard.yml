@@ -11,7 +11,7 @@ meta:
   data_status: week-15-in-progress
   data_notice: >-
     Team stats cover 13 Ravens games and available Week 15 league results. Outside analytics retain their source
-    reporting periods. Editorial unit grades cover all 13 games through Tampa Bay.
+    reporting periods. Editorial unit grades cover all 14 games through Pittsburgh.
 
 metric_definitions:
   - id: "overall_efficiency"
@@ -236,107 +236,95 @@ editorial:
   units:
   - name: Quarterback
     assessment: Solid
-    trend: stable
+    trend: down
     season_grade: B-
-    season_grade_points: 2.7697
-    last_game_grade: B
-    explanation: >-
-      Week 14: Brissett completed 19 of 28 passes for 303 yards and three touchdowns. His tipped screen was intercepted
-      with the Ravens protecting a five-point lead.
-    link: "/ravens/first-and-five-buccaneers-week-fourteen-2026/"
+    season_grade_points: 2.6669
+    last_game_grade: D+
+    explanation: 'Week 15: Brissett threw for 181 yards and was intercepted on the first snap after Humphrey forced a fumble.'
+    link: "/ravens/first-and-five-steelers-week-fifteen-2026/"
   - name: Running backs
     assessment: Solid
-    trend: down
+    trend: stable
     season_grade: B-
-    season_grade_points: 2.5885
+    season_grade_points: 2.5943
     last_game_grade: B-
     explanation: >-
-      Week 14: Hill gained 84 yards on four carries, including a 59-yarder, and added 15 receiving yards. Henry
-      scored but gained only 26 yards on 15 carries.
-    link: "/ravens/first-and-five-buccaneers-week-fourteen-2026/"
+      Week 15: Henry scored and tied Jamal Lewis’ franchise rushing touchdown record. He finished with 40 yards on 10 carries.
+    link: "/ravens/first-and-five-steelers-week-fifteen-2026/"
   - name: Wide receivers
     assessment: Solid
-    trend: down
+    trend: up
     season_grade: B
-    season_grade_points: 3.1039
-    last_game_grade: B
-    explanation: >-
-      Week 14: Flowers had 104 yards and a 47-yard touchdown. Lane caught three passes for 80 yards, including
-      a late third-and-14 conversion. Flowers lost one of his two fumbles.
-    link: "/ravens/first-and-five-buccaneers-week-fourteen-2026/"
+    season_grade_points: 3.12
+    last_game_grade: B+
+    explanation: 'Week 15: All four of Lane’s catches moved the chains. His 23-yard catch on fourth-and-2 kept the tying
+      drive alive.'
+    link: "/ravens/first-and-five-steelers-week-fifteen-2026/"
   - name: Tight ends
     assessment: Mixed
-    trend: stable
+    trend: down
     season_grade: C+
-    season_grade_points: 2.4094
-    last_game_grade: B+
-    explanation: >-
-      Week 14: Cuevas caught all four targets and scored twice. Hibner added 47 yards on two catches. Andrews’
-      lost fumble was returned for a touchdown.
-    link: >-
-      https://www.baltimoreravens.com/news/ravens-grades-snap-counts-buccaneers-josh-cuevas-jakobi-lane-rookies-2026
+    season_grade_points: 2.3802
+    last_game_grade: C
+    explanation: 'Week 15: The tight ends earned a C in the 13–13 tie at Pittsburgh.'
+    link: "/ravens/first-and-five-steelers-week-fifteen-2026/"
   - name: Offensive line
     assessment: Mixed
-    trend: up
+    trend: down
     season_grade: C
-    season_grade_points: 1.9487
-    last_game_grade: B-
-    explanation: >-
-      Week 14: Brissett took one sack as the Ravens gained 303 passing yards. The run game outside Hill’s 59-yarder
-      averaged 2.3 yards per carry.
-    link: https://www.filmstudybaltimore.com/offense-vs-buccaneers-12-13-26-part-1/
+    season_grade_points: 1.9524
+    last_game_grade: C
+    explanation: 'Week 15: The line gave up three sacks to T.J. Watt. The Ravens also failed to convert both third-and-1
+      chances.'
+    link: "/ravens/first-and-five-steelers-week-fifteen-2026/"
   - name: Defensive line
     assessment: Strength
-    trend: up
+    trend: stable
     season_grade: B+
-    season_grade_points: 3.2045
+    season_grade_points: 3.2613
     last_game_grade: A
-    explanation: >-
-      Week 14: Madubuike had two sacks in his return. The front helped hold the league’s leading rushing offense
-      to 72 yards and Bucky Irving to 48 on 17 carries.
-    link: https://www.filmstudybaltimore.com/defense-vs-buccaneers-12-13-26-part-1/
+    explanation: 'Week 15: The front helped hold Pittsburgh to 78 rushing yards on 34 carries, an average of 2.3 yards
+      per attempt.'
+    link: "/ravens/first-and-five-steelers-week-fifteen-2026/"
   - name: Edge rushers
     assessment: Solid
-    trend: down
-    season_grade: B-
-    season_grade_points: 2.6399
-    last_game_grade: B
-    explanation: >-
-      Week 14: Young registered his first full sack and helped set the edge against the run. Green played 61 snaps
-      without a sack, and Hendrickson was inactive.
-    link: >-
-      https://www.baltimoreravens.com/news/ravens-grades-snap-counts-buccaneers-josh-cuevas-jakobi-lane-rookies-2026
-  - name: Linebackers
-    assessment: Mixed
     trend: up
-    season_grade: C+
-    season_grade_points: 2.4867
+    season_grade: B-
+    season_grade_points: 2.6892
     last_game_grade: B+
+    explanation: 'Week 15: Burke and Young shared the Ravens’ only sack. Burke also pressured Rudolph into an overtime
+      incompletion.'
+    link: "/ravens/first-and-five-steelers-week-fifteen-2026/"
+  - name: Linebackers
+    assessment: Solid
+    trend: up
+    season_grade: B-
+    season_grade_points: 2.5948
+    last_game_grade: A
     explanation: >-
-      Week 14: Simpson recorded two sacks, including a fourth-down stop. Roquan Smith led the front seven in the
-      team’s published run-defense grades.
-    link: >-
-      https://www.baltimoreravens.com/news/ravens-grades-snap-counts-buccaneers-josh-cuevas-jakobi-lane-rookies-2026
+      Week 15: The linebackers helped limit Pittsburgh to 2.3 yards per carry. Simpson’s late facemask penalty helped set
+      up a field goal.
+    link: "/ravens/first-and-five-steelers-week-fifteen-2026/"
   - name: Secondary
     assessment: Mixed
-    trend: stable
+    trend: up
     season_grade: C
-    season_grade_points: 2.0008
-    last_game_grade: D
+    season_grade_points: 2.0007
+    last_game_grade: C
     explanation: >-
-      Week 14: Mayfield threw for 306 yards and four touchdowns. Tampa Bay scored on two late-clock drives, including
-      the fourth-down winner to Cade Otton.
-    link: "/ravens/first-and-five-buccaneers-week-fourteen-2026/"
+      Week 15: Humphrey forced a fumble and Tampa broke up two passes on Pittsburgh’s last drive. Metcalf finished with
+      67 yards.
+    link: "/ravens/first-and-five-steelers-week-fifteen-2026/"
   - name: Specialists
     assessment: Mixed
     trend: up
     season_grade: C+
-    season_grade_points: 2.4096
-    last_game_grade: C
+    season_grade_points: 2.4282
+    last_game_grade: B-
     explanation: >-
-      Week 14: Burke blocked an extra point and finished the two-point return. Ali forced a turnover. Patterson
-      missed an extra point and Larvadain muffed a punt the Ravens recovered.
-    link: "/ravens/first-and-five-buccaneers-week-fourteen-2026/"
+      Week 15: Loop hit from 49 and 43 yards in the fourth quarter. Tampa forced a punt-return fumble, and Eckley had a
+      15-yard punt.
+    link: "/ravens/first-and-five-steelers-week-fifteen-2026/"
   weekly_changes:
   - direction: down
     title: Eighth straight loss
@@ -381,13 +369,13 @@ preseason_form:
   points_against: 13
 
 unit_grade_context:
-  season_label: Season through Week 14
-  last_game_label: Week 14 vs. Buccaneers
+  season_label: Season through Week 15
+  last_game_label: Week 15 at Steelers
   analytics_as_of: Each league-wide metric carries its latest published week
-  graded_games: 13
+  graded_games: 14
   rollup_method: >-
-    Equal weight for each of 13 games. The 12-game average and the Tampa Bay grade are combined, then rounded
-    to the nearest letter band. The bye carries no grade.
+    Equal weight for each of 14 games. The 13-game average and the Pittsburgh grade are combined, then rounded to the nearest
+    letter band. The bye carries no grade.
   grade_points:
     A+: 4.33
     A: 4.0
