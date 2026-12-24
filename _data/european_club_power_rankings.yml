@@ -1,4 +1,44 @@
 editions:
+  - id: "2026-27-december-22"
+    label: "December 22 update"
+    season: "2026-27"
+    published: "December 22, 2026"
+    image: "/assets/images/european-power-rankings-2026-12-22-top-20.png"
+    article_url: "/soccer/european-weekend-recap-december-22-2026/#top-20"
+    tiers:
+      - id: 1
+        label: "The Favorites"
+        range: "Ranks 1–4"
+      - id: 2
+        label: "The Challengers"
+        range: "Ranks 5–13"
+      - id: 3
+        label: "The Contenders"
+        range: "Ranks 14–17"
+      - id: 4
+        label: "The Chasing Pack"
+        range: "Ranks 18–20"
+    rankings:
+      - { rank: 1, team: "Barcelona", previous: 1, tier: 1, logo: "/assets/images/club-logos/barcelona.png" }
+      - { rank: 2, team: "Real Madrid", previous: 2, tier: 1, logo: "/assets/images/club-logos/real-madrid.png" }
+      - { rank: 3, team: "Paris Saint-Germain", previous: 3, tier: 1, logo: "/assets/images/club-logos/psg.png" }
+      - { rank: 4, team: "Arsenal", previous: 4, tier: 1, logo: "/assets/images/club-logos/arsenal.png" }
+      - { rank: 5, team: "Lazio", previous: 6, tier: 2, logo: "/assets/images/club-logos/lazio.png" }
+      - { rank: 6, team: "Manchester City", previous: 7, tier: 2, logo: "/assets/images/club-logos/manchester-city.png" }
+      - { rank: 7, team: "Borussia Dortmund", previous: 5, tier: 2, logo: "/assets/images/club-logos/borussia-dortmund.png" }
+      - { rank: 8, team: "Bayern Munich", previous: 8, tier: 2, logo: "/assets/images/club-logos/bayern-munich.png" }
+      - { rank: 9, team: "Inter Milan", previous: 11, tier: 2, logo: "/assets/images/club-logos/inter-milan.png" }
+      - { rank: 10, team: "Bayer Leverkusen", previous: 13, tier: 2, logo: "/assets/images/club-logos/bayer-leverkusen.png" }
+      - { rank: 11, team: "Porto", previous: 10, tier: 2, logo: "/assets/images/club-logos/porto.png" }
+      - { rank: 12, team: "AC Milan", previous: 9, tier: 2, logo: "/assets/images/club-logos/ac-milan.png" }
+      - { rank: 13, team: "Liverpool", previous: 14, tier: 2, logo: "/assets/images/club-logos/liverpool.png" }
+      - { rank: 14, team: "Atlético Madrid", previous: 15, tier: 3, logo: "/assets/images/club-logos/atletico-madrid.png" }
+      - { rank: 15, team: "Como", previous: 16, tier: 3, logo: "/assets/images/club-logos/como.png" }
+      - { rank: 16, team: "Roma", previous: 12, tier: 3, logo: "/assets/images/club-logos/roma.png" }
+      - { rank: 17, team: "Benfica", previous: 18, tier: 3, logo: "/assets/images/club-logos/benfica.png" }
+      - { rank: 18, team: "Brighton", previous: 20, tier: 4, logo: "/assets/images/club-logos/brighton.png" }
+      - { rank: 19, team: "Leeds United", previous: null, tier: 4, logo: "/assets/images/club-logos/leeds-united.png" }
+      - { rank: 20, team: "Juventus", previous: null, tier: 4, logo: "/assets/images/club-logos/juventus.png" }
   - id: "2026-27-december-15"
     label: "December 15 update"
     season: "2026-27"

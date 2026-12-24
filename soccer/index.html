@@ -56,7 +56,7 @@ section_theme: soccer
     <div class="soccer-left-rail">
       {% if best_xi_recap %}
       <a class="soccer-euro-totw-promo" href="{{ best_xi_recap.url | relative_url }}#team-of-the-week">
-        {% include european-weekend-best-xi.html image=best_xi_recap.soccer_promo_image loading="eager" %}
+        {% include european-weekend-best-xi.html image=best_xi_recap.soccer_promo_image alt=best_xi_recap.soccer_promo_alt loading="eager" %}
         <span>European Team of the Week</span>
       </a>
       {% elsif best_xi_image %}

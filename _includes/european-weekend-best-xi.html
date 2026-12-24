@@ -1,4 +1,10 @@
+{% assign best_xi_alt = include.alt | default: "European Weekend Team of the Week" %}
+{% if include.image == '/assets/images/euro-team-of-week-2026-12-15.png' %}
+  {% assign best_xi_alt = "European Weekend Team of the Week in a 3-2-3-2, with Adam Hložek of Hoffenheim as Player of the Week" %}
+{% endif %}
 <div class="euro-weekend-best-xi">
-  <img src="{{ include.image | relative_url }}" alt="European Weekend Team of the Week in a 3-2-3-2, with Adam Hložek of Hoffenheim as Player of the Week" width="1024" height="1536" loading="{{ include.loading }}">
+  <img src="{{ include.image | relative_url }}" alt="{{ best_xi_alt | escape }}" width="1024" height="1536" loading="{{ include.loading }}">
+  {% if include.image == '/assets/images/euro-team-of-week-2026-12-15.png' %}
   <em class="euro-weekend-best-xi__club" aria-hidden="true">(HOFFENHEIM)</em>
+  {% endif %}
 </div>

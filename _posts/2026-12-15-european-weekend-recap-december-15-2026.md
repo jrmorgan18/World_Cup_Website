@@ -18,10 +18,10 @@ hero_credit: "FC Barcelona"
 hero_credit_url: "https://www.fcbarcelona.com/en/news/4622784/malaga-0-6-fc-barcelona-six-of-the-best"
 source_docx: "articles/European Power Rankings_ Spain Leads the Way, Dortmund Surpasses Bayern and Porto Makes a Statement.docx"
 home_feature: false
-home_recent: true
+home_recent: false
 home_recent_label: "European Weekend Recap"
 home_recent_theme: "soccer"
-euro_weekend_recap_feature: true
+euro_weekend_recap_feature: false
 power_rankings_edition: "2026-27-december-15"
 soccer_promo_image: "/assets/images/euro-team-of-week-2026-12-15.png"
 feature_label: "European Weekend Recap"
