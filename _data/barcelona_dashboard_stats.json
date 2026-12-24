@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T14:24:55Z",
-  "as_of": "2026-12-23",
+  "generated_at": "2026-12-24T14:26:19Z",
+  "as_of": "2026-12-24",
   "season": 2026,
   "season_label": "2026-27",
   "team": {
@@ -6228,100 +6228,46 @@
   "injuries": [],
   "rotation": {
     "window_days": 21,
-    "window_start": "2026-12-02",
-    "window_end": "2026-12-23",
-    "matches_in_window": 5,
-    "available_minutes": 450,
+    "window_start": "2026-12-03",
+    "window_end": "2026-12-24",
+    "matches_in_window": 4,
+    "available_minutes": 360,
     "players": [
       {
         "player_id": "368992",
         "name": "Pau Cubarsí",
         "position_abbr": "D",
-        "minutes": 450,
-        "starts": 5,
-        "matches": 5,
+        "minutes": 360,
+        "starts": 4,
+        "matches": 4,
         "share": 100.0
       },
       {
         "player_id": "231692",
         "name": "Jules Koundé",
         "position_abbr": "D",
-        "minutes": 446,
-        "starts": 5,
-        "matches": 5,
-        "share": 99.1
+        "minutes": 360,
+        "starts": 4,
+        "matches": 4,
+        "share": 100.0
       },
       {
         "player_id": "297362",
         "name": "Joan García",
         "position_abbr": "G",
-        "minutes": 423,
-        "starts": 5,
-        "matches": 5,
-        "share": 94.0
+        "minutes": 333,
+        "starts": 4,
+        "matches": 4,
+        "share": 92.5
       },
       {
         "player_id": "128714",
         "name": "Eric García",
         "position_abbr": "D",
-        "minutes": 407,
-        "starts": 5,
-        "matches": 5,
-        "share": 90.4
-      },
-      {
-        "player_id": "312015",
-        "name": "Gerard Martín",
-        "position_abbr": "D",
-        "minutes": 378,
+        "minutes": 317,
         "starts": 4,
-        "matches": 5,
-        "share": 84.0
-      },
-      {
-        "player_id": "231828",
-        "name": "Rodri",
-        "position_abbr": "M",
-        "minutes": 376,
-        "starts": 5,
-        "matches": 5,
-        "share": 83.6
-      },
-      {
-        "player_id": "268782",
-        "name": "Anthony Gordon",
-        "position_abbr": "F",
-        "minutes": 375,
-        "starts": 5,
-        "matches": 5,
-        "share": 83.3
-      },
-      {
-        "player_id": "231050",
-        "name": "Raphinha",
-        "position_abbr": "F",
-        "minutes": 361,
-        "starts": 4,
-        "matches": 5,
-        "share": 80.2
-      },
-      {
-        "player_id": "227765",
-        "name": "Dani Olmo",
-        "position_abbr": "M",
-        "minutes": 347,
-        "starts": 4,
-        "matches": 5,
-        "share": 77.1
-      },
-      {
-        "player_id": "274913",
-        "name": "Karim Adeyemi",
-        "position_abbr": "F",
-        "minutes": 336,
-        "starts": 4,
-        "matches": 5,
-        "share": 74.7
+        "matches": 4,
+        "share": 88.1
       },
       {
         "player_id": "354334",
@@ -6330,43 +6276,88 @@
         "minutes": 312,
         "starts": 4,
         "matches": 4,
-        "share": 69.3
+        "share": 86.7
+      },
+      {
+        "player_id": "274913",
+        "name": "Karim Adeyemi",
+        "position_abbr": "F",
+        "minutes": 308,
+        "starts": 4,
+        "matches": 4,
+        "share": 85.6
+      },
+      {
+        "player_id": "231828",
+        "name": "Rodri",
+        "position_abbr": "M",
+        "minutes": 297,
+        "starts": 4,
+        "matches": 4,
+        "share": 82.5
+      },
+      {
+        "player_id": "268782",
+        "name": "Anthony Gordon",
+        "position_abbr": "F",
+        "minutes": 289,
+        "starts": 4,
+        "matches": 4,
+        "share": 80.3
+      },
+      {
+        "player_id": "312015",
+        "name": "Gerard Martín",
+        "position_abbr": "D",
+        "minutes": 288,
+        "starts": 3,
+        "matches": 4,
+        "share": 80.0
+      },
+      {
+        "player_id": "231050",
+        "name": "Raphinha",
+        "position_abbr": "F",
+        "minutes": 271,
+        "starts": 3,
+        "matches": 4,
+        "share": 75.3
+      },
+      {
+        "player_id": "227765",
+        "name": "Dani Olmo",
+        "position_abbr": "M",
+        "minutes": 268,
+        "starts": 3,
+        "matches": 4,
+        "share": 74.4
       },
       {
         "player_id": "176399",
         "name": "João Cancelo",
         "position_abbr": "D",
-        "minutes": 172,
-        "starts": 1,
-        "matches": 4,
-        "share": 38.2
-      },
-      {
-        "player_id": "250465",
-        "name": "Pedri",
-        "position_abbr": "M",
-        "minutes": 143,
+        "minutes": 168,
         "starts": 1,
         "matches": 3,
-        "share": 31.8
+        "share": 46.7
       },
       {
         "player_id": "217289",
         "name": "Gabriel Jesus",
         "position_abbr": "F",
-        "minutes": 106,
+        "minutes": 102,
         "starts": 1,
-        "matches": 5,
-        "share": 23.6
+        "matches": 4,
+        "share": 28.3
       },
       {
         "player_id": "323702",
         "name": "Gavi",
         "position_abbr": "M",
-        "minutes": 85,
+        "minutes": 74,
         "starts": 1,
-        "matches": 5,
-        "share": 18.9
+        "matches": 4,
+        "share": 20.6
       },
       {
         "player_id": "376423",
@@ -6375,16 +6366,16 @@
         "minutes": 65,
         "starts": 0,
         "matches": 2,
-        "share": 14.4
+        "share": 18.1
       },
       {
-        "player_id": "362150",
-        "name": "Lamine Yamal",
-        "position_abbr": "F",
-        "minutes": 62,
-        "starts": 1,
-        "matches": 1,
-        "share": 13.8
+        "player_id": "250465",
+        "name": "Pedri",
+        "position_abbr": "M",
+        "minutes": 53,
+        "starts": 0,
+        "matches": 2,
+        "share": 14.7
       },
       {
         "player_id": "323703",
@@ -6393,7 +6384,7 @@
         "minutes": 39,
         "starts": 0,
         "matches": 2,
-        "share": 8.7
+        "share": 10.8
       },
       {
         "player_id": "187946",
@@ -6402,7 +6393,7 @@
         "minutes": 27,
         "starts": 0,
         "matches": 1,
-        "share": 6.0
+        "share": 7.5
       },
       {
         "player_id": "403582",
@@ -6411,16 +6402,7 @@
         "minutes": 18,
         "starts": 0,
         "matches": 1,
-        "share": 4.0
-      },
-      {
-        "player_id": "186430",
-        "name": "Andreas Christensen",
-        "position_abbr": "D",
-        "minutes": 11,
-        "starts": 0,
-        "matches": 1,
-        "share": 2.4
+        "share": 5.0
       },
       {
         "player_id": "403575",
@@ -6429,26 +6411,21 @@
         "minutes": 11,
         "starts": 0,
         "matches": 1,
-        "share": 2.4
+        "share": 3.1
       }
     ]
   },
   "congestion": {
     "window_days": 21,
-    "matches_last_window": 5,
-    "matches_per_week": 1.67,
-    "load_level": "Moderate",
+    "matches_last_window": 4,
+    "matches_per_week": 1.33,
+    "load_level": "Light",
     "shortest_rest_recent": 3,
-    "average_rest_recent": 4.2,
+    "average_rest_recent": 4.7,
     "matches_next_14_days": 1,
     "matches_next_30_days": 4,
     "shortest_rest_upcoming": 3,
     "recent": [
-      {
-        "date": "2026-12-02T20:30Z",
-        "competition": "laliga",
-        "opponent": "Atlético"
-      },
       {
         "date": "2026-12-05T20:00Z",
         "competition": "laliga",
