@@ -1285,6 +1285,25 @@ a.soccer-euro-totw-promo:hover img { opacity:.92; }
 .ravens-article-figure--graphic { padding:0; overflow:hidden; background:#15121a; }
 .article-body .ravens-article-figure--graphic img { display:block; aspect-ratio:auto; object-fit:contain; }
 .ravens-article-figure--graphic figcaption { padding:11px 16px 13px; background:#f4f1f7; }
+@media (max-width: 600px) {
+  .ravens-article-figure:has(> a[href$=".svg"]) {
+    margin-inline: -12px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+  }
+  .ravens-article-figure:has(> a[href$=".svg"]) figcaption {
+    padding: 6px 12px 0;
+    background: transparent;
+    color: #c6bacf;
+    font-size: .75rem;
+    line-height: 1.35;
+    text-align: left;
+  }
+  .ravens-article-figure:has(> a[href$=".svg"]) figcaption a {
+    color: var(--de-purple-light);
+  }
+}
 .efficiency-index-table-wrap { margin:28px 0 36px; overflow-x:auto; border:1px solid #d9dfe6; background:#f9fafc; box-shadow:0 16px 36px rgba(8,23,42,.12); }
 .article-body .efficiency-index-table { width:100%; min-width:680px; margin:0; border-collapse:collapse; color:#17263a; font-family:var(--font-display); }
 .article-body .efficiency-index-table th,.article-body .efficiency-index-table td { padding:11px 14px; border:0; border-bottom:1px solid #e2e7ed; text-align:center; vertical-align:middle; font-size:.72rem; font-weight:600; color:#17263a; background:#f9fafc; }
