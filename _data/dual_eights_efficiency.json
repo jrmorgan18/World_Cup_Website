@@ -2,7 +2,7 @@
   "season": 2026,
   "through_week": 16,
   "model_version": "2.1",
-  "as_of": "2026-12-25",
+  "as_of": "2026-12-26",
   "label": "Through available Week 16 games · v2.1",
   "sample_note": "Completed games only · 45% offense / 45% defense / 10% special teams",
   "article_url": "/ravens/dual-eights-efficiency-index-week-four-2026/",
@@ -15,7 +15,7 @@
       "full_name": "San Francisco 49ers",
       "record": "13-1",
       "value": 67.9,
-      "unrounded_value": 67.93246665583844,
+      "unrounded_value": 67.93863218043296,
       "offense_rank": 1,
       "defense_rank": 11,
       "special_teams_rank": 27
@@ -27,7 +27,7 @@
       "full_name": "Jacksonville Jaguars",
       "record": "10-4",
       "value": 65.1,
-      "unrounded_value": 65.0825233357716,
+      "unrounded_value": 65.0801312321208,
       "offense_rank": 8,
       "defense_rank": 3,
       "special_teams_rank": 15
@@ -37,24 +37,24 @@
       "abbr": "SEA",
       "name": "Seahawks",
       "full_name": "Seattle Seahawks",
-      "record": "9-5",
-      "value": 64.3,
-      "unrounded_value": 64.3466883561791,
-      "offense_rank": 14,
+      "record": "10-5",
+      "value": 64.7,
+      "unrounded_value": 64.73479648698918,
+      "offense_rank": 12,
       "defense_rank": 2,
-      "special_teams_rank": 2
+      "special_teams_rank": 1
     },
     {
       "rank": 4,
-      "abbr": "LA",
-      "name": "Rams",
-      "full_name": "Los Angeles Rams",
-      "record": "8-6",
-      "value": 61.4,
-      "unrounded_value": 61.353441938950276,
-      "offense_rank": 7,
-      "defense_rank": 6,
-      "special_teams_rank": 29
+      "abbr": "CHI",
+      "name": "Bears",
+      "full_name": "Chicago Bears",
+      "record": "12-3",
+      "value": 61.6,
+      "unrounded_value": 61.643869431379244,
+      "offense_rank": 10,
+      "defense_rank": 8,
+      "special_teams_rank": 3
     },
     {
       "rank": 5,
@@ -62,23 +62,23 @@
       "name": "Chiefs",
       "full_name": "Kansas City Chiefs",
       "record": "9-5",
-      "value": 60.9,
-      "unrounded_value": 60.93710617859675,
+      "value": 61.0,
+      "unrounded_value": 60.95194835077908,
       "offense_rank": 5,
-      "defense_rank": 7,
+      "defense_rank": 6,
       "special_teams_rank": 31
     },
     {
       "rank": 6,
-      "abbr": "CHI",
-      "name": "Bears",
-      "full_name": "Chicago Bears",
-      "record": "11-3",
-      "value": 60.8,
-      "unrounded_value": 60.84660876148827,
-      "offense_rank": 10,
-      "defense_rank": 9,
-      "special_teams_rank": 4
+      "abbr": "LA",
+      "name": "Rams",
+      "full_name": "Los Angeles Rams",
+      "record": "8-7",
+      "value": 60.7,
+      "unrounded_value": 60.681775353878066,
+      "offense_rank": 6,
+      "defense_rank": 7,
+      "special_teams_rank": 29
     },
     {
       "rank": 7,
@@ -87,10 +87,10 @@
       "full_name": "Detroit Lions",
       "record": "11-3",
       "value": 59.4,
-      "unrounded_value": 59.4405903575063,
+      "unrounded_value": 59.43403881253752,
       "offense_rank": 2,
       "defense_rank": 22,
-      "special_teams_rank": 6
+      "special_teams_rank": 5
     },
     {
       "rank": 8,
@@ -99,31 +99,31 @@
       "full_name": "Minnesota Vikings",
       "record": "10-4",
       "value": 58.3,
-      "unrounded_value": 58.27306865270445,
+      "unrounded_value": 58.25431800841807,
       "offense_rank": 26,
       "defense_rank": 1,
-      "special_teams_rank": 1
+      "special_teams_rank": 2
     },
     {
       "rank": 9,
       "abbr": "BUF",
       "name": "Bills",
       "full_name": "Buffalo Bills",
-      "record": "12-2",
-      "value": 56.8,
-      "unrounded_value": 56.791971020046915,
+      "record": "13-2",
+      "value": 56.4,
+      "unrounded_value": 56.402528903288356,
       "offense_rank": 4,
-      "defense_rank": 27,
-      "special_teams_rank": 5
+      "defense_rank": 23,
+      "special_teams_rank": 7
     },
     {
       "rank": 10,
       "abbr": "DEN",
       "name": "Broncos",
       "full_name": "Denver Broncos",
-      "record": "11-3",
-      "value": 53.8,
-      "unrounded_value": 53.759633843383995,
+      "record": "11-4",
+      "value": 53.7,
+      "unrounded_value": 53.69808158424119,
       "offense_rank": 22,
       "defense_rank": 4,
       "special_teams_rank": 9
@@ -135,9 +135,9 @@
       "full_name": "Cincinnati Bengals",
       "record": "9-5",
       "value": 53.2,
-      "unrounded_value": 53.171664428090445,
-      "offense_rank": 6,
-      "defense_rank": 25,
+      "unrounded_value": 53.177211213516436,
+      "offense_rank": 7,
+      "defense_rank": 26,
       "special_teams_rank": 8
     },
     {
@@ -147,10 +147,10 @@
       "full_name": "Tampa Bay Buccaneers",
       "record": "5-9",
       "value": 52.6,
-      "unrounded_value": 52.59725787906346,
+      "unrounded_value": 52.57872220535018,
       "offense_rank": 23,
       "defense_rank": 5,
-      "special_teams_rank": 7
+      "special_teams_rank": 6
     },
     {
       "rank": 13,
@@ -158,8 +158,8 @@
       "name": "Patriots",
       "full_name": "New England Patriots",
       "record": "8-6",
-      "value": 51.6,
-      "unrounded_value": 51.5838015562753,
+      "value": 51.7,
+      "unrounded_value": 51.65149115435039,
       "offense_rank": 11,
       "defense_rank": 13,
       "special_teams_rank": 10
@@ -171,9 +171,9 @@
       "full_name": "Carolina Panthers",
       "record": "8-6",
       "value": 49.1,
-      "unrounded_value": 49.1059515063107,
+      "unrounded_value": 49.07077115372992,
       "offense_rank": 9,
-      "defense_rank": 26,
+      "defense_rank": 27,
       "special_teams_rank": 13
     },
     {
@@ -182,8 +182,8 @@
       "name": "Browns",
       "full_name": "Cleveland Browns",
       "record": "8-6",
-      "value": 46.7,
-      "unrounded_value": 46.73494912396011,
+      "value": 46.8,
+      "unrounded_value": 46.76202880544532,
       "offense_rank": 17,
       "defense_rank": 12,
       "special_teams_rank": 22
@@ -195,34 +195,34 @@
       "full_name": "Houston Texans",
       "record": "6-9",
       "value": 45.9,
-      "unrounded_value": 45.89811963416771,
+      "unrounded_value": 45.93051775193668,
       "offense_rank": 27,
       "defense_rank": 10,
       "special_teams_rank": 14
     },
     {
       "rank": 17,
-      "abbr": "GB",
-      "name": "Packers",
-      "full_name": "Green Bay Packers",
-      "record": "8-6",
-      "value": 45.7,
-      "unrounded_value": 45.6563625806678,
-      "offense_rank": 12,
-      "defense_rank": 16,
-      "special_teams_rank": 30
-    },
-    {
-      "rank": 18,
       "abbr": "PIT",
       "name": "Steelers",
       "full_name": "Pittsburgh Steelers",
       "record": "8-5-1",
       "value": 45.6,
-      "unrounded_value": 45.57642922452894,
+      "unrounded_value": 45.58135990654374,
       "offense_rank": 29,
-      "defense_rank": 8,
+      "defense_rank": 9,
       "special_teams_rank": 11
+    },
+    {
+      "rank": 18,
+      "abbr": "GB",
+      "name": "Packers",
+      "full_name": "Green Bay Packers",
+      "record": "8-7",
+      "value": 45.3,
+      "unrounded_value": 45.29584657602858,
+      "offense_rank": 14,
+      "defense_rank": 16,
+      "special_teams_rank": 30
     },
     {
       "rank": 19,
@@ -231,7 +231,7 @@
       "full_name": "New York Giants",
       "record": "8-5-1",
       "value": 44.8,
-      "unrounded_value": 44.79399452814514,
+      "unrounded_value": 44.79848417876892,
       "offense_rank": 19,
       "defense_rank": 14,
       "special_teams_rank": 19
@@ -243,7 +243,7 @@
       "full_name": "Washington Commanders",
       "record": "6-7-1",
       "value": 44.1,
-      "unrounded_value": 44.087821222607275,
+      "unrounded_value": 44.09188629037973,
       "offense_rank": 18,
       "defense_rank": 17,
       "special_teams_rank": 12
@@ -255,7 +255,7 @@
       "full_name": "Baltimore Ravens",
       "record": "4-9-1",
       "value": 44.0,
-      "unrounded_value": 43.99782150229589,
+      "unrounded_value": 44.00568993150219,
       "offense_rank": 16,
       "defense_rank": 15,
       "special_teams_rank": 26
@@ -267,7 +267,7 @@
       "full_name": "Dallas Cowboys",
       "record": "5-9",
       "value": 43.4,
-      "unrounded_value": 43.396668249650496,
+      "unrounded_value": 43.440995155675466,
       "offense_rank": 3,
       "defense_rank": 31,
       "special_teams_rank": 20
@@ -278,8 +278,8 @@
       "name": "Jets",
       "full_name": "New York Jets",
       "record": "5-9",
-      "value": 43.3,
-      "unrounded_value": 43.33903384190211,
+      "value": 43.4,
+      "unrounded_value": 43.375728392863145,
       "offense_rank": 13,
       "defense_rank": 28,
       "special_teams_rank": 16
@@ -291,7 +291,7 @@
       "full_name": "Arizona Cardinals",
       "record": "4-10",
       "value": 38.1,
-      "unrounded_value": 38.06082891744249,
+      "unrounded_value": 38.098906367483835,
       "offense_rank": 21,
       "defense_rank": 24,
       "special_teams_rank": 24
@@ -303,7 +303,7 @@
       "full_name": "Atlanta Falcons",
       "record": "4-10",
       "value": 38.0,
-      "unrounded_value": 38.03167794765708,
+      "unrounded_value": 38.03072834584331,
       "offense_rank": 24,
       "defense_rank": 18,
       "special_teams_rank": 28
@@ -315,7 +315,7 @@
       "full_name": "Indianapolis Colts",
       "record": "4-10",
       "value": 37.0,
-      "unrounded_value": 37.03483913185618,
+      "unrounded_value": 37.04126870802075,
       "offense_rank": 28,
       "defense_rank": 21,
       "special_teams_rank": 21
@@ -327,9 +327,9 @@
       "full_name": "New Orleans Saints",
       "record": "4-10",
       "value": 35.8,
-      "unrounded_value": 35.804311864953235,
+      "unrounded_value": 35.79830491516126,
       "offense_rank": 25,
-      "defense_rank": 23,
+      "defense_rank": 25,
       "special_teams_rank": 25
     },
     {
@@ -339,10 +339,10 @@
       "full_name": "Philadelphia Eagles",
       "record": "4-11",
       "value": 34.4,
-      "unrounded_value": 34.367763043129955,
+      "unrounded_value": 34.366104724284824,
       "offense_rank": 31,
       "defense_rank": 20,
-      "special_teams_rank": 3
+      "special_teams_rank": 4
     },
     {
       "rank": 29,
@@ -350,8 +350,8 @@
       "name": "Chargers",
       "full_name": "Los Angeles Chargers",
       "record": "2-12",
-      "value": 34.1,
-      "unrounded_value": 34.056525047215786,
+      "value": 34.0,
+      "unrounded_value": 34.04810485728182,
       "offense_rank": 30,
       "defense_rank": 19,
       "special_teams_rank": 17
@@ -363,7 +363,7 @@
       "full_name": "Tennessee Titans",
       "record": "3-11",
       "value": 33.3,
-      "unrounded_value": 33.33733806745214,
+      "unrounded_value": 33.342168072089876,
       "offense_rank": 15,
       "defense_rank": 30,
       "special_teams_rank": 23
@@ -375,7 +375,7 @@
       "full_name": "Las Vegas Raiders",
       "record": "5-9",
       "value": 28.1,
-      "unrounded_value": 28.12480518573557,
+      "unrounded_value": 28.13726668366358,
       "offense_rank": 20,
       "defense_rank": 32,
       "special_teams_rank": 18
@@ -387,7 +387,7 @@
       "full_name": "Miami Dolphins",
       "record": "1-13",
       "value": 21.1,
-      "unrounded_value": 21.055405684168214,
+      "unrounded_value": 21.065161645458076,
       "offense_rank": 32,
       "defense_rank": 29,
       "special_teams_rank": 32
