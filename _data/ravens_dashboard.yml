@@ -6,11 +6,11 @@
 meta:
   season: 2026
   season_label: 2026 Season
-  last_updated: '2026-12-19'
-  update_context: Buccaneers results · Pittsburgh matchup and availability
-  data_status: week-15-in-progress
+  last_updated: '2026-12-26'
+  update_context: Steelers tie · Cleveland matchup and availability
+  data_status: week-16-in-progress
   data_notice: >-
-    Team stats cover 13 Ravens games and available Week 15 league results. Outside analytics retain their source
+    Team stats cover 14 Ravens games and available Week 16 league results. Outside analytics retain their source
     reporting periods. Editorial unit grades cover all 14 games through Pittsburgh.
 
 metric_definitions:
@@ -136,103 +136,109 @@ scorecard_groups:
 editorial:
   state:
     summary: >-
-      The Ravens are 4-9 after a 33-32 loss to Tampa Bay. They visit Pittsburgh on an eight-game skid, with their
-      final four games against AFC North opponents.
+      The Ravens are 4-9-1 after a 13-13 overtime tie in Pittsburgh. Cleveland visits Sunday looking to stay in
+      the playoff race and sweep the season series.
     biggest_strength: >-
-      The Ravens recorded 14 sacks over the past two games. Brissett threw for 303 yards and three touchdowns
-      against Tampa Bay.
+      The Ravens allowed just 78 rushing yards on 34 carries in Pittsburgh and kept the Steelers scoreless in overtime.
     biggest_concern: >-
-      Three giveaways erased a strong offensive day against Tampa Bay. Pittsburgh has a plus-nine turnover margin
-      and the Ravens are minus-nine.
+      The offense went 0-for-13 on third down. Ten of those attempts required at least seven yards.
     changed_this_week: >-
-      Wiggins and Martin are out. Green is questionable, Hendrickson and Walker went on injured reserve, and Loop
-      was activated.
+      Mike Green is out, Nate Wiggins is doubtful and five other defensive backs are questionable. Jacoby Brissett
+      will start against Cleveland.
   metric_assessments:
     overall_efficiency:
       status: Average
-      reviewed_value: 43.9
-      reviewed_rank: 20
-      interpretation: The current league comparison includes 13 Ravens games and available Week 15 results.
+      reviewed_value: 44.0
+      reviewed_rank: 21
+      interpretation: >-
+        The Ravens rank 21st in the opponent-adjusted Efficiency Index after the tie in Pittsburgh.
     point_differential:
       status: Concern
       reviewed_value: -56
       reviewed_rank: 23
-      interpretation: The one-point loss to Tampa Bay moved the season point differential to minus 56.
+      interpretation: >-
+        The tie left the Ravens at minus 56 for the season, with 310 points scored and 366 allowed.
     turnover_differential:
       status: Concern
-      reviewed_value: -9
-      reviewed_rank: 29
-      interpretation: Three giveaways and one takeaway against Tampa Bay moved the Ravens to minus nine.
+      reviewed_value: -8
+      reviewed_rank: 27
+      interpretation: >-
+        Two takeaways and one giveaway in Pittsburgh improved the margin by one. The Ravens scored three points off those turnovers.
     offensive_epa_per_play:
       status: Average
-      reviewed_value: 0.01
-      reviewed_rank: 15
-      interpretation: The Ravens finished at minus 0.03 EPA per play against Tampa Bay. This card shows the full
-        season rate.
+      reviewed_value: -0.0
+      reviewed_rank: 19
+      interpretation: >-
+        The Ravens averaged minus 0.16 EPA per play in Pittsburgh. Their season average is close to zero.
     offensive_success_rate:
       status: Average
-      reviewed_value: 45.0
-      reviewed_rank: 14
-      interpretation: The Ravens succeeded on 40.4% of qualifying plays against Tampa Bay, below their season
-        rate.
+      reviewed_value: 44.3
+      reviewed_rank: 15
+      interpretation: >-
+        The Ravens succeeded on 35% of eligible plays in Pittsburgh, below their season rate.
     explosive_play_rate:
       status: Good
-      reviewed_value: 10.4
-      reviewed_rank: 6
-      interpretation: The Ravens rank in the top quarter of the league on runs of at least 10 yards and passes
-        of at least 20.
+      reviewed_value: 10.2
+      reviewed_rank: 7
+      interpretation: >-
+        The Ravens rank seventh in explosive plays. Cleveland allows an explosive gain on 11.2% of eligible plays.
     red_zone_td_rate:
       status: Average
-      reviewed_value: 58.5
-      reviewed_rank: 14
-      interpretation: The Ravens have scored touchdowns on 58.5% of qualifying red-zone drives.
+      reviewed_value: 59.5
+      reviewed_rank: 15
+      interpretation: >-
+        Derrick Henry scored the only Ravens touchdown in Pittsburgh, his 45th rushing score with the team.
     defensive_epa_per_play:
       status: Average
-      reviewed_value: 0.03
-      reviewed_rank: 20
-      interpretation: Tampa Bay averaged 0.12 EPA per play despite taking six sacks.
+      reviewed_value: 0.02
+      reviewed_rank: 15
+      interpretation: >-
+        Pittsburgh averaged minus 0.14 EPA per play against the Ravens in Week 15.
     defensive_success_rate:
-      status: Concern
-      reviewed_value: 45.7
-      reviewed_rank: 21
-      interpretation: Tampa Bay succeeded on 53.4% of qualifying offensive plays.
+      status: Average
+      reviewed_value: 44.6
+      reviewed_rank: 17
+      interpretation: >-
+        The Steelers succeeded on 32.9% of qualifying plays, well below the Ravens’ season rate allowed.
     explosive_play_rate_allowed:
       status: Good
-      reviewed_value: 8.5
-      reviewed_rank: 9
-      interpretation: This season rate counts opposing runs of at least 10 yards and passes of at least 20.
+      reviewed_value: 7.7
+      reviewed_rank: 6
+      interpretation: >-
+        The Ravens rank sixth in limiting explosive plays. Cleveland’s short passing game puts a premium on tackling.
     opponent_red_zone_td_rate:
       status: Concern
-      reviewed_value: 63.8
-      reviewed_rank: 22
-      interpretation: Tampa Bay scored touchdowns on all four red-zone trips.
+      reviewed_value: 63.3
+      reviewed_rank: 21
+      interpretation: >-
+        Cleveland scores a touchdown on 48.6% of its red-zone possessions, ranking 28th in the league.
   overviews:
     offense:
       status: Problem
       assessment: >-
-        The Ravens gained 407 yards and scored four offensive touchdowns against Tampa Bay. Three giveaways undermined
-        that production.
-      trend_summary: Early-down passing can help the Ravens avoid long-yardage situations against Pittsburgh.
+        The Ravens drove 80 yards for their only touchdown in Pittsburgh without facing a third down. They failed
+        to convert all 13 third downs elsewhere.
+      trend_summary: Early carries for Justice Hill could help the Ravens attack Cleveland’s aggressive front.
       metric_ids:
       - offensive_epa_per_play
       - explosive_play_rate
       - red_zone_td_rate
       links:
-      - label: Five takeaways from the Tampa Bay loss
-        url: "/ravens/first-and-five-buccaneers-week-fourteen-2026/"
+      - label: Five takeaways from the Steelers tie
+        url: "/ravens/first-and-five-steelers-week-fifteen-2026/"
     defense:
       status: Concern
       assessment: >-
-        The Ravens held Tampa Bay to 72 rushing yards and recorded six sacks. Baker Mayfield still threw four
-        touchdowns.
-      trend_summary: Wiggins and Martin are out against a Pittsburgh offense with a downfield threat in DK Metcalf.
+        The Ravens held Pittsburgh to three points after halftime. T.J. Tampa broke up two passes on the Steelers’
+        last possession.
+      trend_summary: Kyle Hamilton’s availability could determine how the Ravens cover Harold Fannin Jr.
       metric_ids:
       - defensive_epa_per_play
       - defensive_success_rate
       - explosive_play_rate_allowed
       links:
-      - label: Ravens–Steelers game preview
-        url: "/ravens/ravens-steelers-week-fifteen-preview-2026/"
+      - label: Ravens–Browns game preview
+        url: "/ravens/ravens-browns-week-sixteen-preview-2026/"
   units:
   - name: Quarterback
     assessment: Solid
@@ -326,40 +332,34 @@ editorial:
       15-yard punt.
     link: "/ravens/first-and-five-steelers-week-fifteen-2026/"
   weekly_changes:
-  - direction: down
-    title: Eighth straight loss
-    text: Tampa Bay won 33-32 on a fourth-down touchdown as time expired.
   - direction: up
-    title: Explosive offense and six sacks
-    text: Brissett threw for three touchdowns and Madubuike recorded two sacks in his return.
+    title: Defense holds up in overtime
+    text: The Ravens held the Steelers to 2.3 yards per carry and stopped both overtime possessions.
   - direction: down
-    title: Cornerback depth tested
-    text: Wiggins and Martin are both out with concussions. Hendrickson and Walker went on injured reserve.
+    title: Third-down struggles
+    text: The Ravens went 0-for-13 on third down and scored just three points off two takeaways.
+  - direction: down
+    title: Seven defenders carry game designations
+    text: Green is out, Wiggins is doubtful and five defensive backs are questionable.
   - direction: up
-    title: Tyler Loop activated
-    text: Loop returns to kick at Pittsburgh after missing five games.
+    title: Lane moves the chains
+    text: All four of Ja’Kobi Lane’s catches went for first downs, including a 23-yard grab on fourth-and-2.
   championship_check:
   - category: Quarterback play
     status: Unclear
-    explanation: >-
-      Brissett has averaged 292.5 passing yards in four Ravens starts. Ball security matters against Pittsburgh’s
-      opportunistic defense.
+    explanation: Brissett starts against Cleveland after throwing for 181 yards and an interception in Pittsburgh.
   - category: Pass protection
-    status: Trending Right
-    explanation: Brissett was sacked once against Tampa Bay. Pittsburgh’s edge rush tests the tackles.
+    status: Concern
+    explanation: T.J. Watt sacked Brissett three times. Cleveland enters the rematch with 40 sacks.
   - category: Explosive offense
     status: Unclear
-    explanation: >-
-      Flowers and Lane combined for 184 receiving yards against Tampa Bay. Pittsburgh is among the league leaders
-      at limiting yards after the catch.
+    explanation: Lane has seven catches for 143 yards over the last two games. Hill has averaged 8.49 yards per carry over six.
   - category: Four-man pass rush
-    status: Unclear
-    explanation: The Ravens recorded 14 sacks in two games. Hendrickson is on injured reserve and Green is questionable.
+    status: Concern
+    explanation: Young and Burke shared the only sack in Pittsburgh. Green is out and Hendrickson is on injured reserve.
   - category: Health
     status: Concern
-    explanation: >-
-      The Ravens are without Wiggins and Martin for Pittsburgh. Loop was activated and Madubuike carries no game
-      designation.
+    explanation: Hamilton, Humphrey, Martin, Kone and Jackson are questionable. Wiggins is doubtful.
 
 preseason_form:
   sequence: ["W", "W", "W"]
@@ -411,57 +411,60 @@ preseason_last_game:
   source_url: "https://www.baltimoreravens.com/news/ravens-dominate-commanders-2026-nfl-preseason-undefeated"
 
 matchup_focus:
-  team: PIT
-  label: Steelers matchup lens · Week 15
+  team: CLE
+  label: Browns matchup lens · Week 16
   items:
-  - title: Protect the football
-    text: Pittsburgh has 20 takeaways and a plus-nine margin. The Ravens have 20 giveaways and a minus-nine margin.
-    source_url: "/ravens/ravens-steelers-week-fifteen-preview-2026/"
-  - title: Pressure Rudolph with four
+  - title: Keep Sanders in the pocket
     text: >-
-      Pittsburgh has struggled under pressure. The Ravens need coverage help for DK Metcalf with two cornerbacks
-      out.
-    source_url: "/ravens/ravens-steelers-week-fifteen-preview-2026/"
-  - title: Find early-down passing windows
-    text: Pittsburgh allows a league-low 84.5 rushing yards per game. Early throws could open lanes for Henry
-      later.
-    source_url: "/ravens/ravens-steelers-week-fifteen-preview-2026/"
+      Shedeur Sanders completes 88.9% of his passes from a clean pocket and 49% under pressure. He has run for
+      120 yards over his last three starts.
+    source_url: "/ravens/ravens-browns-week-sixteen-preview-2026/#pass-rush"
+  - title: Tackle Fannin after the catch
+    text: >-
+      The Ravens held Harold Fannin Jr. to one catch for nine yards in October. He has averaged 79.9 receiving yards
+      over his last seven games.
+    source_url: "/ravens/ravens-browns-week-sixteen-preview-2026/#secondary"
+  - title: Give Hill early carries
+    text: >-
+      Justice Hill has 314 yards on 37 carries over six games. Cleveland ranks first in run stuff rate but allows
+      explosive runs at the highest rate in the league, according to Early Downs.
+    source_url: "/ravens/ravens-browns-week-sixteen-preview-2026/#justice-hill"
 
 confirmed_quarterback:
-  week: 15
-  opponent: PIT
+  week: 16
+  opponent: CLE
   name: Jacoby Brissett
-  source_url: >-
-    https://www.baltimoreravens.com/news/ravens-steelers-week-15-game-preview-zay-flowers-derrick-henry-jacoby-brissett-jesse-minter-mike-mccarthy
+  source_url: https://www.baltimoreravens.com/news/calais-campbell-future-retirement-finish-strong-zay-flowers-jacoby-brissett-browns-practice-squad-transactions-jeremiah-moon
 
 opponent_availability:
-  team: PIT
-  label: Steelers availability · December 19 check
+  team: CLE
+  label: Browns availability · December 26 check
   note: >-
-    Friday game designations with Saturday’s kicking update. Starting center Zach Frazier has no game designation.
-  source_label: Steelers official injury report
-  source_url: https://www.steelers.com/team/injury-report/week/REG-15
+    Friday’s final report lists four players with game designations. Quinshon Judkins practiced fully all week and
+    is expected back after missing two games. Carson Schwesinger remains out for the season.
+  source_label: Browns official injury report
+  source_url: https://www.clevelandbrowns.com/news/quincy-williams-questionable-for-week-16-against-the-ravens-injury-report
   items:
-  - player: Chris Boswell
-    position: K
+  - player: Tyson Campbell
+    position: CB
+    status: Out
+    detail: Knee. Missed all three practices after leaving the Giants game.
+    source_url: https://www.clevelandbrowns.com/team/injury-report/
+  - player: Mike Hall Jr.
+    position: DT
+    status: Out
+    detail: Concussion. Did not practice this week.
+    source_url: https://www.clevelandbrowns.com/team/injury-report/
+  - player: Tytus Howard
+    position: RT
     status: Questionable
-    detail: Back. Limited all week. Michael Badgley was elevated Saturday as cover.
-    source_url: https://steelersdepot.com/2026/12/steelers-make-pair-of-practice-squad-elevations-ahead-of-ravens-matchup/
-  - player: Sean Murphy-Bunting
-    position: CB
-    status: Out
-    detail: Quadriceps. Did not practice this week.
-    source_url: https://www.steelers.com/team/injury-report/week/REG-15
-  - player: Jack Sawyer
-    position: EDGE
-    status: Out
-    detail: Knee. Limited Friday.
-    source_url: https://www.steelers.com/team/injury-report/week/REG-15
-  - player: Donte Kent
-    position: CB
-    status: Out
-    detail: Knee. Remains on the Physically Unable to Perform list.
-    source_url: https://www.steelers.com/team/injury-report/week/REG-15
+    detail: Knee. Limited Friday after missing Wednesday and Thursday.
+    source_url: https://www.clevelandbrowns.com/team/injury-report/
+  - player: Quincy Williams
+    position: LB
+    status: Questionable
+    detail: Concussion. Limited Thursday and Friday.
+    source_url: https://www.clevelandbrowns.com/team/injury-report/
 
 preseason_games:
   - { week: "Preseason 3", date: "2026-08-28", location: "home", opponent: "Washington Commanders", result: "W", ravens_score: 41, opponent_score: 3, takeaway: "The Ravens closed an unbeaten preseason with their largest margin, while the defense again kept the opponent out of the end zone.", recap_url: "https://www.baltimoreravens.com/news/ravens-dominate-commanders-2026-nfl-preseason-undefeated" }
@@ -469,39 +472,75 @@ preseason_games:
   - { week: "Preseason 1", date: "2026-08-15", location: "home", opponent: "Philadelphia Eagles", result: "W", ravens_score: 24, opponent_score: 7, takeaway: "The Ravens opened with a balanced win and allowed only one touchdown.", recap_url: "https://www.baltimoreravens.com/news/ravens-take-care-of-eagles-preseason-opener-ravens-2026" }
 
 injury_report_context:
-  label: Week 15 at Pittsburgh · December 19 check
+  label: Week 16 vs. Cleveland · December 26 check
   note: >-
-    Friday game designations and Saturday roster moves. Tyler Loop was activated and will kick. Madubuike, Bateman,
-    Flowers and Ioane have no game designation.
+    Friday’s participation was estimated because the Ravens did not practice on Christmas. The NFL placed Rashod
+    Bateman on the Commissioner Exempt List this week. Ja’Kobi Lane is in line for more work.
 
 injuries:
-- player: Nate Wiggins
-  position: CB
-  status: Out
-  injury: Concussion
-  importance: Starter
-  expected_availability: Ruled out for Pittsburgh.
-  impact: Tampa, Humphrey and Awuzie are options outside.
-  source_label: Week 15 injury report
-  source_url: https://www.steelers.com/team/injury-report/week/REG-15
-- player: Keyon Martin
-  position: CB
-  status: Out
-  injury: Concussion
-  importance: Rotation
-  expected_availability: Ruled out for Pittsburgh.
-  impact: Chandler Rivers is an option in the slot.
-  source_label: Week 15 injury report
-  source_url: https://www.steelers.com/team/injury-report/week/REG-15
 - player: Mike Green
   position: EDGE
-  status: Questionable
+  status: Out
   injury: Foot
   importance: Starter
-  expected_availability: Limited Friday after missing Thursday.
-  impact: Young and Burke may take on more snaps if he cannot play.
-  source_label: Week 15 injury report
-  source_url: https://www.steelers.com/team/injury-report/week/REG-15
+  expected_availability: Ruled out after missing all week.
+  impact: Zion Young and Ethan Burke are in line for more snaps.
+  source_label: Week 16 injury report
+  source_url: https://www.baltimoreravens.com/news/injury-report-ravens-browns-mike-green-kyle-hamilton-nate-wiggins-2026
+- player: Nate Wiggins
+  position: CB
+  status: Doubtful
+  injury: Concussion
+  importance: Starter
+  expected_availability: Did not practice this week after missing the Steelers game.
+  impact: T.J. Tampa could see another full workload outside.
+  source_label: Week 16 injury report
+  source_url: https://www.baltimoreravens.com/news/injury-report-ravens-browns-mike-green-kyle-hamilton-nate-wiggins-2026
+- player: Kyle Hamilton
+  position: S
+  status: Questionable
+  injury: Groin
+  importance: Critical
+  expected_availability: Missed Wednesday and Thursday. Friday’s estimate was limited.
+  impact: The Ravens could turn to more conventional nickel packages against Harold Fannin Jr.
+  source_label: Week 16 injury report
+  source_url: https://www.baltimoreravens.com/news/injury-report-ravens-browns-mike-green-kyle-hamilton-nate-wiggins-2026
+- player: Marlon Humphrey
+  position: CB
+  status: Questionable
+  injury: Concussion
+  importance: Starter
+  expected_availability: Limited Thursday and in Friday’s estimate after missing Wednesday.
+  impact: Chandler Rivers and Chidobe Awuzie could see more work.
+  source_label: Week 16 injury report
+  source_url: https://www.baltimoreravens.com/news/injury-report-ravens-browns-mike-green-kyle-hamilton-nate-wiggins-2026
+- player: Keyon Martin
+  position: CB
+  status: Questionable
+  injury: Concussion
+  importance: Rotation
+  expected_availability: Listed as limited all week.
+  impact: Rivers could take more snaps in the slot.
+  source_label: Week 16 injury report
+  source_url: https://www.baltimoreravens.com/news/injury-report-ravens-browns-mike-green-kyle-hamilton-nate-wiggins-2026
+- player: Keondre Jackson
+  position: S
+  status: Questionable
+  injury: Foot
+  importance: Depth
+  expected_availability: Limited Wednesday, missed Thursday and listed as limited Friday.
+  impact: His status affects safety depth and special teams.
+  source_label: Week 16 injury report
+  source_url: https://www.baltimoreravens.com/news/injury-report-ravens-browns-mike-green-kyle-hamilton-nate-wiggins-2026
+- player: Bilhal Kone
+  position: CB
+  status: Questionable
+  injury: Quadriceps
+  importance: Depth
+  expected_availability: Listed as a full participant all week. He needs activation from injured reserve to play.
+  impact: Kone could provide depth at cornerback.
+  source_label: Week 16 injury report
+  source_url: https://www.baltimoreravens.com/news/injury-report-ravens-browns-mike-green-kyle-hamilton-nate-wiggins-2026
 - player: Trey Hendrickson
   position: EDGE
   status: Injured Reserve
@@ -522,23 +561,14 @@ injuries:
   source_label: Ravens roster moves
   source_url: >-
     https://www.baltimoreravens.com/news/devontez-walker-injured-reserve-devin-duvernay-roster-moves-ravens-steelers
-- player: Bilhal Kone
-  position: CB
-  status: Questionable
-  injury: Quadriceps
-  importance: Depth
-  expected_availability: In his return-to-practice window and needs activation to play.
-  impact: Baltimore elevated Amani Oruwariye to add depth this week.
-  source_label: Ravens return-window update
-  source_url: >-
-    https://www.baltimoreravens.com/news/tyler-loop-ravens-back-to-pittsburgh-kicker-bilhal-kone-ethan-burke-news-notes-2026
+
 - player: Lamar Jackson
   position: QB
   status: Injured Reserve
   injury: Fractured and dislocated right thumb
   importance: Critical
   expected_availability: Placed on injured reserve November 5. Return depends on medical clearance.
-  impact: Jacoby Brissett starts against Pittsburgh.
+  impact: Jacoby Brissett starts against Cleveland.
   source_label: Ravens recovery report
   source_url: >-
     https://www.baltimoreravens.com/news/lamar-jackson-return-this-season-told-teammates-ravens-just-stay-alive-thumb-injury
@@ -547,7 +577,7 @@ injuries:
   status: Injured Reserve
   injury: Turf toe
   importance: Critical
-  expected_availability: Remains on injured reserve as of December 19.
+  expected_availability: Remains on injured reserve as of December 26.
   impact: Joe Fagnano is the other quarterback on the active roster.
   source_label: Official roster
   source_url: https://www.baltimoreravens.com/team/players-roster/
@@ -558,7 +588,7 @@ injuries:
   importance: Starter
   expected_availability: Remains on the official IR roster.
   impact: Season-ending absence reduces the edge rotation.
-  source_label: Official roster · checked Dec. 19
+  source_label: Official roster · checked Dec. 26
   source_url: https://www.baltimoreravens.com/team/players-roster/
 - player: Durham Smythe
   position: TE
@@ -567,7 +597,7 @@ injuries:
   importance: Rotation
   expected_availability: Remains on the official IR roster.
   impact: Season-ending absence reduces blocking depth.
-  source_label: Official roster · checked Dec. 19
+  source_label: Official roster · checked Dec. 26
   source_url: https://www.baltimoreravens.com/team/players-roster/
 - player: Danny Pinter
   position: C
@@ -576,7 +606,7 @@ injuries:
   importance: Starter
   expected_availability: Remains on the official IR roster.
   impact: Unavailable at center behind Jurgens.
-  source_label: Official roster · checked Dec. 19
+  source_label: Official roster · checked Dec. 26
   source_url: https://www.baltimoreravens.com/team/players-roster/
 - player: Jovaughn Gwyn
   position: C
@@ -585,7 +615,7 @@ injuries:
   importance: Starter
   expected_availability: Remains on the official IR roster.
   impact: Center depth remains reduced.
-  source_label: Official roster · checked Dec. 19
+  source_label: Official roster · checked Dec. 26
   source_url: https://www.baltimoreravens.com/team/players-roster/
 - player: Ethan Pocic
   position: C
@@ -594,7 +624,7 @@ injuries:
   importance: Rotation
   expected_availability: Remains on the official IR roster.
   impact: Unavailable as veteran center depth.
-  source_label: Official roster · checked Dec. 19
+  source_label: Official roster · checked Dec. 26
   source_url: https://www.baltimoreravens.com/team/players-roster/
 - player: Jahquez Robinson
   position: S
@@ -603,7 +633,7 @@ injuries:
   importance: Depth
   expected_availability: Remains on the official IR roster.
   impact: Unavailable as safety depth.
-  source_label: Official roster · checked Dec. 19
+  source_label: Official roster · checked Dec. 26
   source_url: https://www.baltimoreravens.com/team/players-roster/
 - player: Skylar Thompson
   position: QB
@@ -612,7 +642,7 @@ injuries:
   importance: Depth
   expected_availability: Remains on the official IR roster.
   impact: Unavailable as reserve quarterback depth.
-  source_label: Official roster · checked Dec. 19
+  source_label: Official roster · checked Dec. 26
   source_url: https://www.baltimoreravens.com/team/players-roster/
 
 sources:
@@ -642,7 +672,7 @@ methodology_notes:
   - "Filmstudy ranks compare Ravens linemen only. Dual Eights converts each explicitly published adjusted game letter grade to a standard grade-point scale, weights it by that game's scored snaps and rounds the average to the nearest letter grade. Players need at least 20 graded snaps; ungraded appearances do not enter the average. Delayed scoring published inside a later report is assigned to the actual game week and counted once."
 
 related_articles:
-- "/ravens/ravens-steelers-week-fifteen-preview-2026/"
-- "/ravens/first-and-five-buccaneers-week-fourteen-2026/"
-- "/ravens/dual-eights-efficiency-index-week-fourteen-2026/"
+- "/ravens/ravens-browns-week-sixteen-preview-2026/"
+- "/ravens/first-and-five-steelers-week-fifteen-2026/"
+- "/ravens/dual-eights-efficiency-index-week-fifteen-2026/"
 - "/ravens/midseason-report-card-2026/"

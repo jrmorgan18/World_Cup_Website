@@ -2166,11 +2166,11 @@
   },
   "offensive_line_filmstudy": {
     "source_label": "Filmstudy · Ken McKusick",
-    "source_url": "https://www.filmstudybaltimore.com/offensiveline-notes-2026-w12/",
+    "source_url": "https://www.filmstudybaltimore.com/offensiveline-notes-2026-w15/",
     "season": 2026,
-    "week": 12,
-    "published": "2026-12-01",
-    "period_label": "Written reports through Week 12",
+    "week": 15,
+    "published": "2026-12-22",
+    "period_label": "Written reports through Week 15",
     "methodology": "Dual Eights aggregation: each published Filmstudy adjusted game letter grade is converted to a standard grade-point scale, weighted by the player's scored snaps, then rounded to the nearest letter grade. Ranks compare Ravens linemen only, with at least 20 graded snaps. Only explicitly published grades count; missing appearances are not estimated.",
     "players": [
       {
@@ -2189,8 +2189,8 @@
       },
       {
         "player": "Vega Ioane",
-        "scored_snaps": 522,
-        "graded_snaps": 506,
+        "scored_snaps": 583,
+        "graded_snaps": 567,
         "weeks": [
           1,
           2,
@@ -2201,50 +2201,39 @@
           7,
           9,
           10,
-          11
+          11,
+          15
         ],
-        "latest_week": 11,
-        "latest_grade": "A",
-        "latest_url": "https://www.filmstudybaltimore.com/offensiveline-notes-2026-w11/",
+        "latest_week": 15,
+        "latest_grade": "B",
+        "latest_url": "https://www.filmstudybaltimore.com/offensiveline-notes-2026-w15/",
         "rank": 2,
         "aggregate_grade": "C+"
       },
       {
-        "player": "Edoga",
-        "scored_snaps": 93,
-        "graded_snaps": 93,
+        "player": "Cam Jurgens",
+        "scored_snaps": 466,
+        "graded_snaps": 466,
         "weeks": [
+          7,
+          8,
+          9,
           10,
-          12
+          11,
+          12,
+          14,
+          15
         ],
-        "latest_week": 12,
-        "latest_grade": "B",
-        "latest_url": "https://www.filmstudybaltimore.com/offensiveline-notes-2026-w12/",
+        "latest_week": 15,
+        "latest_grade": "B+",
+        "latest_url": "https://www.filmstudybaltimore.com/offensiveline-notes-2026-w15/",
         "rank": 3,
         "aggregate_grade": "C+"
       },
       {
-        "player": "Jurgens",
-        "scored_snaps": 353,
-        "graded_snaps": 353,
-        "weeks": [
-          7,
-          8,
-          9,
-          10,
-          11,
-          12
-        ],
-        "latest_week": 12,
-        "latest_grade": "A",
-        "latest_url": "https://www.filmstudybaltimore.com/offensiveline-notes-2026-w12/",
-        "rank": 4,
-        "aggregate_grade": "C+"
-      },
-      {
         "player": "Roger Rosengarten",
-        "scored_snaps": 710,
-        "graded_snaps": 710,
+        "scored_snaps": 823,
+        "graded_snaps": 823,
         "weeks": [
           1,
           2,
@@ -2257,37 +2246,30 @@
           9,
           10,
           11,
-          12
+          12,
+          14,
+          15
         ],
-        "latest_week": 12,
-        "latest_grade": "D",
-        "latest_url": "https://www.filmstudybaltimore.com/offensiveline-notes-2026-w12/",
-        "rank": 5,
+        "latest_week": 15,
+        "latest_grade": "C",
+        "latest_url": "https://www.filmstudybaltimore.com/offensiveline-notes-2026-w15/",
+        "rank": 4,
         "aggregate_grade": "C"
       },
       {
-        "player": "John Simpson",
-        "scored_snaps": 711,
-        "graded_snaps": 711,
+        "player": "Chuma Edoga",
+        "scored_snaps": 130,
+        "graded_snaps": 130,
         "weeks": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          6,
-          7,
-          8,
-          9,
           10,
-          11,
-          12
+          12,
+          14
         ],
-        "latest_week": 12,
+        "latest_week": 14,
         "latest_grade": "D",
-        "latest_url": "https://www.filmstudybaltimore.com/offensiveline-notes-2026-w12/",
-        "rank": 6,
-        "aggregate_grade": "C-"
+        "latest_url": "https://www.filmstudybaltimore.com/offensiveline-notes-2026-w14/",
+        "rank": 5,
+        "aggregate_grade": "C"
       },
       {
         "player": "Emery Jones Jr.",
@@ -2302,13 +2284,13 @@
         "latest_week": 7,
         "latest_grade": "B",
         "latest_url": "https://www.filmstudybaltimore.com/offensiveline-notes-2026-w7/",
-        "rank": 7,
+        "rank": 6,
         "aggregate_grade": "C-"
       },
       {
         "player": "Ronnie Stanley",
-        "scored_snaps": 633,
-        "graded_snaps": 633,
+        "scored_snaps": 746,
+        "graded_snaps": 746,
         "weeks": [
           1,
           2,
@@ -2320,13 +2302,41 @@
           9,
           10,
           11,
-          12
+          12,
+          14,
+          15
         ],
-        "latest_week": 12,
-        "latest_grade": "C",
-        "latest_url": "https://www.filmstudybaltimore.com/offensiveline-notes-2026-w12/",
-        "rank": 8,
+        "latest_week": 15,
+        "latest_grade": "D",
+        "latest_url": "https://www.filmstudybaltimore.com/offensiveline-notes-2026-w15/",
+        "rank": 7,
         "aggregate_grade": "C-"
+      },
+      {
+        "player": "John Simpson",
+        "scored_snaps": 824,
+        "graded_snaps": 824,
+        "weeks": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          14,
+          15
+        ],
+        "latest_week": 15,
+        "latest_grade": "F",
+        "latest_url": "https://www.filmstudybaltimore.com/offensiveline-notes-2026-w15/",
+        "rank": 8,
+        "aggregate_grade": "D+"
       },
       {
         "player": "Jovaughn Gwyn",
@@ -2425,6 +2435,16 @@
         "week": 12,
         "url": "https://www.filmstudybaltimore.com/offensiveline-notes-2026-w12/",
         "published": "2026-12-01"
+      },
+      {
+        "week": 14,
+        "url": "https://www.filmstudybaltimore.com/offensiveline-notes-2026-w14/",
+        "published": "2026-12-19"
+      },
+      {
+        "week": 15,
+        "url": "https://www.filmstudybaltimore.com/offensiveline-notes-2026-w15/",
+        "published": "2026-12-22"
       }
     ]
   },
@@ -2436,7 +2456,7 @@
       "L",
       "T"
     ],
-    "record": "0-4",
+    "record": "0-4-1",
     "point_differential": -9
   },
   "recent_games": [

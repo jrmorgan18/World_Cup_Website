@@ -55,6 +55,14 @@ class FilmstudyTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             self.aggregate([report(1), report(3)])
 
+    def test_bye_is_skipped_but_missing_game_is_rejected(self):
+        posts = [report(1), report(3)]
+        result = dashboard.aggregate_filmstudy(posts, 2026, 3, date(2026, 10, 5), played_weeks=[1, 3])
+        self.assertEqual(result["week"], 3)
+        self.assertEqual(result["players"][0]["graded_snaps"], 100)
+        with self.assertRaises(ValueError):
+            dashboard.aggregate_filmstudy(posts, 2026, 3, date(2026, 10, 5), played_weeks=[1, 2, 3])
+
     def test_combined_report_imports_prior_game_without_double_counting(self):
         combined = report(4)
         combined["content"]["rendered"] = combined["content"]["rendered"].replace(

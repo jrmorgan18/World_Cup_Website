@@ -60,6 +60,7 @@ OL_NAMES = {
     "Ioane": "Vega Ioane", "Rosengarten": "Roger Rosengarten", "Vinson": "Carson Vinson",
     "Vorhees": "Andrew Vorhees", "Pocic": "Ethan Pocic", "Jones": "Emery Jones Jr.",
     "Hergel": "Kyle Hergel", "James": "Andre James", "Pinter": "Danny Pinter",
+    "Jurgens": "Cam Jurgens", "Edoga": "Chuma Edoga",
 }
 FILMSTUDY_GRADE_POINTS = {
     "A+": 4.33, "A": 4.00, "A-": 3.67, "B+": 3.33, "B": 3.00, "B-": 2.67,
@@ -109,7 +110,7 @@ def filmstudy_report_rows(content, scoring_label="Scoring"):
     return rows
 
 
-def aggregate_filmstudy(posts, season, current_week, as_of, opponent_weeks=None):
+def aggregate_filmstudy(posts, season, current_week, as_of, opponent_weeks=None, played_weeks=None):
     """Rank Ravens linemen by their snap-weighted Filmstudy letter grades."""
     reports_by_week = {}
     retrospective_reports = []
@@ -138,8 +139,10 @@ def aggregate_filmstudy(posts, season, current_week, as_of, opponent_weeks=None)
     reports = list(reports_by_week.values())
     reports.sort(key=lambda report: report["week"])
     weeks = [report["week"] for report in reports]
-    if not weeks or weeks != list(range(1, max(weeks) + 1)):
-        raise ValueError("Filmstudy season aggregation requires consecutive reports starting at Week 1")
+    # A bye has no report. Require every played game through the last published report.
+    expected = range(1, current_week + 1) if played_weeks is None else played_weeks
+    if not weeks or weeks != sorted(week for week in expected if week <= weeks[-1]):
+        raise ValueError("Filmstudy season aggregation requires reports for every played game")
     players = {}
     for report in reports:
         for row in report["rows"]:
@@ -182,29 +185,28 @@ def aggregate_filmstudy(posts, season, current_week, as_of, opponent_weeks=None)
     }
 
 
-def fetch_filmstudy(season, current_week, as_of):
+def fetch_filmstudy(season, current_week, as_of, ravens_games=None):
     query = urlencode({"search": "Scoring", "per_page": 100, "orderby": "date", "order": "desc",
                        "after": f"{season}-01-01T00:00:00", "_fields": "slug,date,link,content"})
     request = Request(f"{FILMSTUDY_API_URL}?{query}", headers={"User-Agent": "Mozilla/5.0"})
     with urlopen(request, timeout=30) as response:
         posts = json.load(response)
     opponent_weeks = {}
-    if any("Scoring vs " in post.get("content", {}).get("rendered", "") for post in posts):
+    if ravens_games is None:
         games = completed_games(pd.read_csv(SCHEDULE_URL), season, as_of)
-        for _, game in games.iterrows():
-            if TEAM not in (game["home_team"], game["away_team"]):
-                continue
-            opponent = game["away_team"] if game["home_team"] == TEAM else game["home_team"]
-            opponent_weeks.setdefault(TEAM_NAMES[opponent].split()[-1], []).append(int(game["week"]))
-    return aggregate_filmstudy(posts, season, current_week, as_of, opponent_weeks)
+        ravens_games = games[(games["home_team"] == TEAM) | (games["away_team"] == TEAM)]
+    for _, game in ravens_games.iterrows():
+        opponent = game["away_team"] if game["home_team"] == TEAM else game["home_team"]
+        opponent_weeks.setdefault(TEAM_NAMES[opponent].split()[-1], []).append(int(game["week"]))
+    return aggregate_filmstudy(posts, season, current_week, as_of, opponent_weeks, ravens_games["week"].astype(int))
 
 
-def refresh_filmstudy(existing, season, current_week, as_of):
+def refresh_filmstudy(existing, season, current_week, as_of, ravens_games=None):
     stored = existing.get("offensive_line_filmstudy")
     if stored and stored.get("season") != season:
         stored = None
     try:
-        fresh = fetch_filmstudy(season, current_week, as_of)
+        fresh = fetch_filmstudy(season, current_week, as_of, ravens_games)
         if stored and fresh["week"] < stored["week"]:
             raise ValueError("Filmstudy feed regressed to an older reporting week")
         return fresh
@@ -736,6 +738,13 @@ def record_text(records, team):
     return f"{base}-{int(row['ties'])}" if int(row["ties"]) else base
 
 
+def recent_record(sequence):
+    if not sequence:
+        return None
+    record = f"{sequence.count('W')}-{sequence.count('L')}"
+    return f"{record}-{sequence.count('T')}" if "T" in sequence else record
+
+
 def efficiency_rankings_payload(season, as_of, records, table):
     """Publish the same league-wide index used by the Ravens scorecard."""
     week = int(table.attrs.get("week", 0))
@@ -966,7 +975,7 @@ def schedule_only_payload(existing, current_games, ravens_games, next_game, last
     updated["recent_games"] = recent_games
     updated["recent_form"] = {
         "sequence": sequence,
-        "record": None if not sequence else f"{sequence.count('W')}-{sequence.count('L')}",
+        "record": recent_record(sequence),
         "point_differential": recent_margin if sequence else None,
     }
     updated["last_game"] = last_game
@@ -1164,7 +1173,7 @@ def main():
             )
             if current["week"] > 0 else {}
         )
-        filmstudy = refresh_filmstudy(existing, args.season, current["week"], args.as_of) if current["week"] else None
+        filmstudy = refresh_filmstudy(existing, args.season, current["week"], args.as_of, ravens_games) if current["week"] else None
         now = datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
         payload = {
             "generated_at": now,
@@ -1192,7 +1201,7 @@ def main():
             "offensive_line_filmstudy": filmstudy,
             "recent_form": {
                 "sequence": sequence,
-                "record": None if not sequence else f"{sequence.count('W')}-{sequence.count('L')}",
+                "record": recent_record(sequence),
                 "point_differential": recent_margin if sequence else None,
             },
             "recent_games": recent_games,
