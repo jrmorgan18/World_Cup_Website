@@ -48,6 +48,10 @@ section_theme: soccer
 {% endif %}
 {% assign usmnt_match_recap_story = site.posts | where: "usmnt_match_recap_feature", true | first %}
 {% assign soccer_feature = usmnt_weekly_story | default: usmnt_match_recap_story | default: usmnt_coaching_search_story | default: champions_league_recap_story | default: euro_team_of_week_story | default: power_rankings_story | default: usmnt_camp_story | default: premier_league_preview_story | default: longform_feature %}
+{% assign usmnt_roster_story = site.posts | where: "usmnt_roster_feature", true | first %}
+{% if usmnt_roster_story and usmnt_roster_story.date > soccer_feature.date %}
+  {% assign soccer_feature = usmnt_roster_story %}
+{% endif %}
 {% assign power_rankings_edition = site.data.european_club_power_rankings.editions | first %}
 {% if soccer_feature %}
 <section class="soccer-editorial-shell">
@@ -120,6 +124,8 @@ section_theme: soccer
       </div>
       <ol class="soccer-sidebar-list">
         {% assign soccer_sidebar_number = 0 %}
+        {% if usmnt_weekly_story and usmnt_weekly_story.url != soccer_feature.url %}{% assign soccer_sidebar_number = soccer_sidebar_number | plus: 1 %}<li><span class="soccer-sidebar-number">{{ soccer_sidebar_number | prepend: '0' | slice: -2, 2 }}</span><a href="{{ usmnt_weekly_story.url | relative_url }}"><small>USMNT Weekly</small><h3>{{ usmnt_weekly_story.title }}</h3><p>{{ usmnt_weekly_story.date | date: "%B %-d, %Y" }}</p></a></li>{% endif %}
+        {% if usmnt_roster_story and usmnt_roster_story.url != soccer_feature.url %}{% assign soccer_sidebar_number = soccer_sidebar_number | plus: 1 %}<li><span class="soccer-sidebar-number">{{ soccer_sidebar_number | prepend: '0' | slice: -2, 2 }}</span><a href="{{ usmnt_roster_story.url | relative_url }}"><small>Project 2030</small><h3>{{ usmnt_roster_story.title }}</h3><p>{{ usmnt_roster_story.date | date: "%B %-d, %Y" }}</p></a></li>{% endif %}
         {% if euro_weekend_recap_story %}
           {% assign soccer_sidebar_number = soccer_sidebar_number | plus: 1 %}
           <li><span class="soccer-sidebar-number">{{ soccer_sidebar_number | prepend: '0' | slice: -2, 2 }}</span><a href="{{ euro_weekend_recap_story.url | relative_url }}"><small>European Weekend Recap</small><h3>{{ euro_weekend_recap_story.title }}</h3><p>{{ euro_weekend_recap_story.date | date: "%B %-d, %Y" }}</p></a></li>
