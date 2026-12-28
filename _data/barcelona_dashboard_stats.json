@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27T14:01:32Z",
-  "as_of": "2026-12-27",
+  "generated_at": "2026-12-28T17:18:37Z",
+  "as_of": "2026-12-28",
   "season": 2026,
   "season_label": "2026-27",
   "team": {
@@ -6228,8 +6228,8 @@
   "injuries": [],
   "rotation": {
     "window_days": 21,
-    "window_start": "2026-12-06",
-    "window_end": "2026-12-27",
+    "window_start": "2026-12-07",
+    "window_end": "2026-12-28",
     "matches_in_window": 3,
     "available_minutes": 270,
     "players": [
@@ -6414,7 +6414,7 @@
     "shortest_rest_recent": 4,
     "average_rest_recent": 5.5,
     "matches_next_14_days": 2,
-    "matches_next_30_days": 5,
+    "matches_next_30_days": 6,
     "shortest_rest_upcoming": 3,
     "recent": [
       {
@@ -6463,6 +6463,12 @@
         "competition": "laliga",
         "opponent": "Alavés",
         "location": "away"
+      },
+      {
+        "date": "2027-01-27T20:00Z",
+        "competition": "ucl",
+        "opponent": "Como",
+        "location": "home"
       }
     ]
   },
