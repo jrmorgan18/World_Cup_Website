@@ -19,10 +19,10 @@ home_image_position: "66% 40%"
 hero_alt: "Jesse Minter watches the Ravens practice ahead of the Browns rematch"
 hero_credit: "Shawn Hubbard / Baltimore Ravens Photos"
 hero_credit_url: "https://www.baltimoreravens.com/photos/top-shots-from-ravens-wednesday-practice-leading-up-to-browns-rematch"
-home_feature: true
+home_feature: false
 home_recent: false
 home_recent_label: "Week 16 preview"
-ravens_feature: true
+ravens_feature: false
 ravens_feature_image: true
 feature_label: "Week 16 preview"
 ravens_feature_mark: "16"
