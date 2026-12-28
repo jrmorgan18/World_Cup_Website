@@ -91,14 +91,12 @@ It will be Martínez's job to figure out how to integrate those two generations.
 
 <h2 id="what-roberto-mart-nez-brings-to-the-usmnt">What Roberto Martínez Brings to the USMNT</h2>
 
-I'm generally pretty encouraged by the appointment of Martínez.
+Roberto Martínez brings nearly two decades of managerial experience, having worked his way up the English soccer pyramid with Swansea City before managing Wigan Athletic and Everton in the Premier League. He famously won the 2013 FA Cup with Wigan, defeating Manchester City in the final, and subsequently guided Everton to its highest-ever Premier League points total in his first season there.
 
 <figure class="project-article-figure">
   <img src="{{ '/assets/images/project-2030-roster-2026-12/roberto-martinez-introduction.jpg' | relative_url }}" alt="Roberto Martínez holds a U.S. jersey between Cindy Parlow Cone and JT Batson" loading="lazy">
   <figcaption>Roberto Martínez, center, with U.S. Soccer President Cindy Parlow Cone and CEO JT Batson at the Arthur M. Blank National Training Center. <a href="https://www.ussoccer.com/stories/2026/12/usmnt/how-roberto-martinez-became-head-coach-mens-national-team" target="_blank" rel="noopener">Photo: Taylor Banner / USSF</a>.</figcaption>
 </figure>
-
-The Spaniard brings nearly two decades of managerial experience, having worked his way up the English soccer pyramid with Swansea City before managing Wigan Athletic and Everton in the Premier League. He famously won the 2013 FA Cup with Wigan, defeating Manchester City in the final, and subsequently guided Everton to its highest-ever Premier League points total in his first season there.
 
 More importantly, he brings a wealth of experience at the international level. Martínez guided Belgium to its best-ever World Cup finish, finishing third in 2018, and helped elevate the Belgians to the top of the FIFA rankings. He subsequently took over Portugal, winning the 2025 UEFA Nations League.
 
