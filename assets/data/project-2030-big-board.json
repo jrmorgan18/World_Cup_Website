@@ -39,7 +39,7 @@
       "position": "FB",
       "group": "Key Vets",
       "current_score": 65.9,
-      "score_2030": 63.6,
+      "score_2030": 63.5,
       "age_2030": 32,
       "club": "Fulham",
       "league": "Premier League",
@@ -78,7 +78,7 @@
       "position": "DM",
       "group": "Key Vets",
       "current_score": 62.6,
-      "score_2030": 66.9,
+      "score_2030": 66.8,
       "age_2030": 31,
       "club": "AFC Bournemouth",
       "league": "Premier League",
@@ -117,7 +117,7 @@
       "position": "GK",
       "group": "Borderline Vets",
       "current_score": 59.0,
-      "score_2030": 56.0,
+      "score_2030": 55.5,
       "age_2030": 36,
       "club": "New England Revolution",
       "league": "Major League Soccer",
@@ -143,7 +143,7 @@
       "position": "CB",
       "group": "Borderline Vets",
       "current_score": 58.2,
-      "score_2030": 60.9,
+      "score_2030": 60.2,
       "age_2030": 31,
       "club": "Toulouse",
       "league": "Ligue 1",
@@ -182,7 +182,7 @@
       "position": "ST",
       "group": "Borderline Vets",
       "current_score": 55.1,
-      "score_2030": 51.6,
+      "score_2030": 51.4,
       "age_2030": 32,
       "club": "Coventry City",
       "league": "Premier League",
@@ -221,7 +221,7 @@
       "position": "GK",
       "group": "Borderline Vets",
       "current_score": 53.6,
-      "score_2030": 54.6,
+      "score_2030": 54.0,
       "age_2030": 31,
       "club": "New York City FC",
       "league": "Major League Soccer",
@@ -234,7 +234,7 @@
       "position": "W",
       "group": "Borderline Vets",
       "current_score": 51.8,
-      "score_2030": 46.0,
+      "score_2030": 45.7,
       "age_2030": 32,
       "club": "Club América",
       "league": "Liga MX",
@@ -299,7 +299,7 @@
       "position": "CB",
       "group": "Borderline Vets",
       "current_score": 48.1,
-      "score_2030": 50.8,
+      "score_2030": 49.9,
       "age_2030": 31,
       "club": "Celtic",
       "league": "Scottish Premiership",
@@ -346,19 +346,6 @@
     },
     {
       "rank": 27,
-      "name": "Taha Habroune",
-      "profile": "taha-habroune",
-      "position": "CM",
-      "group": "Prospects",
-      "current_score": 46.2,
-      "score_2030": 54.1,
-      "age_2030": 24,
-      "club": "Columbus Crew",
-      "league": "Major League Soccer",
-      "data_status": "provisional_observed_advanced"
-    },
-    {
-      "rank": 28,
       "name": "Neil Pierre",
       "profile": "neil-pierre",
       "position": "CB",
@@ -371,7 +358,7 @@
       "data_status": "provisional_observed_advanced"
     },
     {
-      "rank": 29,
+      "rank": 28,
       "name": "Chris Brady",
       "profile": "chris-brady",
       "position": "GK",
@@ -384,7 +371,7 @@
       "data_status": "provisional_observed_advanced"
     },
     {
-      "rank": 30,
+      "rank": 29,
       "name": "Cade Cowell",
       "profile": "cade-cowell",
       "position": "W",
@@ -397,20 +384,7 @@
       "data_status": "provisional_observed_advanced"
     },
     {
-      "rank": 31,
-      "name": "Tim Ream",
-      "profile": "tim-ream",
-      "position": "CB",
-      "group": "Borderline Vets",
-      "current_score": 45.4,
-      "score_2030": 30.1,
-      "age_2030": 42,
-      "club": "Charlotte FC",
-      "league": "Major League Soccer",
-      "data_status": "provisional_observed_advanced"
-    },
-    {
-      "rank": 32,
+      "rank": 30,
       "name": "Cavan Sullivan",
       "profile": "cavan-sullivan",
       "position": "AM",
@@ -423,20 +397,20 @@
       "data_status": "provisional_observed_advanced"
     },
     {
-      "rank": 33,
+      "rank": 31,
       "name": "Miles Robinson",
       "profile": "miles-robinson",
       "position": "CB",
       "group": "Borderline Vets",
       "current_score": 44.8,
-      "score_2030": 39.6,
+      "score_2030": 38.4,
       "age_2030": 33,
       "club": "FC Cincinnati",
       "league": "Major League Soccer",
       "data_status": "provisional_observed_advanced"
     },
     {
-      "rank": 34,
+      "rank": 32,
       "name": "Bryan Reynolds",
       "profile": "bryan-reynolds",
       "position": "FB",
@@ -449,7 +423,7 @@
       "data_status": "provisional_manual_partial"
     },
     {
-      "rank": 35,
+      "rank": 33,
       "name": "Gianluca Busio",
       "profile": "gianluca-busio",
       "position": "CM",
@@ -462,20 +436,20 @@
       "data_status": "provisional_observed_advanced"
     },
     {
-      "rank": 36,
+      "rank": 34,
       "name": "Cameron Carter-Vickers",
       "profile": "cameron-carter-vickers",
       "position": "CB",
       "group": "Just Missed",
       "current_score": 43.9,
-      "score_2030": 43.1,
+      "score_2030": 42.7,
       "age_2030": 32,
       "club": "Celtic",
       "league": "Scottish Premiership",
       "data_status": "provisional_defensive_only"
     },
     {
-      "rank": 37,
+      "rank": 35,
       "name": "Adri Mehmeti",
       "profile": "adri-mehmeti",
       "position": "DM",
@@ -488,7 +462,7 @@
       "data_status": "provisional_observed_advanced"
     },
     {
-      "rank": 38,
+      "rank": 36,
       "name": "Julian Hall",
       "profile": "julian-hall",
       "position": "ST",
@@ -501,7 +475,7 @@
       "data_status": "provisional_observed_advanced"
     },
     {
-      "rank": 39,
+      "rank": 37,
       "name": "Francis Westfield",
       "profile": "francis-westfield",
       "position": "FB",
@@ -514,7 +488,7 @@
       "data_status": "provisional_observed_advanced"
     },
     {
-      "rank": 40,
+      "rank": 38,
       "name": "Tanner Tessmann",
       "profile": "tanner-tessmann",
       "position": "DM",
@@ -527,7 +501,7 @@
       "data_status": "provisional_observed_advanced"
     },
     {
-      "rank": 41,
+      "rank": 39,
       "name": "Yunus Musah",
       "profile": "yunus-musah",
       "position": "CM",
@@ -540,7 +514,7 @@
       "data_status": "provisional_observed_advanced"
     },
     {
-      "rank": 42,
+      "rank": 40,
       "name": "Joshua Wynder",
       "profile": "joshua-wynder",
       "position": "CB",
@@ -553,7 +527,20 @@
       "data_status": "provisional_observed_advanced"
     },
     {
-      "rank": 43,
+      "rank": 41,
+      "name": "Taha Habroune",
+      "profile": "taha-habroune",
+      "position": "CM",
+      "group": "Prospects",
+      "current_score": 42.0,
+      "score_2030": 49.7,
+      "age_2030": 24,
+      "club": "Columbus Crew",
+      "league": "Major League Soccer",
+      "data_status": "provisional_observed_advanced"
+    },
+    {
+      "rank": 42,
       "name": "George Campbell",
       "profile": "george-campbell",
       "position": "CB",
@@ -566,7 +553,7 @@
       "data_status": "provisional_observed_advanced"
     },
     {
-      "rank": 44,
+      "rank": 43,
       "name": "Peyton Miller",
       "profile": "peyton-miller",
       "position": "W",
@@ -579,7 +566,7 @@
       "data_status": "provisional_observed_advanced"
     },
     {
-      "rank": 45,
+      "rank": 44,
       "name": "Luca Bombino",
       "profile": "luca-bombino",
       "position": "FB",
@@ -592,7 +579,7 @@
       "data_status": "provisional_observed_advanced"
     },
     {
-      "rank": 46,
+      "rank": 45,
       "name": "Justin Che",
       "profile": "justin-che",
       "position": "FB",
@@ -605,7 +592,7 @@
       "data_status": "provisional_observed_advanced"
     },
     {
-      "rank": 47,
+      "rank": 46,
       "name": "Justin Ellis",
       "profile": "justin-ellis",
       "position": "ST",
@@ -618,7 +605,7 @@
       "data_status": "provisional_observed_advanced"
     },
     {
-      "rank": 48,
+      "rank": 47,
       "name": "Jack McGlynn",
       "profile": "jack-mcglynn",
       "position": "CM",
@@ -631,7 +618,7 @@
       "data_status": "provisional_observed_advanced"
     },
     {
-      "rank": 49,
+      "rank": 48,
       "name": "John Tolkin",
       "profile": "john-tolkin",
       "position": "FB",
@@ -644,7 +631,7 @@
       "data_status": "provisional_manual_partial"
     },
     {
-      "rank": 50,
+      "rank": 49,
       "name": "Patrick Schulte",
       "profile": "patrick-schulte",
       "position": "GK",
@@ -657,7 +644,7 @@
       "data_status": "provisional_observed_advanced"
     },
     {
-      "rank": 51,
+      "rank": 50,
       "name": "Beau Leroux",
       "profile": "beau-leroux",
       "position": "CM",
@@ -670,7 +657,7 @@
       "data_status": "provisional_observed_advanced"
     },
     {
-      "rank": 52,
+      "rank": 51,
       "name": "Paxten Aaronson",
       "profile": "paxten-aaronson",
       "position": "AM",
@@ -683,7 +670,7 @@
       "data_status": "provisional_observed_advanced"
     },
     {
-      "rank": 53,
+      "rank": 52,
       "name": "Rokas Pukstas",
       "profile": "rokas-pukstas",
       "position": "CM",
@@ -696,7 +683,7 @@
       "data_status": "provisional_defensive_only"
     },
     {
-      "rank": 54,
+      "rank": 53,
       "name": "Josh Sargent",
       "profile": "josh-sargent",
       "position": "ST",
@@ -709,7 +696,7 @@
       "data_status": "provisional_manual_partial"
     },
     {
-      "rank": 55,
+      "rank": 54,
       "name": "Kristoffer Lund",
       "profile": "kristoffer-lund",
       "position": "FB",
@@ -722,7 +709,7 @@
       "data_status": "provisional_observed_advanced"
     },
     {
-      "rank": 56,
+      "rank": 55,
       "name": "Diego Luna",
       "profile": "diego-luna",
       "position": "AM",
@@ -735,7 +722,7 @@
       "data_status": "provisional_observed_advanced"
     },
     {
-      "rank": 57,
+      "rank": 56,
       "name": "Patrick Agyemang",
       "profile": "patrick-agyemang",
       "position": "ST",
@@ -748,7 +735,7 @@
       "data_status": "provisional_observed_advanced"
     },
     {
-      "rank": 58,
+      "rank": 57,
       "name": "James Sands",
       "profile": "james-sands",
       "position": "DM",
@@ -761,7 +748,7 @@
       "data_status": "provisional_observed_advanced"
     },
     {
-      "rank": 59,
+      "rank": 58,
       "name": "Diego Kochen",
       "profile": "diego-kochen",
       "position": "GK",
@@ -774,7 +761,7 @@
       "data_status": "prior_heavy_missing_advanced"
     },
     {
-      "rank": 60,
+      "rank": 59,
       "name": "Niko Tsakiris",
       "profile": "niko-tsakiris",
       "position": "AM",
@@ -787,7 +774,7 @@
       "data_status": "provisional_observed_advanced"
     },
     {
-      "rank": 61,
+      "rank": 60,
       "name": "Cole Campbell",
       "profile": "cole-campbell",
       "position": "W",
@@ -800,7 +787,7 @@
       "data_status": "provisional_observed_advanced"
     },
     {
-      "rank": 62,
+      "rank": 61,
       "name": "Damion Downs",
       "profile": "damion-downs",
       "position": "ST",
@@ -813,7 +800,7 @@
       "data_status": "provisional_manual_partial"
     },
     {
-      "rank": 63,
+      "rank": 62,
       "name": "Caleb Wiley",
       "profile": "caleb-wiley",
       "position": "FB",
@@ -826,7 +813,7 @@
       "data_status": "provisional_observed_advanced"
     },
     {
-      "rank": 64,
+      "rank": 63,
       "name": "Zavier Gozo",
       "profile": "zavier-gozo",
       "position": "W",
@@ -839,7 +826,7 @@
       "data_status": "provisional_observed_advanced"
     },
     {
-      "rank": 65,
+      "rank": 64,
       "name": "Benjamin Cremaschi",
       "profile": "benjamin-cremaschi",
       "position": "CM",
@@ -852,7 +839,7 @@
       "data_status": "provisional_observed_advanced"
     },
     {
-      "rank": 66,
+      "rank": 65,
       "name": "Montrell Culbreath",
       "profile": "montrell-culbreath",
       "position": "W",
@@ -865,7 +852,7 @@
       "data_status": "provisional_observed_advanced"
     },
     {
-      "rank": 67,
+      "rank": 66,
       "name": "Kevin Paredes",
       "profile": "kevin-paredes",
       "position": "FB",
@@ -878,7 +865,7 @@
       "data_status": "provisional_observed_advanced"
     },
     {
-      "rank": 68,
+      "rank": 67,
       "name": "Mathis Albert",
       "profile": "mathis-albert",
       "position": "W",
@@ -891,7 +878,7 @@
       "data_status": "provisional_observed_advanced"
     },
     {
-      "rank": 69,
+      "rank": 68,
       "name": "Michael Bresser",
       "profile": "michael-bresser",
       "position": "CB",
@@ -904,7 +891,7 @@
       "data_status": "provisional_defensive_only"
     },
     {
-      "rank": 70,
+      "rank": 69,
       "name": "Brooklyn Raines",
       "profile": "brooklyn-raines",
       "position": "DM",
@@ -917,7 +904,7 @@
       "data_status": "provisional_observed_advanced"
     },
     {
-      "rank": 71,
+      "rank": 70,
       "name": "Duran Ferree",
       "profile": "duran-ferree",
       "position": "GK",
@@ -930,7 +917,7 @@
       "data_status": "provisional_observed_advanced"
     },
     {
-      "rank": 72,
+      "rank": 71,
       "name": "Roman Celentano",
       "profile": "roman-celentano",
       "position": "GK",
@@ -943,7 +930,7 @@
       "data_status": "provisional_observed_advanced"
     },
     {
-      "rank": 73,
+      "rank": 72,
       "name": "Jackson Hopkins",
       "profile": "jackson-hopkins",
       "position": "CM",
@@ -956,7 +943,7 @@
       "data_status": "provisional_observed_advanced"
     },
     {
-      "rank": 74,
+      "rank": 73,
       "name": "Cooper Sanchez",
       "profile": "cooper-sanchez",
       "position": "CM",
@@ -969,20 +956,20 @@
       "data_status": "provisional_observed_advanced"
     },
     {
-      "rank": 75,
+      "rank": 74,
       "name": "Luca de la Torre",
       "profile": "luca-de-la-torre",
       "position": "CM",
       "group": "",
       "current_score": 29.8,
-      "score_2030": 24.5,
+      "score_2030": 24.0,
       "age_2030": 32,
       "club": "Charlotte FC",
       "league": "Major League Soccer",
       "data_status": "provisional_observed_advanced"
     },
     {
-      "rank": 76,
+      "rank": 75,
       "name": "Gabriel Slonina",
       "profile": "gabriel-slonina",
       "position": "GK",
@@ -995,7 +982,7 @@
       "data_status": "prior_heavy_missing_advanced"
     },
     {
-      "rank": 77,
+      "rank": 76,
       "name": "Leonard “Leo” Prescott",
       "profile": "leonard-prescott",
       "position": "GK",
