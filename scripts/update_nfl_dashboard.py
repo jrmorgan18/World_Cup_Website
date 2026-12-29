@@ -129,6 +129,30 @@ def strength_scale(config, season, rating_week, week):
     return float(projection['default_scale'])
 
 
+def load_qb_overrides(document, season, week, depth, generated_at):
+    """Reviewed default starters for one projection week, keyed by team.
+
+    An override replaces only the assumed QB. It expires with the projection week.
+    """
+    overrides = {}
+    built = datetime.fromisoformat(generated_at)
+    for item in document.get('overrides', []):
+        if item['season'] != season or item['week'] != week:
+            continue
+        team = item['team']
+        if team in overrides:
+            raise ValueError('Duplicate QB override: ' + team)
+        observed = datetime.fromisoformat(item['observed_at'])
+        if observed.tzinfo is None or observed > built:
+            raise ValueError('QB override needs a timezone-aware observation before the build: ' + team)
+        if not item.get('summary') or not item.get('sources') or not all(s.get('title') and str(s.get('url', '')).startswith('https://') for s in item['sources']):
+            raise ValueError('QB override needs a summary and HTTPS sources: ' + team)
+        if not ((depth.team == team) & (depth.pos_abb == 'QB') & (depth.gsis_id == item['qb_id'])).any():
+            raise ValueError('QB override must name a QB on the current depth chart: ' + team)
+        overrides[team] = {k: item[k] for k in ['week', 'qb_id', 'qb', 'summary', 'sources', 'observed_at']}
+    return overrides
+
+
 def load_rest_decisions(document, season, week, teams, generated_at):
     """Reviewed, sourced decisions that a team will rest starters in one game.
 
@@ -337,9 +361,10 @@ def build(cache, season, requested, audit=False, allow_partial=False):
     coef = np.array([config['coefficients'][k] for k in exp.features+['home_advantage']])
     # Historical year-end snapshots initialize identical priors. Only 2026 is replayed.
     rows,details = builder.generate_refined(exp,evaluate_from=season)
+    generated_at=datetime.now(timezone.utc).isoformat()
+    builder.qb_overrides=load_qb_overrides(json.loads((ROOT/'scripts/nfl_qb_overrides.json').read_text(encoding='utf-8')),season,cutoff+1,builder.depth,generated_at)
     model = model_payload(builder,exp,details,coef,config['validation'],seed)
     preserve_previous_published_ranks(model['teams'], previous_published, season, cutoff)
-    generated_at=datetime.now(timezone.utc).isoformat()
     review_document=json.loads((ROOT/'scripts/nfl_rating_reviews.json').read_text())
     defensive_exposure=builder.rows[season].groupby(['defteam','week']).weight.sum().to_dict()
     apply_rating_reviews(model['teams'],review_document,season,cutoff,set(completed.game_id),defensive_exposure,generated_at)
@@ -362,6 +387,9 @@ def build(cache, season, requested, audit=False, allow_partial=False):
             matched=injury[injury.gsis_id==q['id']]
             status=matched.report_status.dropna().iloc[-1] if len(matched) and len(matched.report_status.dropna()) else None
             option_rows.append({**q,'injury_status':status})
+        override=builder.qb_overrides.get(abbr)
+        # Default first, displaced depth-chart starter last, so the backup toggle skips him.
+        if override: option_rows.sort(key=lambda q:(q['id']!=override['qb_id'],q['depth_rank']==1,q['depth_rank']))
         teams.append({k:t[k] for k in ['abbr','name','rank','strength','offense_points','defense_points','st_points','qb_points','components','previous_week_beta_rank','weekly_rank_change','expected_qb','historical_context']})
         teams[-1].update({'record':f'{wins}-{losses}'+(f'-{ties}' if ties else ''),'games':wins+losses+ties,
             'qb_options':option_rows,'efficiency':float(efficiency.loc[abbr,'overall_efficiency']),
@@ -371,6 +399,7 @@ def build(cache, season, requested, audit=False, allow_partial=False):
             'defense_epa':float(efficiency.loc[abbr,'defensive_epa_per_play']),
             'offense_success':float(efficiency.loc[abbr,'offensive_success_rate']),
             'defense_success':float(efficiency.loc[abbr,'defensive_success_rate'])})
+        if override: teams[-1]['qb_override']=override
         for key in ['unreviewed_strength','rating_review_points','rating_reviews']:
             if key in t: teams[-1][key]=t[key]
     # Display only: attached after DEPI is final and never read by forecasts.

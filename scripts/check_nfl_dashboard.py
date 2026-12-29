@@ -17,6 +17,8 @@ def validate(data):
         assert abs(t['strength']-sum(t[k] for k in ['offense_points','defense_points','st_points','qb_points']))<1e-7
         assert 1<=t['efficiency_rank']<=32
         assert any(q['id']==t['expected_qb']['id'] for q in t['qb_options'])
+        if 'qb_override' in t:
+            assert t['qb_override']['qb_id']==t['expected_qb']['id'] and t['qb_override']['week']==data['projection_week']
         if 'rating_review_points' in t:
             assert math.isfinite(t['rating_review_points']) and t['rating_reviews']
             assert abs(t['strength']-t['unreviewed_strength']-t['rating_review_points'])<1e-7

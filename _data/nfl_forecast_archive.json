@@ -8729,6 +8729,25 @@
       "model_id": "depi-refit-2026-week6",
       "projection_id": "late-season-v1",
       "strength_scale": 1.48
+    },
+    {
+      "game_id": "2026_17_DEN_NE",
+      "season": 2026,
+      "week": 17,
+      "generated_at": "2026-12-29T21:57:27.015964+00:00",
+      "rating_week": 16,
+      "home_margin": -1.5429554190564174,
+      "home_qb": "Tommy DeVito",
+      "away_qb": "Bo Nix",
+      "home_qb_id": "00-0038476",
+      "away_qb_id": "00-0039732",
+      "provenance": "Saved research forecast",
+      "published_before_kickoff": false,
+      "rating_week_complete": true,
+      "rating_games": 240,
+      "model_id": "depi-refit-2026-week6",
+      "projection_id": "late-season-v1",
+      "strength_scale": 1.48
     }
   ]
 }

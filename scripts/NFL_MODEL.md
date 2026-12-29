@@ -208,6 +208,16 @@ directional variant helped. The model's QB-change sizes are not the source of
 the gap in those games.
 
 
+## Reviewed default quarterbacks
+
+`nfl_qb_overrides.json` corrects the default starter when the source depth chart
+is wrong for the upcoming week. Each entry needs a listed QB, a summary, HTTPS
+sources and an observation time before the build. It changes the team's QB
+component, DEPI rank and new forecasts. Because ratings are centered on the league
+average, all other teams shift by the same small amount, so their order and
+head-to-head gaps are unchanged. It applies to one projection week and then expires,
+returning the team to its depth-chart starter.
+
 ## Reviewed opponent-QB context
 
 `nfl_rating_reviews.json` is an explicit editorial ledger. The initial entry is a

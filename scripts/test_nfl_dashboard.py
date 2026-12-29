@@ -11,7 +11,7 @@ from update_ravens_dashboard import team_turnovers
 from update_nfl_dashboard import (add_forecasts, completed_cutoff, archived_before_game,
     actual_starter_adjustment, reconcile_completed_qbs, model_for_rating,
     model_for_forecast, publication_is_frozen, preserve_previous_published_ranks,
-    strength_scale, load_rest_decisions)
+    strength_scale, load_rest_decisions, load_qb_overrides)
 
 
 class NFLDashboardTests(unittest.TestCase):
@@ -175,6 +175,31 @@ class NFLDashboardTests(unittest.TestCase):
               'sources':[{'title':'Team report','url':'https://example.com/report'}],
               'observed_at':'2027-01-08T15:00:00+00:00',**changes}
         return {'decisions':[item]}
+
+    def test_qb_override_is_reviewed_and_expires_with_its_week(self):
+        depth=pd.DataFrame({'team':['NE','NE'],'pos_abb':['QB','QB'],'pos_rank':[1,2],
+                            'gsis_id':['maye','devito'],'player_name':['Maye','DeVito']})
+        item={'season':2026,'week':17,'team':'NE','qb_id':'devito','qb':'DeVito','summary':'Starter is out.',
+              'sources':[{'title':'Report','url':'https://example.com/report'}],'observed_at':'2026-12-29T15:00:00+00:00'}
+        load=lambda week=17,**changes:load_qb_overrides({'overrides':[{**item,**changes}]},2026,week,depth,'2026-12-29T16:00:00+00:00')
+        self.assertEqual(load()['NE']['qb_id'],'devito')
+        self.assertEqual(load(18),{})
+        for bad in [{'sources':[]},{'summary':''},{'qb_id':'nobody'},{'team':'BUF'},
+                    {'observed_at':'2026-12-29T15:00:00'},{'observed_at':'2026-12-30T15:00:00+00:00'}]:
+            with self.assertRaises(ValueError,msg=str(bad)):load(**bad)
+        with self.assertRaises(ValueError):load_qb_overrides({'overrides':[item,item]},2026,17,depth,'2026-12-29T16:00:00+00:00')
+
+    def test_qb_override_changes_only_the_current_default(self):
+        from types import SimpleNamespace
+        from strength_beta_lab.refine_strength_beta import expected_qbs
+        depth=pd.DataFrame({'team':['NE','BUF'],'pos_abb':['QB','QB'],'pos_rank':[1,1],
+                            'gsis_id':['maye','allen'],'player_name':['Maye','Allen'],'dt':['2026-12-01T00:00:00Z']*2})
+        builder=SimpleNamespace(week=16,season=2026,depth=depth,depth_all=depth,
+            games={2026:pd.DataFrame({'week':[15],'gameday':['2026-12-20']})},
+            qb_overrides={'NE':{'qb_id':'devito','qb':'DeVito'}})
+        details={'starters':{}}
+        self.assertEqual({k:v['id'] for k,v in expected_qbs(builder,details,16).items()},{'NE':'devito','BUF':'allen'})
+        self.assertEqual(expected_qbs(builder,details,15)['NE']['id'],'maye')
 
     def test_reviewed_rest_decision_assumes_backup_for_that_game_only(self):
         teams=self.rest_teams()

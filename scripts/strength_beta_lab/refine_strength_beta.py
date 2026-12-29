@@ -405,6 +405,9 @@ def expected_qbs(builder, details, week):
     starters = dict(details['starters'])
     for r in depth[(depth.pos_abb == 'QB') & (depth.pos_rank == 1) & depth.gsis_id.notna()].itertuples():
         starters[r.team] = {'id': r.gsis_id, 'name': r.player_name}
+    if week == builder.week:
+        # Reviewed defaults apply only to the current projection, never to earlier weeks.
+        starters.update({team: {'id': o['qb_id'], 'name': o['qb']} for team, o in getattr(builder, 'qb_overrides', {}).items()})
     return starters
 
 

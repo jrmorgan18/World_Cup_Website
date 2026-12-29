@@ -1,11 +1,11 @@
 {
   "season": 2026,
   "week": 17,
-  "as_of": "2026-12-29T19:13:34.884924+00:00",
+  "as_of": "2026-12-29T21:57:27.015964+00:00",
   "source": {
     "file": "injuries.parquet",
     "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.parquet",
-    "fetched_at": "2026-12-29T19:13:12.120365+00:00",
+    "fetched_at": "2026-12-29T20:57:42.480242+00:00",
     "http_last_modified": "Tue, 29 Dec 2026 17:01:36 GMT",
     "source_sha256": "9f7b1acece5a4e686639bca16786ab21fa6cf8012ef48ca610044e758778b9de",
     "cache_sha256": "9f7b1acece5a4e686639bca16786ab21fa6cf8012ef48ca610044e758778b9de"

@@ -1,0 +1,20 @@
+{
+  "instructions": "Reviewed default starters for one projection week, used when the source depth chart lists the wrong QB. Each override needs season, week (the upcoming projection week), team, qb_id, qb, summary, sources [{title, url (HTTPS)}] and observed_at (timezone-aware ISO time, before the build). An override changes that team's default QB in rankings and forecasts. Other teams shift equally when the league is re-centered. It expires when the projection week advances.",
+  "overrides": [
+    {
+      "season": 2026,
+      "week": 17,
+      "team": "NE",
+      "qb_id": "00-0038476",
+      "qb": "Tommy DeVito",
+      "summary": "Editorial default for Week 17: Mike Vrabel said Drake Maye will not practice this week.",
+      "sources": [
+        {
+          "title": "NFL.com: Mike Vrabel says Drake Maye won't practice in Week 17",
+          "url": "https://www.nfl.com/news/mike-vrabel-drake-maye-wont-practice-week-17-patriots"
+        }
+      ],
+      "observed_at": "2026-12-29T16:00:00-05:00"
+    }
+  ]
+}
