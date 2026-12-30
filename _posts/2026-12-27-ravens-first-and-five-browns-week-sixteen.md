@@ -18,10 +18,10 @@ home_image_position: "50% 42%"
 hero_alt: "Calais Campbell flexes alongside Ethan Burke and Zion Young against Cleveland"
 hero_credit: "Joey Pulone / Baltimore Ravens Photos"
 hero_credit_url: "https://www.baltimoreravens.com/photos/game-action-gallery-ravens-vs-browns-week-16"
-home_feature: true
-home_recent: false
+home_feature: false
+home_recent: true
 home_recent_label: "First and Five"
-ravens_feature: true
+ravens_feature: false
 ravens_feature_image: true
 feature_label: "Week 16 takeaways"
 ravens_feature_mark: "5"
