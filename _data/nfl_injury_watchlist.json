@@ -1,16 +1,16 @@
 {
   "season": 2026,
   "week": 17,
-  "as_of": "2026-12-29T21:57:27.015964+00:00",
+  "as_of": "2026-12-30T18:45:14.687778+00:00",
   "source": {
     "file": "injuries.parquet",
     "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.parquet",
-    "fetched_at": "2026-12-29T20:57:42.480242+00:00",
-    "http_last_modified": "Tue, 29 Dec 2026 17:01:36 GMT",
-    "source_sha256": "9f7b1acece5a4e686639bca16786ab21fa6cf8012ef48ca610044e758778b9de",
-    "cache_sha256": "9f7b1acece5a4e686639bca16786ab21fa6cf8012ef48ca610044e758778b9de"
+    "fetched_at": "2026-12-30T18:44:47.558317+00:00",
+    "http_last_modified": "Wed, 30 Dec 2026 17:01:14 GMT",
+    "source_sha256": "6663e172febd48f7d228fb1aeeda2343574e5c23f0908b20a88d8c2ce931a02a",
+    "cache_sha256": "6663e172febd48f7d228fb1aeeda2343574e5c23f0908b20a88d8c2ce931a02a"
   },
-  "source_max_week": 16,
+  "source_max_week": 17,
   "policy": "Only confirmed OUT/IR or two consecutive injury-related DNP daily reports in the game week qualify. Later LP/FP clears the DNP trigger. At least two meaningful players in a group are required. No automatic adjustments; returns remain manual scenarios.",
   "practice_history": {
     "team_daily_reports": 0,
@@ -97,9 +97,9 @@
     {
       "team": "BAL",
       "name": "Baltimore Ravens",
-      "coverage": "No current-week report",
-      "report_players": 0,
-      "unresolved_participation_ids": 0,
+      "coverage": "Latest report present; daily history / IR may be incomplete",
+      "report_players": 14,
+      "unresolved_participation_ids": 1,
       "cards": 0
     },
     {
@@ -129,8 +129,8 @@
     {
       "team": "CIN",
       "name": "Cincinnati Bengals",
-      "coverage": "No current-week report",
-      "report_players": 0,
+      "coverage": "Latest report present; daily history / IR may be incomplete",
+      "report_players": 11,
       "unresolved_participation_ids": 0,
       "cards": 0
     },
@@ -193,17 +193,17 @@
     {
       "team": "JAX",
       "name": "Jacksonville Jaguars",
-      "coverage": "No current-week report",
-      "report_players": 0,
-      "unresolved_participation_ids": 0,
+      "coverage": "Latest report present; daily history / IR may be incomplete",
+      "report_players": 12,
+      "unresolved_participation_ids": 1,
       "cards": 0
     },
     {
       "team": "KC",
       "name": "Kansas City Chiefs",
-      "coverage": "No current-week report",
-      "report_players": 0,
-      "unresolved_participation_ids": 0,
+      "coverage": "Latest report present; daily history / IR may be incomplete",
+      "report_players": 13,
+      "unresolved_participation_ids": 1,
       "cards": 0
     },
     {
@@ -217,9 +217,9 @@
     {
       "team": "LAC",
       "name": "Los Angeles Chargers",
-      "coverage": "No current-week report",
-      "report_players": 0,
-      "unresolved_participation_ids": 0,
+      "coverage": "Latest report present; daily history / IR may be incomplete",
+      "report_players": 5,
+      "unresolved_participation_ids": 1,
       "cards": 0
     },
     {
@@ -329,8 +329,8 @@
     {
       "team": "WAS",
       "name": "Washington Commanders",
-      "coverage": "No current-week report",
-      "report_players": 0,
+      "coverage": "Latest report present; daily history / IR may be incomplete",
+      "report_players": 15,
       "unresolved_participation_ids": 0,
       "cards": 0
     }
