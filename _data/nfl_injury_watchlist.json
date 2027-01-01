@@ -1,14 +1,14 @@
 {
   "season": 2026,
   "week": 17,
-  "as_of": "2026-12-31T21:16:11.803756+00:00",
+  "as_of": "2027-01-01T19:05:04.440026+00:00",
   "source": {
     "file": "injuries.parquet",
     "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.parquet",
-    "fetched_at": "2026-12-31T21:15:41.833023+00:00",
-    "http_last_modified": "Thu, 31 Dec 2026 17:01:07 GMT",
-    "source_sha256": "042f94262eafb935e11b23e9baa1afdd37a38eb7233debd5a89f5283d04bef35",
-    "cache_sha256": "042f94262eafb935e11b23e9baa1afdd37a38eb7233debd5a89f5283d04bef35"
+    "fetched_at": "2027-01-01T19:04:48.346988+00:00",
+    "http_last_modified": "Fri, 01 Jan 2027 17:01:13 GMT",
+    "source_sha256": "446dd85c2e86458eb086628a7794ede53aaedf32caf0ac27fe5d216739a59889",
+    "cache_sha256": "446dd85c2e86458eb086628a7794ede53aaedf32caf0ac27fe5d216739a59889"
   },
   "source_max_week": 17,
   "policy": "Only confirmed OUT/IR or two consecutive injury-related DNP daily reports in the game week qualify. Later LP/FP clears the DNP trigger. At least two meaningful players in a group are required. No automatic adjustments; returns remain manual scenarios.",
@@ -90,7 +90,7 @@
       "team": "ATL",
       "name": "Atlanta Falcons",
       "coverage": "Latest report present; daily history / IR may be incomplete",
-      "report_players": 10,
+      "report_players": 13,
       "unresolved_participation_ids": 0,
       "cards": 0
     },
@@ -114,7 +114,7 @@
       "team": "CAR",
       "name": "Carolina Panthers",
       "coverage": "Latest report present; daily history / IR may be incomplete",
-      "report_players": 7,
+      "report_players": 9,
       "unresolved_participation_ids": 0,
       "cards": 0
     },
@@ -122,7 +122,7 @@
       "team": "CHI",
       "name": "Chicago Bears",
       "coverage": "Latest report present; daily history / IR may be incomplete",
-      "report_players": 11,
+      "report_players": 13,
       "unresolved_participation_ids": 1,
       "cards": 0
     },
@@ -138,7 +138,7 @@
       "team": "CLE",
       "name": "Cleveland Browns",
       "coverage": "Latest report present; daily history / IR may be incomplete",
-      "report_players": 11,
+      "report_players": 13,
       "unresolved_participation_ids": 0,
       "cards": 0
     },
@@ -146,7 +146,7 @@
       "team": "DAL",
       "name": "Dallas Cowboys",
       "coverage": "Latest report present; daily history / IR may be incomplete",
-      "report_players": 13,
+      "report_players": 14,
       "unresolved_participation_ids": 0,
       "cards": 0
     },
@@ -162,23 +162,23 @@
       "team": "DET",
       "name": "Detroit Lions",
       "coverage": "Latest report present; daily history / IR may be incomplete",
-      "report_players": 15,
+      "report_players": 17,
       "unresolved_participation_ids": 1,
       "cards": 0
     },
     {
       "team": "GB",
       "name": "Green Bay Packers",
-      "coverage": "No current-week report",
-      "report_players": 0,
+      "coverage": "Latest report present; daily history / IR may be incomplete",
+      "report_players": 4,
       "unresolved_participation_ids": 0,
       "cards": 0
     },
     {
       "team": "HOU",
       "name": "Houston Texans",
-      "coverage": "No current-week report",
-      "report_players": 0,
+      "coverage": "Latest report present; daily history / IR may be incomplete",
+      "report_players": 10,
       "unresolved_participation_ids": 0,
       "cards": 0
     },
@@ -194,7 +194,7 @@
       "team": "JAX",
       "name": "Jacksonville Jaguars",
       "coverage": "Latest report present; daily history / IR may be incomplete",
-      "report_players": 13,
+      "report_players": 14,
       "unresolved_participation_ids": 1,
       "cards": 0
     },
@@ -202,7 +202,7 @@
       "team": "KC",
       "name": "Kansas City Chiefs",
       "coverage": "Latest report present; daily history / IR may be incomplete",
-      "report_players": 13,
+      "report_players": 14,
       "unresolved_participation_ids": 1,
       "cards": 0
     },
@@ -226,7 +226,7 @@
       "team": "LV",
       "name": "Las Vegas Raiders",
       "coverage": "Latest report present; daily history / IR may be incomplete",
-      "report_players": 8,
+      "report_players": 9,
       "unresolved_participation_ids": 0,
       "cards": 0
     },
@@ -242,7 +242,7 @@
       "team": "MIN",
       "name": "Minnesota Vikings",
       "coverage": "Latest report present; daily history / IR may be incomplete",
-      "report_players": 11,
+      "report_players": 13,
       "unresolved_participation_ids": 0,
       "cards": 0
     },
@@ -250,7 +250,7 @@
       "team": "NE",
       "name": "New England Patriots",
       "coverage": "Latest report present; daily history / IR may be incomplete",
-      "report_players": 10,
+      "report_players": 13,
       "unresolved_participation_ids": 0,
       "cards": 0
     },
@@ -282,7 +282,7 @@
       "team": "PHI",
       "name": "Philadelphia Eagles",
       "coverage": "Latest report present; daily history / IR may be incomplete",
-      "report_players": 17,
+      "report_players": 20,
       "unresolved_participation_ids": 0,
       "cards": 0
     },
@@ -290,7 +290,7 @@
       "team": "PIT",
       "name": "Pittsburgh Steelers",
       "coverage": "Latest report present; daily history / IR may be incomplete",
-      "report_players": 12,
+      "report_players": 13,
       "unresolved_participation_ids": 1,
       "cards": 0
     },
@@ -306,7 +306,7 @@
       "team": "SF",
       "name": "San Francisco 49ers",
       "coverage": "Latest report present; daily history / IR may be incomplete",
-      "report_players": 19,
+      "report_players": 20,
       "unresolved_participation_ids": 1,
       "cards": 0
     },
@@ -314,7 +314,7 @@
       "team": "TB",
       "name": "Tampa Bay Buccaneers",
       "coverage": "Latest report present; daily history / IR may be incomplete",
-      "report_players": 8,
+      "report_players": 9,
       "unresolved_participation_ids": 0,
       "cards": 0
     },
@@ -322,7 +322,7 @@
       "team": "TEN",
       "name": "Tennessee Titans",
       "coverage": "Latest report present; daily history / IR may be incomplete",
-      "report_players": 9,
+      "report_players": 10,
       "unresolved_participation_ids": 0,
       "cards": 0
     },
@@ -351,7 +351,7 @@
           "return_candidate": false,
           "report_status": "Out",
           "practice_status": "Did Not Participate In Practice",
-          "observed_at": "2026-12-31T21:15:41.833023+00:00",
+          "observed_at": "2027-01-01T19:04:48.346988+00:00",
           "practice_dates": [],
           "source_urls": [
             "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.parquet"
@@ -366,7 +366,7 @@
           "return_candidate": false,
           "report_status": "Out",
           "practice_status": "Limited Participation in Practice",
-          "observed_at": "2026-12-31T21:15:41.833023+00:00",
+          "observed_at": "2027-01-01T19:04:48.346988+00:00",
           "practice_dates": [],
           "source_urls": [
             "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.parquet"
@@ -381,7 +381,7 @@
           "return_candidate": false,
           "report_status": "Out",
           "practice_status": "Did Not Participate In Practice",
-          "observed_at": "2026-12-31T21:15:41.833023+00:00",
+          "observed_at": "2027-01-01T19:04:48.346988+00:00",
           "practice_dates": [],
           "source_urls": [
             "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.parquet"
@@ -396,7 +396,7 @@
           "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.parquet"
         }
       ],
-      "observed_at": "2026-12-31T21:15:41.833023+00:00",
+      "observed_at": "2027-01-01T19:04:48.346988+00:00",
       "reviewed": false
     }
   ],
