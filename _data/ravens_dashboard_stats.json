@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T18:40:25Z",
-  "as_of": "2026-12-31",
+  "generated_at": "2027-01-01T18:54:37Z",
+  "as_of": "2027-01-01",
   "season": 2026,
   "benchmark_season": 2025,
   "efficiency_model": {
@@ -309,7 +309,7 @@
     "display_transform": "50 + 50 * tanh(composite / 2)",
     "note": "50 is average unit strength; score is neither a percentile nor a win probability."
   },
-  "current_snapshot": "2026-week-16",
+  "current_snapshot": "2026-week-17",
   "snapshots": [
     {
       "id": "2026-preseason",
@@ -1432,6 +1432,72 @@
           "source": "nflverse play-by-play"
         }
       }
+    },
+    {
+      "id": "2026-week-17",
+      "model_version": "2.1",
+      "week": 17,
+      "label": "Through available Week 17 games",
+      "previous_snapshot": "2026-week-16",
+      "sample_note": "16 regular-season games",
+      "record": "5-10-1",
+      "metrics": {
+        "overall_efficiency": {
+          "value": 47.7,
+          "rank": 15,
+          "source": "Dual Eights v2.1 · opponent/venue adjustment + special teams"
+        },
+        "point_differential": {
+          "value": -60,
+          "rank": 24,
+          "source": "nflverse schedules"
+        },
+        "turnover_differential": {
+          "value": -11,
+          "rank": 29,
+          "source": "nflverse play-by-play"
+        },
+        "offensive_epa_per_play": {
+          "value": -0.0,
+          "rank": 19,
+          "source": "nflverse play-by-play"
+        },
+        "offensive_success_rate": {
+          "value": 45.1,
+          "rank": 13,
+          "source": "nflverse play-by-play"
+        },
+        "explosive_play_rate": {
+          "value": 11.0,
+          "rank": 4,
+          "source": "nflverse play-by-play"
+        },
+        "red_zone_td_rate": {
+          "value": 60.9,
+          "rank": 14,
+          "source": "nflverse play-by-play"
+        },
+        "defensive_epa_per_play": {
+          "value": 0.02,
+          "rank": 17,
+          "source": "nflverse play-by-play"
+        },
+        "defensive_success_rate": {
+          "value": 44.4,
+          "rank": 17,
+          "source": "nflverse play-by-play"
+        },
+        "explosive_play_rate_allowed": {
+          "value": 7.5,
+          "rank": 4,
+          "source": "nflverse play-by-play"
+        },
+        "opponent_red_zone_td_rate": {
+          "value": 65.5,
+          "rank": 25,
+          "source": "nflverse play-by-play"
+        }
+      }
     }
   ],
   "benchmark_snapshot": {
@@ -1501,7 +1567,7 @@
     }
   },
   "league_efficiency_rankings": {
-    "label": "Games through December 31",
+    "label": "Games through January 1",
     "sample_note": "Completed regular-season games; early-season sample",
     "teams": [
       {
@@ -1511,7 +1577,7 @@
         "full_name": "San Francisco 49ers",
         "record": "13-2",
         "value": 66.3,
-        "unrounded_value": 66.2742869285499,
+        "unrounded_value": 66.28348888749068,
         "offense_rank": 1,
         "defense_rank": 11,
         "special_teams_rank": 28
@@ -1523,9 +1589,9 @@
         "full_name": "Jacksonville Jaguars",
         "record": "11-4",
         "value": 65.4,
-        "unrounded_value": 65.39765486170859,
+        "unrounded_value": 65.39091317984432,
         "offense_rank": 8,
-        "defense_rank": 2,
+        "defense_rank": 1,
         "special_teams_rank": 13
       },
       {
@@ -1535,9 +1601,9 @@
         "full_name": "Seattle Seahawks",
         "record": "10-5",
         "value": 64.3,
-        "unrounded_value": 64.29928665472215,
+        "unrounded_value": 64.32643615472409,
         "offense_rank": 12,
-        "defense_rank": 1,
+        "defense_rank": 2,
         "special_teams_rank": 2
       },
       {
@@ -1546,8 +1612,8 @@
         "name": "Chiefs",
         "full_name": "Kansas City Chiefs",
         "record": "10-5",
-        "value": 62.9,
-        "unrounded_value": 62.92332496283019,
+        "value": 62.8,
+        "unrounded_value": 62.82437726569939,
         "offense_rank": 7,
         "defense_rank": 5,
         "special_teams_rank": 31
@@ -1559,7 +1625,7 @@
         "full_name": "Chicago Bears",
         "record": "12-3",
         "value": 61.7,
-        "unrounded_value": 61.65008898752549,
+        "unrounded_value": 61.66070271751427,
         "offense_rank": 9,
         "defense_rank": 9,
         "special_teams_rank": 3
@@ -1571,7 +1637,7 @@
         "full_name": "Los Angeles Rams",
         "record": "8-7",
         "value": 60.4,
-        "unrounded_value": 60.36698971986271,
+        "unrounded_value": 60.3766180244172,
         "offense_rank": 6,
         "defense_rank": 8,
         "special_teams_rank": 29
@@ -1583,7 +1649,7 @@
         "full_name": "Detroit Lions",
         "record": "12-3",
         "value": 59.5,
-        "unrounded_value": 59.48811661576674,
+        "unrounded_value": 59.51593925857738,
         "offense_rank": 2,
         "defense_rank": 20,
         "special_teams_rank": 5
@@ -1595,7 +1661,7 @@
         "full_name": "Minnesota Vikings",
         "record": "10-5",
         "value": 57.1,
-        "unrounded_value": 57.11519976980453,
+        "unrounded_value": 57.13613334718309,
         "offense_rank": 26,
         "defense_rank": 3,
         "special_teams_rank": 1
@@ -1607,7 +1673,7 @@
         "full_name": "Buffalo Bills",
         "record": "13-2",
         "value": 56.5,
-        "unrounded_value": 56.45717425241179,
+        "unrounded_value": 56.51700214169185,
         "offense_rank": 4,
         "defense_rank": 24,
         "special_teams_rank": 6
@@ -1619,33 +1685,33 @@
         "full_name": "Denver Broncos",
         "record": "11-4",
         "value": 54.2,
-        "unrounded_value": 54.2128183763414,
+        "unrounded_value": 54.20569632253868,
         "offense_rank": 21,
         "defense_rank": 4,
         "special_teams_rank": 11
       },
       {
         "rank": 11,
-        "abbr": "CIN",
-        "name": "Bengals",
-        "full_name": "Cincinnati Bengals",
-        "record": "10-5",
-        "value": 53.4,
-        "unrounded_value": 53.35164360184972,
-        "offense_rank": 5,
-        "defense_rank": 27,
-        "special_teams_rank": 8
-      },
-      {
-        "rank": 12,
         "abbr": "TB",
         "name": "Buccaneers",
         "full_name": "Tampa Bay Buccaneers",
         "record": "6-9",
-        "value": 52.9,
-        "unrounded_value": 52.94388206037044,
+        "value": 53.0,
+        "unrounded_value": 53.00770705444513,
         "offense_rank": 19,
         "defense_rank": 6,
+        "special_teams_rank": 8
+      },
+      {
+        "rank": 12,
+        "abbr": "CIN",
+        "name": "Bengals",
+        "full_name": "Cincinnati Bengals",
+        "record": "11-5",
+        "value": 51.4,
+        "unrounded_value": 51.41951580598417,
+        "offense_rank": 5,
+        "defense_rank": 28,
         "special_teams_rank": 7
       },
       {
@@ -1655,7 +1721,7 @@
         "full_name": "Carolina Panthers",
         "record": "9-6",
         "value": 50.0,
-        "unrounded_value": 49.98098412051337,
+        "unrounded_value": 50.013979144841365,
         "offense_rank": 10,
         "defense_rank": 18,
         "special_teams_rank": 17
@@ -1667,34 +1733,34 @@
         "full_name": "New England Patriots",
         "record": "8-7",
         "value": 48.4,
-        "unrounded_value": 48.425821934473944,
+        "unrounded_value": 48.40853400012284,
         "offense_rank": 13,
         "defense_rank": 16,
         "special_teams_rank": 14
       },
       {
         "rank": 15,
+        "abbr": "BAL",
+        "name": "Ravens",
+        "full_name": "Baltimore Ravens",
+        "record": "5-10-1",
+        "value": 47.7,
+        "unrounded_value": 47.7189663613528,
+        "offense_rank": 15,
+        "defense_rank": 14,
+        "special_teams_rank": 24
+      },
+      {
+        "rank": 16,
         "abbr": "NYJ",
         "name": "Jets",
         "full_name": "New York Jets",
         "record": "6-9",
         "value": 46.8,
-        "unrounded_value": 46.84751261208073,
+        "unrounded_value": 46.84172873415686,
         "offense_rank": 11,
-        "defense_rank": 25,
+        "defense_rank": 26,
         "special_teams_rank": 10
-      },
-      {
-        "rank": 16,
-        "abbr": "BAL",
-        "name": "Ravens",
-        "full_name": "Baltimore Ravens",
-        "record": "5-9-1",
-        "value": 46.4,
-        "unrounded_value": 46.38033775942319,
-        "offense_rank": 15,
-        "defense_rank": 14,
-        "special_teams_rank": 22
       },
       {
         "rank": 17,
@@ -1703,7 +1769,7 @@
         "full_name": "Houston Texans",
         "record": "6-9",
         "value": 45.8,
-        "unrounded_value": 45.76537534639551,
+        "unrounded_value": 45.7987789761644,
         "offense_rank": 28,
         "defense_rank": 10,
         "special_teams_rank": 12
@@ -1715,34 +1781,34 @@
         "full_name": "Green Bay Packers",
         "record": "8-7",
         "value": 45.4,
-        "unrounded_value": 45.43545454192741,
+        "unrounded_value": 45.43408080733505,
         "offense_rank": 14,
         "defense_rank": 15,
         "special_teams_rank": 30
       },
       {
         "rank": 19,
+        "abbr": "CLE",
+        "name": "Browns",
+        "full_name": "Cleveland Browns",
+        "record": "8-7",
+        "value": 45.4,
+        "unrounded_value": 45.388837455459125,
+        "offense_rank": 17,
+        "defense_rank": 12,
+        "special_teams_rank": 25
+      },
+      {
+        "rank": 20,
         "abbr": "PIT",
         "name": "Steelers",
         "full_name": "Pittsburgh Steelers",
         "record": "8-6-1",
         "value": 45.4,
-        "unrounded_value": 45.36994155588202,
+        "unrounded_value": 45.357447335001034,
         "offense_rank": 29,
         "defense_rank": 7,
         "special_teams_rank": 9
-      },
-      {
-        "rank": 20,
-        "abbr": "CLE",
-        "name": "Browns",
-        "full_name": "Cleveland Browns",
-        "record": "8-7",
-        "value": 45.2,
-        "unrounded_value": 45.24982242537069,
-        "offense_rank": 17,
-        "defense_rank": 12,
-        "special_teams_rank": 25
       },
       {
         "rank": 21,
@@ -1750,8 +1816,8 @@
         "name": "Commanders",
         "full_name": "Washington Commanders",
         "record": "7-7-1",
-        "value": 44.0,
-        "unrounded_value": 44.017679180225045,
+        "value": 43.9,
+        "unrounded_value": 43.93421343750479,
         "offense_rank": 16,
         "defense_rank": 19,
         "special_teams_rank": 15
@@ -1763,7 +1829,7 @@
         "full_name": "New York Giants",
         "record": "8-6-1",
         "value": 43.7,
-        "unrounded_value": 43.6645351906909,
+        "unrounded_value": 43.67439079449602,
         "offense_rank": 24,
         "defense_rank": 13,
         "special_teams_rank": 21
@@ -1774,8 +1840,8 @@
         "name": "Cowboys",
         "full_name": "Dallas Cowboys",
         "record": "5-10",
-        "value": 42.7,
-        "unrounded_value": 42.72101520437227,
+        "value": 42.8,
+        "unrounded_value": 42.83738509517585,
         "offense_rank": 3,
         "defense_rank": 32,
         "special_teams_rank": 18
@@ -1786,8 +1852,8 @@
         "name": "Saints",
         "full_name": "New Orleans Saints",
         "record": "5-10",
-        "value": 37.9,
-        "unrounded_value": 37.944512329555295,
+        "value": 38.0,
+        "unrounded_value": 37.96467661725235,
         "offense_rank": 22,
         "defense_rank": 23,
         "special_teams_rank": 27
@@ -1799,7 +1865,7 @@
         "full_name": "Atlanta Falcons",
         "record": "4-11",
         "value": 37.7,
-        "unrounded_value": 37.690684618443264,
+        "unrounded_value": 37.73488596949008,
         "offense_rank": 25,
         "defense_rank": 22,
         "special_teams_rank": 26
@@ -1811,9 +1877,9 @@
         "full_name": "Indianapolis Colts",
         "record": "4-11",
         "value": 36.5,
-        "unrounded_value": 36.50241498153696,
+        "unrounded_value": 36.493216666629266,
         "offense_rank": 27,
-        "defense_rank": 26,
+        "defense_rank": 25,
         "special_teams_rank": 19
       },
       {
@@ -1823,10 +1889,10 @@
         "full_name": "Arizona Cardinals",
         "record": "4-11",
         "value": 36.5,
-        "unrounded_value": 36.474904499923824,
+        "unrounded_value": 36.46996344225501,
         "offense_rank": 23,
-        "defense_rank": 28,
-        "special_teams_rank": 23
+        "defense_rank": 27,
+        "special_teams_rank": 22
       },
       {
         "rank": 28,
@@ -1834,8 +1900,8 @@
         "name": "Chargers",
         "full_name": "Los Angeles Chargers",
         "record": "3-12",
-        "value": 34.4,
-        "unrounded_value": 34.355516054023184,
+        "value": 34.5,
+        "unrounded_value": 34.456244108872234,
         "offense_rank": 30,
         "defense_rank": 17,
         "special_teams_rank": 20
@@ -1847,7 +1913,7 @@
         "full_name": "Philadelphia Eagles",
         "record": "4-11",
         "value": 34.0,
-        "unrounded_value": 33.95179904634199,
+        "unrounded_value": 33.982581805759935,
         "offense_rank": 31,
         "defense_rank": 21,
         "special_teams_rank": 4
@@ -1859,10 +1925,10 @@
         "full_name": "Tennessee Titans",
         "record": "3-12",
         "value": 31.1,
-        "unrounded_value": 31.138283825869905,
+        "unrounded_value": 31.1135691957548,
         "offense_rank": 20,
         "defense_rank": 30,
-        "special_teams_rank": 24
+        "special_teams_rank": 23
       },
       {
         "rank": 31,
@@ -1871,7 +1937,7 @@
         "full_name": "Las Vegas Raiders",
         "record": "6-9",
         "value": 30.7,
-        "unrounded_value": 30.67857203184231,
+        "unrounded_value": 30.69143610144394,
         "offense_rank": 18,
         "defense_rank": 31,
         "special_teams_rank": 16
@@ -1883,7 +1949,7 @@
         "full_name": "Miami Dolphins",
         "record": "1-14",
         "value": 21.3,
-        "unrounded_value": 21.31851685288746,
+        "unrounded_value": 21.26080664921605,
         "offense_rank": 32,
         "defense_rank": 29,
         "special_teams_rank": 32
@@ -1891,67 +1957,67 @@
     ]
   },
   "header": {
-    "record": "5-9-1",
+    "record": "5-10-1",
     "division_standing": "AFC North",
-    "streak": "W1",
+    "streak": "L1",
     "next_game": {
-      "week": 17,
-      "opponent": "Cincinnati Bengals",
-      "opponent_abbr": "CIN",
-      "location": "away",
-      "date": "2026-12-31",
-      "display": "at Cincinnati Bengals · Dec 31 · 8:15 PM ET",
-      "venue": "Paycor Stadium",
+      "week": 18,
+      "opponent": "Pittsburgh Steelers",
+      "opponent_abbr": "PIT",
+      "location": "home",
+      "date": "2027-01-10",
+      "display": "vs. Pittsburgh Steelers · Jan 10 · 1:00 PM ET",
+      "venue": "M&T Bank Stadium",
       "source": "nflverse schedules",
       "matchup": {
-        "label": "2026 through available Week 16 games",
+        "label": "2026 through available Week 17 games",
         "items": [
           {
             "title": "When the Ravens have the ball",
             "stat": "EPA / play",
             "ravens": {
-              "value": -0.01,
-              "rank": 21
+              "value": -0.0,
+              "rank": 19
             },
             "opponent": {
-              "value": 0.03,
-              "rank": 22
+              "value": -0.06,
+              "rank": 4
             }
           },
           {
             "title": "The Ravens' big-play test",
             "stat": "Explosive rate",
             "ravens": {
-              "value": 10.3,
+              "value": 11.0,
               "rank": 4
             },
             "opponent": {
-              "value": 12.1,
-              "rank": 32
+              "value": 7.9,
+              "rank": 7
             }
           },
           {
             "title": "When the opponent has the ball",
             "stat": "EPA / play",
             "ravens": {
-              "value": 0.01,
-              "rank": 14
+              "value": 0.02,
+              "rank": 17
             },
             "opponent": {
-              "value": 0.1,
-              "rank": 5
+              "value": -0.07,
+              "rank": 27
             }
           },
           {
             "title": "The red-zone matchup",
             "stat": "TD rate",
             "ravens": {
-              "value": 62.7,
-              "rank": 21
+              "value": 65.5,
+              "rank": 25
             },
             "opponent": {
-              "value": 66.7,
-              "rank": 5
+              "value": 40.0,
+              "rank": 32
             }
           }
         ]
@@ -1959,36 +2025,36 @@
     }
   },
   "last_game": {
-    "game_id": "2026_16_CLE_BAL",
-    "week": "Week 16",
-    "date": "2026-12-27",
-    "location": "home",
-    "opponent": "Cleveland Browns",
-    "result": "W",
-    "ravens_score": 23,
-    "opponent_score": 20,
-    "takeaway": "The Ravens defeated the Cleveland Browns 23–20.",
+    "game_id": "2026_17_BAL_CIN",
+    "week": "Week 17",
+    "date": "2026-12-31",
+    "location": "away",
+    "opponent": "Cincinnati Bengals",
+    "result": "L",
+    "ravens_score": 30,
+    "opponent_score": 37,
+    "takeaway": "The Ravens lost to the Cincinnati Bengals 30–37.",
     "type_label": "Regular season",
-    "opponent_abbr": "CLE",
+    "opponent_abbr": "CIN",
     "key_stats": [
       {
         "label": "Scrimmage yards",
-        "value": "314–256",
+        "value": "485–429",
         "detail": "Ravens–opponent"
       },
       {
         "label": "EPA / play",
-        "value": "-0.17 / -0.12",
+        "value": "0.21 / 0.18",
         "detail": "Ravens / opponent"
       },
       {
         "label": "Success rate",
-        "value": "43.4% / 37.9%",
+        "value": "58.1% / 47.9%",
         "detail": "Ravens / opponent"
       },
       {
         "label": "Turnovers",
-        "value": "2–0",
+        "value": "1–0",
         "detail": "Ravens–opponent"
       }
     ],
@@ -1999,16 +2065,16 @@
       {
         "source_label": "NFL NGS",
         "source_url": "https://nflreadr.nflverse.com/reference/load_nextgen_stats.html",
-        "period_label": "Through available Week 16 games",
+        "period_label": "Through available Week 17 games",
         "label": "Brissett CPOE",
-        "value": "+0.9%",
+        "value": "+1.0%",
         "rank": 11,
         "rank_group": "QB"
       },
       {
         "source_label": "ESPN",
         "source_url": "https://www.espn.com/nfl/qbr/_/season/2026/seasontype/2",
-        "period_label": "Through Week 16",
+        "period_label": "Through Week 17",
         "label": "Jackson QBR",
         "value": "82.9",
         "rank": null,
@@ -2020,10 +2086,10 @@
       {
         "source_label": "NFL NGS",
         "source_url": "https://nflreadr.nflverse.com/reference/load_nextgen_stats.html",
-        "period_label": "Through available Week 16 games",
+        "period_label": "Through available Week 17 games",
         "label": "Henry RYOE/att",
-        "value": "-0.05",
-        "rank": 27,
+        "value": "+0.06",
+        "rank": 25,
         "rank_group": "RB"
       }
     ],
@@ -2031,26 +2097,26 @@
       {
         "source_label": "SumerSports",
         "source_url": "https://sumersports.com/players/wide-receiver/",
-        "period_label": "Updated Dec. 31, 2026",
+        "period_label": "Updated Jan. 01, 2027",
         "label": "Flowers YPRR",
-        "value": "2.56",
-        "rank": 9,
+        "value": "2.63",
+        "rank": 7,
         "rank_group": "WR",
         "season": 2026,
-        "source_updated_at": "2026-12-31T09:53:19.855000+00:00",
-        "routes": 431,
-        "receiving_yards": 1102,
-        "qualified_receivers": 121,
-        "minimum_routes": 150,
+        "source_updated_at": "2027-01-01T17:46:47.430000+00:00",
+        "routes": 464,
+        "receiving_yards": 1222,
+        "qualified_receivers": 120,
+        "minimum_routes": 160,
         "qualification": "10 routes per completed team game",
         "qualification_games": {
           "ARI": 15,
           "ATL": 15,
-          "BAL": 15,
+          "BAL": 16,
           "BUF": 15,
           "CAR": 15,
           "CHI": 15,
-          "CIN": 15,
+          "CIN": 16,
           "CLE": 15,
           "DAL": 15,
           "DEN": 15,
@@ -2078,14 +2144,14 @@
           "WAS": 15
         },
         "qualification_team_sources": [],
-        "sample_note": "431 routes · Min. 150 for BAL (10/team game)"
+        "sample_note": "464 routes · Min. 160 for BAL (10/team game)"
       },
       {
         "source_label": "NFL NGS",
         "source_url": "https://nflreadr.nflverse.com/reference/load_nextgen_stats.html",
-        "period_label": "Through available Week 16 games",
+        "period_label": "Through available Week 17 games",
         "label": "Flowers YACOE",
-        "value": "+3.31",
+        "value": "+3.12",
         "rank": 3,
         "rank_group": "WR"
       }
@@ -2094,7 +2160,7 @@
       {
         "source_label": "NFL NGS",
         "source_url": "https://nflreadr.nflverse.com/reference/load_nextgen_stats.html",
-        "period_label": "Through available Week 16 games",
+        "period_label": "Through available Week 17 games",
         "label": "Andrews YACOE",
         "value": "-0.20",
         "rank": 31,
@@ -2156,9 +2222,9 @@
       {
         "source_label": "nflverse",
         "source_url": "https://nflreadr.nflverse.com/articles/nflverse_data_schedule.html",
-        "period_label": "Through available Week 16 games",
+        "period_label": "Through available Week 17 games",
         "label": "Opp. CPOE",
-        "value": "+2.9%",
+        "value": "+2.8%",
         "rank": 27,
         "rank_group": "NFL"
       }
@@ -2463,14 +2529,25 @@
     "sequence": [
       "L",
       "L",
-      "L",
       "T",
-      "W"
+      "W",
+      "L"
     ],
     "record": "1-3-1",
-    "point_differential": -3
+    "point_differential": -8
   },
   "recent_games": [
+    {
+      "game_id": "2026_17_BAL_CIN",
+      "week": "Week 17",
+      "date": "2026-12-31",
+      "location": "away",
+      "opponent": "Cincinnati Bengals",
+      "result": "L",
+      "ravens_score": 30,
+      "opponent_score": 37,
+      "takeaway": "The Ravens lost to the Cincinnati Bengals 30–37."
+    },
     {
       "game_id": "2026_16_CLE_BAL",
       "week": "Week 16",
@@ -2514,17 +2591,6 @@
       "ravens_score": 23,
       "opponent_score": 26,
       "takeaway": "The Ravens lost to the Houston Texans 23–26."
-    },
-    {
-      "game_id": "2026_11_BAL_CAR",
-      "week": "Week 11",
-      "date": "2026-11-22",
-      "location": "away",
-      "opponent": "Carolina Panthers",
-      "result": "L",
-      "ravens_score": 33,
-      "opponent_score": 35,
-      "takeaway": "The Ravens lost to the Carolina Panthers 33–35."
     }
   ],
   "sources": {
@@ -2561,6 +2627,6 @@
       "url": "https://nflreadr.nflverse.com/articles/nflverse_data_schedule.html"
     },
     "license": "CC BY 4.0",
-    "retrieved_at": "2026-12-31T18:40:25Z"
+    "retrieved_at": "2027-01-01T18:54:37Z"
   }
 }
