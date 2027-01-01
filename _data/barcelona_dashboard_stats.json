@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T14:56:35Z",
-  "as_of": "2026-12-31",
+  "generated_at": "2027-01-01T15:25:45Z",
+  "as_of": "2027-01-01",
   "season": 2026,
   "season_label": "2026-27",
   "team": {
@@ -5655,7 +5655,7 @@
       "position": "Forward",
       "position_abbr": "F",
       "citizenship": "Egypt",
-      "age": 18,
+      "age": 19,
       "headshot": null,
       "competitions": {
         "laliga": {
@@ -6228,8 +6228,8 @@
   "injuries": [],
   "rotation": {
     "window_days": 21,
-    "window_start": "2026-12-10",
-    "window_end": "2026-12-31",
+    "window_start": "2026-12-11",
+    "window_end": "2027-01-01",
     "matches_in_window": 2,
     "available_minutes": 180,
     "players": [
@@ -6414,7 +6414,7 @@
     "shortest_rest_recent": 7,
     "average_rest_recent": 7.0,
     "matches_next_14_days": 2,
-    "matches_next_30_days": 6,
+    "matches_next_30_days": 7,
     "shortest_rest_upcoming": 3,
     "recent": [
       {
@@ -6463,6 +6463,12 @@
         "date": "2027-01-27T20:00Z",
         "competition": "ucl",
         "opponent": "Como",
+        "location": "home"
+      },
+      {
+        "date": "2027-01-31T20:00Z",
+        "competition": "laliga",
+        "opponent": "Valencia",
         "location": "home"
       }
     ]
