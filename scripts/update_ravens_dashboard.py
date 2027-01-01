@@ -1112,7 +1112,7 @@ def main():
             raise ValueError("Benchmark season must match the frozen efficiency calibration season")
         current_table = apply_model(current_table, current_pbp, current_games, eligible_scrimmage_plays, anchors)
         benchmark_table = apply_model(benchmark_table, benchmark_pbp, benchmark_games, eligible_scrimmage_plays, anchors)
-        ravens_games = current_games[(current_games["home_team"] == TEAM) | (current_games["away_team"] == TEAM)]
+        ravens_schedule = current_games[(current_games["home_team"] == TEAM) | (current_games["away_team"] == TEAM)]
         current_table.attrs["week"] = int(current_games["week"].max()) if not current_games.empty else 0
         benchmark_ravens = benchmark_games[(benchmark_games["home_team"] == TEAM) | (benchmark_games["away_team"] == TEAM)]
         benchmark_table.attrs["week"] = int(benchmark_ravens["week"].max()) if not benchmark_ravens.empty else 18
@@ -1180,7 +1180,10 @@ def main():
             )
             if current["week"] > 0 else {}
         )
-        filmstudy = refresh_filmstudy(existing, args.season, current["week"], args.as_of, ravens_games) if current["week"] else None
+        filmstudy = (
+            refresh_filmstudy(existing, args.season, current["week"], args.as_of, ravens_schedule)
+            if current["week"] else None
+        )
         now = datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
         payload = {
             "generated_at": now,
