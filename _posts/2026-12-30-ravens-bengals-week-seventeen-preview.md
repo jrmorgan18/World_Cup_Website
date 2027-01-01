@@ -19,10 +19,10 @@ home_image_position: "46% 32%"
 hero_alt: "Zion Young celebrates with the Ravens defense against Cleveland in Week 16"
 hero_credit: "Shawn Hubbard / Baltimore Ravens Photos"
 hero_credit_url: "https://www.baltimoreravens.com/photos/game-action-gallery-ravens-vs-browns-week-16"
-home_feature: true
+home_feature: false
 home_recent: false
 home_recent_label: "Week 17 preview"
-ravens_feature: true
+ravens_feature: false
 ravens_feature_image: true
 feature_label: "Week 17 preview"
 ravens_feature_mark: "17"
