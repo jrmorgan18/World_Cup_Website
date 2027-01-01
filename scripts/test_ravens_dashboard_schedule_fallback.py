@@ -11,6 +11,12 @@ import update_ravens_dashboard as dashboard
 
 
 class ScheduleOnlyPayloadTests(unittest.TestCase):
+    def test_season_spans_new_year(self):
+        self.assertEqual(dashboard.nfl_season(date(2026, 12, 31)), 2026)
+        self.assertEqual(dashboard.nfl_season(date(2027, 1, 1)), 2026)
+        self.assertEqual(dashboard.nfl_season(date(2027, 2, 14)), 2026)
+        self.assertEqual(dashboard.nfl_season(date(2027, 9, 1)), 2027)
+
     def test_latest_full_pbp_week_stops_before_a_partial_week(self):
         games = []
         plays = []

@@ -1066,9 +1066,14 @@ def schedule_only_postgame_refresh(args, error):
     return 0
 
 
+def nfl_season(as_of):
+    """January and February games belong to the season that began the previous year."""
+    return as_of.year - 1 if as_of.month <= 2 else as_of.year
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--season", type=int, default=date.today().year)
+    parser.add_argument("--season", type=int, help="NFL season year (defaults to the season for --as-of)")
     parser.add_argument("--benchmark-season", type=int, default=None)
     parser.add_argument("--as-of", type=date.fromisoformat, default=date.today())
     parser.add_argument("--output", type=Path, default=DEFAULT_OUTPUT)
@@ -1078,6 +1083,8 @@ def main():
         help="On incomplete play-by-play, refresh schedule-backed postgame fields and preserve published metrics.",
     )
     args = parser.parse_args()
+    if args.season is None:
+        args.season = nfl_season(args.as_of)
     benchmark_season = args.benchmark_season or args.season - 1
 
     try:
